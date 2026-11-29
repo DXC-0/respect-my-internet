@@ -21841,6 +21841,7 @@
 0.0.0.0 katanaspin.fr
 0.0.0.0 katanaspincasino.fr
 0.0.0.0 kate-spade-france.fr
+0.0.0.0 katespade-fr.fr
 0.0.0.0 katespade-france.fr
 0.0.0.0 katespadefrance.fr
 0.0.0.0 katespadeoutletfrance.fr
@@ -29561,6 +29562,7 @@
 0.0.0.0 orange-erreur-paiement.fr
 0.0.0.0 orange-esim.fr
 0.0.0.0 orange-espace-client.fr
+0.0.0.0 orange-ext.fr
 0.0.0.0 orange-facturation.fr
 0.0.0.0 orange-facture.fr
 0.0.0.0 orange-france.fr
@@ -30212,6 +30214,7 @@
 0.0.0.0 parfen.fr
 0.0.0.0 parfuemerie-harbeck.fr
 0.0.0.0 parfum-luxe.fr
+0.0.0.0 parfumoinscher.fr
 0.0.0.0 parfumoutlet.fr
 0.0.0.0 parfumpariis.fr
 0.0.0.0 parfumsetcosmetiques.fr
@@ -31336,6 +31339,7 @@
 0.0.0.0 playstar-casino.fr
 0.0.0.0 playstarcasino.fr
 0.0.0.0 playstation5.fr
+0.0.0.0 playstationinternational.fr
 0.0.0.0 playstationn.fr
 0.0.0.0 playstationnetwork.fr
 0.0.0.0 playstations-sony.fr
