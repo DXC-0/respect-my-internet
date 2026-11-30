@@ -1393,6 +1393,7 @@
 0.0.0.0 agorahexagone.fr
 0.0.0.0 agorast0re.fr
 0.0.0.0 agorastor.fr
+0.0.0.0 agrement-ants.fr
 0.0.0.0 agri-activation.fr
 0.0.0.0 agri-securicode.fr
 0.0.0.0 agricol-secure.fr
@@ -17952,6 +17953,7 @@
 0.0.0.0 garentiedesdepots.fr
 0.0.0.0 garminconnect.fr
 0.0.0.0 garminfr.fr
+0.0.0.0 garminsoldes.fr
 0.0.0.0 garmontparis.fr
 0.0.0.0 gatorade-france.fr
 0.0.0.0 gatoradefrance.fr
@@ -19738,6 +19740,7 @@
 0.0.0.0 hotspins.fr
 0.0.0.0 hotspotwifimcdo.fr
 0.0.0.0 hotvideos.fr
+0.0.0.0 hotwheels-france.fr
 0.0.0.0 house-bets-casino.fr
 0.0.0.0 house-bets.fr
 0.0.0.0 housebets-casino.fr
@@ -25426,6 +25429,7 @@
 0.0.0.0 maxifooy.fr
 0.0.0.0 maximumcasino.fr
 0.0.0.0 maxispincasino.fr
+0.0.0.0 maxizoooutlet.fr
 0.0.0.0 maxmara-france.fr
 0.0.0.0 maxmarafrance.fr
 0.0.0.0 maxmaraparis.fr
@@ -30315,6 +30319,7 @@
 0.0.0.0 partenaires-bleu-ciel-edf.fr
 0.0.0.0 partenaires-caf66.fr
 0.0.0.0 partenairescaf.fr
+0.0.0.0 partenairescpam03.fr
 0.0.0.0 partenord.fr
 0.0.0.0 partic-orangeinfo.fr
 0.0.0.0 partic-pro.fr
