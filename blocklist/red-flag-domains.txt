@@ -636,6 +636,7 @@
 0.0.0.0 ac-toulouse31.fr
 0.0.0.0 ac-tours-tours.fr
 0.0.0.0 ac-tours.fr
+0.0.0.0 ac-troyes.fr
 0.0.0.0 ac-uadeloupe.fr
 0.0.0.0 ac-verdailles.fr
 0.0.0.0 ac-versaile.fr
@@ -1578,6 +1579,7 @@
 0.0.0.0 airebus.fr
 0.0.0.0 airforce1-nike.fr
 0.0.0.0 airforceonepaschersolde.fr
+0.0.0.0 airfrance-2e.fr
 0.0.0.0 airfrance-relationce.fr
 0.0.0.0 airfrance-rh.fr
 0.0.0.0 airfrance-surbooking.fr
@@ -1706,6 +1708,7 @@
 0.0.0.0 alexandarcasino.fr
 0.0.0.0 alexander-casino-en-ligne.fr
 0.0.0.0 alexander-casino-france.fr
+0.0.0.0 alexander-en-ligne.fr
 0.0.0.0 alexanderbonus.fr
 0.0.0.0 alexandercasino-bet.fr
 0.0.0.0 alexandercasino-bonus.fr
@@ -2002,6 +2005,8 @@
 0.0.0.0 amazon-annonce.fr
 0.0.0.0 amazon-annoncen.fr
 0.0.0.0 amazon-assistance.fr
+0.0.0.0 amazon-auto.fr
+0.0.0.0 amazon-autos.fr
 0.0.0.0 amazon-billing.fr
 0.0.0.0 amazon-ciient.fr
 0.0.0.0 amazon-commande.fr
@@ -2076,6 +2081,7 @@
 0.0.0.0 amazonappui.fr
 0.0.0.0 amazonassistance-info.fr
 0.0.0.0 amazonassistance.fr
+0.0.0.0 amazonautos.fr
 0.0.0.0 amazonazon.fr
 0.0.0.0 amazonboutique.fr
 0.0.0.0 amazoncloud.fr
@@ -5471,9 +5477,11 @@
 0.0.0.0 banzai-casino-fr.fr
 0.0.0.0 banzai-casino.fr
 0.0.0.0 banzai-casinos.fr
+0.0.0.0 banzai-en-ligne.fr
 0.0.0.0 banzai-fr.fr
 0.0.0.0 banzai-game.fr
 0.0.0.0 banzai-games.fr
+0.0.0.0 banzai-jeux.fr
 0.0.0.0 banzai-login.fr
 0.0.0.0 banzai-mobile.fr
 0.0.0.0 banzai-online.fr
@@ -5482,6 +5490,7 @@
 0.0.0.0 banzaicasino-en-ligne.fr
 0.0.0.0 banzaicasino-enligne.fr
 0.0.0.0 banzaicasino-fr.fr
+0.0.0.0 banzaicasino.fr
 0.0.0.0 banzaicasino365.fr
 0.0.0.0 banzaicasinos.fr
 0.0.0.0 banzaifr.fr
@@ -6011,6 +6020,7 @@
 0.0.0.0 betify-officiel1.fr
 0.0.0.0 betify-officiel3.fr
 0.0.0.0 betify-online.fr
+0.0.0.0 betify-paris.fr
 0.0.0.0 betify-play.fr
 0.0.0.0 betify-pro.fr
 0.0.0.0 betify-promo.fr
@@ -6018,6 +6028,8 @@
 0.0.0.0 betify-sh.fr
 0.0.0.0 betify-sign-in.fr
 0.0.0.0 betify-site.fr
+0.0.0.0 betify-slots.fr
+0.0.0.0 betify-sport.fr
 0.0.0.0 betify.wf
 0.0.0.0 betify10.fr
 0.0.0.0 betify10sh.fr
@@ -6030,6 +6042,7 @@
 0.0.0.0 betify8sh.fr
 0.0.0.0 betify9.fr
 0.0.0.0 betify9sh.fr
+0.0.0.0 betifyapp.fr
 0.0.0.0 betifyapplication-bonus.fr
 0.0.0.0 betifyapplication-connexion.fr
 0.0.0.0 betifyapplication.fr
@@ -10146,6 +10159,7 @@
 0.0.0.0 checkout-shops.fr
 0.0.0.0 checkout-store.fr
 0.0.0.0 checkout3dsecure.fr
+0.0.0.0 checkouts-shop.fr
 0.0.0.0 checkverif.fr
 0.0.0.0 chemise-milano.fr
 0.0.0.0 chemise-polo.fr
@@ -11841,6 +11855,7 @@
 0.0.0.0 compta-ugap.fr
 0.0.0.0 comptabilite-mcdonalds.fr
 0.0.0.0 comptabilite-mk2cinemas.fr
+0.0.0.0 comptanoreply.fr
 0.0.0.0 compte-a-rebours-francois-hollande.fr
 0.0.0.0 compte-abonnement-plus.fr
 0.0.0.0 compte-abonnement.fr
@@ -12964,6 +12979,7 @@
 0.0.0.0 credit-du-nord-vpass.fr
 0.0.0.0 credit-fortuneo.fr
 0.0.0.0 credit-gricole.fr
+0.0.0.0 credit-immobilier-fortuneo.fr
 0.0.0.0 credit-lcl.fr
 0.0.0.0 credit-moins-cher.fr
 0.0.0.0 credit-municipal-france.fr
@@ -12999,6 +13015,7 @@
 0.0.0.0 creditagricolenord.fr
 0.0.0.0 creditagricoleparis.fr
 0.0.0.0 creditagricoler.fr
+0.0.0.0 creditagricolle.fr
 0.0.0.0 creditagrisecuripass.fr
 0.0.0.0 creditatlas.fr
 0.0.0.0 creditcooperatifs.fr
@@ -16673,6 +16690,7 @@
 0.0.0.0 finances-dgf.fr
 0.0.0.0 finances-dgfip.fr
 0.0.0.0 finances-dgflip.fr
+0.0.0.0 finances-goov.fr
 0.0.0.0 finances-gouv-brif.fr
 0.0.0.0 finances-gouv-dgfp-controle-tva.fr
 0.0.0.0 finances-gouv-info.fr
@@ -21134,6 +21152,7 @@
 0.0.0.0 instasino777.fr
 0.0.0.0 instasinocasino.fr
 0.0.0.0 instasinocasinos.fr
+0.0.0.0 instasinofrance.fr
 0.0.0.0 instasinoscasino.fr
 0.0.0.0 instasnap.fr
 0.0.0.0 instaspin-casino.fr
@@ -23007,6 +23026,7 @@
 0.0.0.0 legendticket.fr
 0.0.0.0 legfigaro.fr
 0.0.0.0 leggeroparis.fr
+0.0.0.0 leggs-france.fr
 0.0.0.0 legiano-casino-fr.fr
 0.0.0.0 legiano-casino-france.fr
 0.0.0.0 legiano-casino-online.fr
@@ -23085,6 +23105,7 @@
 0.0.0.0 lekama.fr
 0.0.0.0 leket.fr
 0.0.0.0 lekioske.fr
+0.0.0.0 lelabo-outlet.fr
 0.0.0.0 lelclerc-bon.fr
 0.0.0.0 lelonde.fr
 0.0.0.0 lelunx.fr
@@ -27858,6 +27879,7 @@
 0.0.0.0 navigoconnect.fr
 0.0.0.0 navigoiledefrance-mobilites.fr
 0.0.0.0 navigopass.fr
+0.0.0.0 naviqo.fr
 0.0.0.0 naxifoot.fr
 0.0.0.0 naxitis.fr
 0.0.0.0 nazaire-cybertek.fr
@@ -28401,6 +28423,7 @@
 0.0.0.0 network-prime.fr
 0.0.0.0 netx-client.fr
 0.0.0.0 neudisleclerc.fr
+0.0.0.0 neuf-online.fr
 0.0.0.0 neuvillesursaine.fr
 0.0.0.0 nevadawin-france.fr
 0.0.0.0 nevadawin-official.fr
@@ -40105,6 +40128,7 @@
 0.0.0.0 tikitakaslots.fr
 0.0.0.0 tikkichaussures.fr
 0.0.0.0 tiktak-bet.fr
+0.0.0.0 tiktakbet-france.fr
 0.0.0.0 tiktok-downloader.fr
 0.0.0.0 tiktok.re
 0.0.0.0 tiktok.tf
