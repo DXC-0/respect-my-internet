@@ -592,6 +592,7 @@
 0.0.0.0 ac-certeil.fr
 0.0.0.0 ac-clermond.fr
 0.0.0.0 ac-clermont-ferand.fr
+0.0.0.0 ac-clermont-ferrand.fr
 0.0.0.0 ac-crerteil.fr
 0.0.0.0 ac-cybertek.fr
 0.0.0.0 ac-djion.fr
@@ -1928,6 +1929,7 @@
 0.0.0.0 alstom-sa.fr
 0.0.0.0 altarea-groupe.fr
 0.0.0.0 altasformen.fr
+0.0.0.0 alteaoutlet.fr
 0.0.0.0 alterspin-fr.fr
 0.0.0.0 altheagroupe.fr
 0.0.0.0 altitudelnfra.fr
@@ -5383,6 +5385,7 @@
 0.0.0.0 banque-hsbc.fr
 0.0.0.0 banque-infogouv.fr
 0.0.0.0 banque-ing.fr
+0.0.0.0 banque-message.fr
 0.0.0.0 banque-nickel.fr
 0.0.0.0 banque-populaire-fr-usage-frauduleux-moyens-paiements.fr
 0.0.0.0 banque-populaire-fr.fr
@@ -13108,6 +13111,7 @@
 0.0.0.0 cresus-fr-online.fr
 0.0.0.0 cresus-fr.fr
 0.0.0.0 cresus-game.fr
+0.0.0.0 cresus-jeux.fr
 0.0.0.0 cresus-login.fr
 0.0.0.0 cresus-mobile.fr
 0.0.0.0 cresus-officiel.fr
@@ -13115,6 +13119,7 @@
 0.0.0.0 cresus-online.fr
 0.0.0.0 cresus-play-fr.fr
 0.0.0.0 cresus-promo.fr
+0.0.0.0 cresus-slots.fr
 0.0.0.0 cresus-vip-france.fr
 0.0.0.0 cresus2.fr
 0.0.0.0 cresusapp-fr.fr
@@ -14631,6 +14636,7 @@
 0.0.0.0 drfip-finances-ca3.fr
 0.0.0.0 drfip-financesca3.fr
 0.0.0.0 drfipfinancesca3.fr
+0.0.0.0 drieets.fr
 0.0.0.0 drieetsgouv.fr
 0.0.0.0 drifp75.fr
 0.0.0.0 dripcasino1.fr
@@ -17663,6 +17669,7 @@
 0.0.0.0 free4.fr
 0.0.0.0 freeassistance.fr
 0.0.0.0 freebetcasino.fr
+0.0.0.0 freebetclub.fr
 0.0.0.0 freebos.fr
 0.0.0.0 freecad.fr
 0.0.0.0 freecash.fr
@@ -26199,6 +26206,11 @@
 0.0.0.0 misssixtyfrance.fr
 0.0.0.0 mister-caz-casino.fr
 0.0.0.0 mistrasgroupsas.fr
+0.0.0.0 misty-bonus.fr
+0.0.0.0 misty-en-ligne.fr
+0.0.0.0 misty-jeux.fr
+0.0.0.0 mistyapp.fr
+0.0.0.0 mistycasino.fr
 0.0.0.0 mitchellandnessfrance.fr
 0.0.0.0 mitekindustriessas.fr
 0.0.0.0 miumiuparis.fr
@@ -28519,6 +28531,7 @@
 0.0.0.0 niek.fr
 0.0.0.0 nietflix.fr
 0.0.0.0 night-luck.fr
+0.0.0.0 nightcasino.fr
 0.0.0.0 nightluckcasino.fr
 0.0.0.0 niglolande.fr
 0.0.0.0 nika-casino-bonus.fr
@@ -28838,6 +28851,7 @@
 0.0.0.0 northfinder.fr
 0.0.0.0 northfinderoutdoor.fr
 0.0.0.0 northsailsparis.fr
+0.0.0.0 northshop.fr
 0.0.0.0 norvpn.fr
 0.0.0.0 nos-clients-bnpparibas.fr
 0.0.0.0 nos-clients-mabanque-bnpparibas.fr
@@ -29932,6 +29946,7 @@
 0.0.0.0 packps5.fr
 0.0.0.0 pacojetfrance.fr
 0.0.0.0 pacoursup.fr
+0.0.0.0 padel-outlet.fr
 0.0.0.0 padeloutlet.fr
 0.0.0.0 paf-casino.fr
 0.0.0.0 pafcasino.fr
@@ -34134,6 +34149,7 @@
 0.0.0.0 rippercasino.fr
 0.0.0.0 ripplebanque.fr
 0.0.0.0 ritaespacechaussures.fr
+0.0.0.0 ritualsoutlet.fr
 0.0.0.0 ritzocasino.fr
 0.0.0.0 riveparis-banquepopulaire.fr
 0.0.0.0 river-spin.fr
@@ -36144,6 +36160,7 @@
 0.0.0.0 serviceclient-chronopost.fr
 0.0.0.0 serviceclient-espace.fr
 0.0.0.0 serviceclient-inform.fr
+0.0.0.0 serviceclient-labanquepostale.fr
 0.0.0.0 serviceclient-netfiix.fr
 0.0.0.0 serviceclient-netflix.fr
 0.0.0.0 serviceclient-orange.fr
@@ -39213,6 +39230,7 @@
 0.0.0.0 support-antai.fr
 0.0.0.0 support-appie.fr
 0.0.0.0 support-apple.fr
+0.0.0.0 support-ar24.fr
 0.0.0.0 support-assistance-client.fr
 0.0.0.0 support-assistance-clients-ca.fr
 0.0.0.0 support-assistance-generale.fr
@@ -40288,6 +40306,7 @@
 0.0.0.0 torrid.fr
 0.0.0.0 tortue-casino.fr
 0.0.0.0 tortuga-1.fr
+0.0.0.0 tortuga-casino-en-ligne.fr
 0.0.0.0 tortuga-casino-fr.fr
 0.0.0.0 tortuga-casino-fra.fr
 0.0.0.0 tortuga-casino-online.fr
@@ -40300,6 +40319,7 @@
 0.0.0.0 tortuga-code.fr
 0.0.0.0 tortuga-codes.fr
 0.0.0.0 tortuga-connexion.fr
+0.0.0.0 tortuga-en-ligne.fr
 0.0.0.0 tortuga-fra.fr
 0.0.0.0 tortuga-france.fr
 0.0.0.0 tortuga-free.fr
@@ -40311,6 +40331,7 @@
 0.0.0.0 tortuga-online.fr
 0.0.0.0 tortuga-play.fr
 0.0.0.0 tortuga-slot.fr
+0.0.0.0 tortuga-slots.fr
 0.0.0.0 tortuga-vip.fr
 0.0.0.0 tortuga.re
 0.0.0.0 tortuga5.fr
@@ -40336,6 +40357,7 @@
 0.0.0.0 tortugajeux.fr
 0.0.0.0 tortugamobile.fr
 0.0.0.0 tortugaofficiel.fr
+0.0.0.0 tortugaplay.fr
 0.0.0.0 tortugapromo.fr
 0.0.0.0 tortugas-casino.fr
 0.0.0.0 tortugass.fr
@@ -40914,6 +40936,7 @@
 0.0.0.0 uni-tlse3.fr
 0.0.0.0 uni-tracl.fr
 0.0.0.0 unibeg.fr
+0.0.0.0 unibet-en-ligne.fr
 0.0.0.0 unibet-fr.fr
 0.0.0.0 unibet-login.fr
 0.0.0.0 unibetcasinofrance.fr
@@ -41090,6 +41113,7 @@
 0.0.0.0 universite-aix-marseille.fr
 0.0.0.0 universite-amu.fr
 0.0.0.0 universite-assas.fr
+0.0.0.0 universite-bordeaux-montaigne.fr
 0.0.0.0 universite-bordeaux.fr
 0.0.0.0 universite-bourges.fr
 0.0.0.0 universite-corse.fr
@@ -41554,7 +41578,9 @@
 0.0.0.0 velobet-france.fr
 0.0.0.0 velobetcasino.fr
 0.0.0.0 velodrome-billetterie.fr
+0.0.0.0 velora-casino.fr
 0.0.0.0 velora-officiel.fr
+0.0.0.0 veloraa.fr
 0.0.0.0 veloracasino.fr
 0.0.0.0 velvetspin.fr
 0.0.0.0 velwinscasino.fr
@@ -42992,6 +43018,7 @@
 0.0.0.0 winbeast3.fr
 0.0.0.0 winbeast4.fr
 0.0.0.0 winbeast5.fr
+0.0.0.0 winbeastfr.fr
 0.0.0.0 winbeat.fr
 0.0.0.0 winbeatz-casino.fr
 0.0.0.0 winbeatz-casinos.fr
@@ -43147,6 +43174,7 @@
 0.0.0.0 winoui-casino-france.fr
 0.0.0.0 winoui-club.fr
 0.0.0.0 winoui-com.fr
+0.0.0.0 winoui-en-ligne.fr
 0.0.0.0 winoui-enligne.fr
 0.0.0.0 winoui-fr.fr
 0.0.0.0 winoui-fra.fr
