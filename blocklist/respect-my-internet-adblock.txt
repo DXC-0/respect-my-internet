@@ -282,7 +282,6 @@
 ||01d55251a10241.beer^
 ||01dou.com^
 ||01f438bf710301.beer^
-||01ffa63e710261.beer^
 ||01home.com^
 ||01hour.com^
 ||01hr.com^
@@ -552,7 +551,6 @@
 ||03256.xin^
 ||0328.com^
 ||0328212.akademiabiznesu.de^
-||032ab0b0a10292.beer^
 ||033-client.fitbit.com^
 ||033-v3-client.fitbit.com^
 ||033.com^
@@ -1284,7 +1282,6 @@
 ||09aag016266.xin^
 ||09b3045664731d42.com^
 ||09e12x16370.xin^
-||09ea354bd9542ba7.com^
 ||09game.com^
 ||09izf.com^
 ||09lc5d12399.xin^
@@ -1757,7 +1754,6 @@
 ||100txy.com^
 ||100vr.com^
 ||100wan.qq.com^
-||100web.store^
 ||100weidu.com^
 ||100wsanguo.com^
 ||100xhs.com^
@@ -2450,7 +2446,6 @@
 ||128456.com^
 ||1288.tv^
 ||128ccc8.pro^
-||128d3a16610271.beer^
 ||128ddd4.pro^
 ||128qd.com^
 ||128sy.com^
@@ -3105,6 +3100,7 @@
 ||15scsc.com^
 ||15sn.com^
 ||15tianqi.com^
+||15tqj.com^
 ||15tqw.com^
 ||15wkd6i45lq3.com^
 ||15xdd.com^
@@ -3323,7 +3319,6 @@
 ||16thlevel.com^
 ||16type.com^
 ||16tz.com^
-||16wl.cc^
 ||16xx8.com^
 ||17-courier.push.apple.com^
 ||17-securityopshideip.code.tencent.com^
@@ -3901,7 +3896,6 @@
 ||198274.com^
 ||19828166.qzone.qq.com^
 ||198358.com^
-||19840423.com^
 ||198434.com^
 ||198503.xyz^
 ||198526.com^
@@ -5353,7 +5347,6 @@
 ||2a3c.bj.1253594304.clb.myqcloud.com^
 ||2a6e354e.0ee9711ad2ec6d4cff432a62.workers.dev^
 ||2a92f3b5.vcstrucks.be^
-||2a965464310251.beer^
 ||2abd.bj.1253608814.clb.myqcloud.com^
 ||2adb.bj.1253613328.clb.myqcloud.com^
 ||2ae2cd8b-dnsotls-ds.metric.gstatic.com^
@@ -5451,7 +5444,6 @@
 ||2fb2b2c4.vcstrading.com^
 ||2fd3ref.casa^
 ||2fd86-j7ic3-7s49z5-jkffss.pages.dev^
-||2fda37d4c10292.beer^
 ||2fdwr2.hair^
 ||2fl.messenger.com^
 ||2fn3.com^
@@ -5753,7 +5745,6 @@
 ||30402010.sbs^
 ||30490.firebaseio.com^
 ||3049h34-23029.baby^
-||30583a8b910261.beer^
 ||306t.com^
 ||307082220.cfd^
 ||308.tv^
@@ -6133,7 +6124,6 @@
 ||340549j5.shop^
 ||341013.eu.cc^
 ||3412674812891236.sbs^
-||3419e2cbf10261.beer^
 ||342200.com^
 ||342512.sbs^
 ||34347.com^
@@ -6773,7 +6763,6 @@
 ||3948545d.vcstrading.com^
 ||3949006e510272.beer^
 ||3950.bj.1254011843.clb.myqcloud.com^
-||39507037133f.icu^
 ||3954-f.liveplay.myqcloud.com^
 ||3954-out.liveplay.myqcloud.com^
 ||3954.switch.hyzhibo.cdntip.com.areahylivecdn.sched.ovscdns.net^
@@ -6843,7 +6832,6 @@
 ||3apz.com^
 ||3avox.com^
 ||3b13795054e3ac5a.com^
-||3b1aj.info^
 ||3b1bm3f.shop^
 ||3b1bvrwc.info^
 ||3b1fcl.info^
@@ -6957,13 +6945,11 @@
 ||3e5da509e10271.beer^
 ||3e5ec238-dnsotls-ds.metric.gstatic.com^
 ||3e9b.bj.1254154716.clb.myqcloud.com^
-||3ec933de211031.beer^
 ||3echemical.com^
 ||3edns.com^
 ||3edu.net^
 ||3efc0f899bc2ac65cc05d3cd29c42a35.safeframe.googlesyndication.com^
 ||3efd.bj.1254174516.clb.myqcloud.com^
-||3efda91b710311.beer^
 ||3elf6-fca-cbxe-ddh6u-07-09-2026-hh.pages.dev^
 ||3elife.net^
 ||3enm.com^
@@ -7473,7 +7459,6 @@
 ||415d.bj.1254220781.clb.myqcloud.com^
 ||416548ebbf96c1b9.com^
 ||4171764.fls.doubleclick.net^
-||41739b0aa10301.beer^
 ||417628.org^
 ||4177.com^
 ||4177752.fls.doubleclick.net^
@@ -7782,7 +7767,6 @@
 ||478915161.lat^
 ||478bc6c1c10301.beer^
 ||47964154c11021.beer^
-||479d8573510301.beer^
 ||47a7.bj.1254337761.clb.myqcloud.com^
 ||47a8.sh.1251055367.clb.myqcloud.com^
 ||47c3.bj.1254341508.clb.myqcloud.com^
@@ -7955,7 +7939,6 @@
 ||4cun.com^
 ||4d.xw5ilu.top^
 ||4d2bc4d7311031.beer^
-||4d458710811011.beer^
 ||4d5e.sh.1253294843.clb.myqcloud.com^
 ||4d64c7aff11031.beer^
 ||4d6bc.pm7cui.cfd^
@@ -10146,7 +10129,6 @@
 ||5a6d.sh.1253555475.clb.myqcloud.com^
 ||5a700cd5-0.gz.1253559996.clb.myqcloud.com^
 ||5a8.org^
-||5a828d12510272.beer^
 ||5a8878b99c8f9160.com^
 ||5a8a3d1d111021.beer^
 ||5a921e41.supcenter.berlin^
@@ -10332,7 +10314,6 @@
 ||5ijk.net^
 ||5ijru54.hair^
 ||5ikang.com^
-||5iliao.com^
 ||5ilr.com^
 ||5iluying.com^
 ||5imeishi.com^
@@ -11114,7 +11095,6 @@
 ||66zhuang.com^
 ||67.com^
 ||67017.com^
-||670e13a8f11042.beer^
 ||6711.com^
 ||6711img.com^
 ||671298.eu.cc^
@@ -11445,7 +11425,6 @@
 ||6dbc.sh.1253779347.clb.myqcloud.com^
 ||6dbx.com^
 ||6dcg.com^
-||6de7eb04410311.beer^
 ||6degrees.imdb.com^
 ||6dfefa7039812445.com^
 ||6dhjzjz.fr^
@@ -12389,7 +12368,6 @@
 ||79999.net^
 ||79ab.sh.1253920330.clb.myqcloud.com^
 ||79abc.com^
-||79bb57f37108d1b9.com^
 ||79ce.sh.1253921838.clb.myqcloud.com^
 ||79development.net^
 ||79ea.sh.1253923466.clb.myqcloud.com^
@@ -12464,7 +12442,6 @@
 ||7d80ef025d.nxcli.io^
 ||7d82.sh.1253964549.clb.myqcloud.com^
 ||7dah8.com^
-||7dc0d8dad10281.beer^
 ||7dc20a92cc1da04d.com^
 ||7dc3.sh.1253969085.clb.myqcloud.com^
 ||7dd9.sh.1253969166.clb.myqcloud.com^
@@ -12807,7 +12784,6 @@
 ||805481.com^
 ||80565561.weebly.com^
 ||80585.com^
-||805a8702410281.beer^
 ||805uopo9dj.com^
 ||8061.switch.hyzhibo.cdntip.com.hylivecdn.sched.ovscdns.net^
 ||8065f8f0f10261.beer^
@@ -12817,7 +12793,6 @@
 ||8076.sh.1253997878.clb.myqcloud.com^
 ||8078794.cc^
 ||807d286522a4a453.com^
-||807df2a0610272.beer^
 ||80800.vip^
 ||8080bl.com^
 ||8080i.com^
@@ -12965,7 +12940,6 @@
 ||822644.com^
 ||8228.tv^
 ||82311v.weebly.com^
-||823238fa910271.beer^
 ||82335966.com^
 ||8238pk.com^
 ||823f.sh.1254024484.clb.myqcloud.com^
@@ -12994,7 +12968,6 @@
 ||82991284182s.casa^
 ||82c1.sh.1254033997.clb.myqcloud.com^
 ||82d3.hk.1257319658.clb.myqcloud.com^
-||82d5d0e4f10291.beer^
 ||82e0dd98d1edbbb1.com^
 ||82ed.sh.1254035735.clb.myqcloud.com^
 ||82flex.com^
@@ -13402,7 +13375,6 @@
 ||8822304.com^
 ||882371.lol^
 ||88239001.com^
-||8825.com^
 ||88303887.com^
 ||8831.app^
 ||8831398.com^
@@ -13502,7 +13474,6 @@
 ||8899yyy.vip^
 ||889d9745511021.beer^
 ||88a6.sh.1254121142.clb.myqcloud.com^
-||88adb49761022.beer^
 ||88bank.com^
 ||88bx.com^
 ||88caijing.com^
@@ -14347,7 +14318,6 @@
 ||93cb.sh.1254247812.clb.myqcloud.com^
 ||93csw.d7ntof.cfd^
 ||93d2.sh.1254248134.clb.myqcloud.com^
-||93e8209f610272.beer^
 ||93eu.com^
 ||93fbf3a7f10281.beer^
 ||93hdw9.com^
@@ -14839,7 +14809,6 @@
 ||9930514301-prawnicy.storage.googleapis.com^
 ||9930541982-prawnicy.storage.googleapis.com^
 ||99334.top^
-||99357b59811012.beer^
 ||993881-ledger.com^
 ||9939.com^
 ||993937.com^
@@ -16096,7 +16065,6 @@
 ||abeacon.com^
 ||abebooks.co.uk^
 ||abebooks.com^
-||abef6142010291.beer^
 ||abeltest.facebook.com^
 ||abemi.shop^
 ||abenacollective.co.za^
@@ -20581,6 +20549,7 @@
 ||aibotradyxlux.shop^
 ||aibreeno.com^
 ||aibrm.com^
+||aibsd.com^
 ||aibwz.asia^
 ||aic707.com^
 ||aicai.com^
@@ -48689,7 +48658,6 @@
 ||auo13x.jpbrazs.com^
 ||auoda.net^
 ||auok.run^
-||auozzjs.lol^
 ||aupu.net^
 ||auqaboulevard.fr^
 ||aur-inmovia.live^
@@ -50341,7 +50309,6 @@
 ||axialys.live^
 ||axiang.com^
 ||axiata.m.facebook.com^
-||axiba66.com^
 ||axidapp.digital^
 ||axien.digital^
 ||axientrade.com^
@@ -50799,7 +50766,6 @@
 ||b035.gz.1253174775.clb.myqcloud.com^
 ||b037.sh.1255314158.clb.myqcloud.com^
 ||b04-204.lat^
-||b041e427810281.beer^
 ||b05d.sh.1255315470.clb.myqcloud.com^
 ||b066.sh.1255316814.clb.myqcloud.com^
 ||b068.sh.1255317024.clb.myqcloud.com^
@@ -50877,7 +50843,6 @@
 ||b280.photo.store.qq.com^
 ||b287f400810291.beer^
 ||b29c.gz.1253254213.clb.myqcloud.com^
-||b29f45a5b10271.beer^
 ||b2a1.sh.1255341370.clb.myqcloud.com^
 ||b2ab.sh.1255342649.clb.myqcloud.com^
 ||b2b-builder.com^
@@ -51097,7 +51062,6 @@
 ||b93df4bea4666064.com^
 ||b946.sh.1255397260.clb.myqcloud.com^
 ||b95c.sh.1255404184.clb.myqcloud.com^
-||b963aae3c10272.beer^
 ||b97.photo.store.qq.com^
 ||b98.photo.store.qq.com^
 ||b98e.sh.1253760454.clb.myqcloud.com^
@@ -51138,7 +51102,6 @@
 ||baatvonker.com^
 ||baatvonker.net^
 ||baba-blog.com^
-||baba12.com^
 ||babaa.fr^
 ||bababian.com^
 ||bababus.com^
@@ -51468,7 +51431,6 @@
 ||bagandfold.shop^
 ||bagasgodang.site^
 ||bagatellefrance.fr^
-||bagb2b.com^
 ||bagevent.com^
 ||baggageontime.com^
 ||baggallinifrance.fr^
@@ -54471,7 +54433,6 @@
 ||bengbeng.com^
 ||bengbufan.com^
 ||bengden.com^
-||bengfa.biz^
 ||benghuai.com^
 ||bengku.com^
 ||bengou.com^
@@ -54819,7 +54780,6 @@
 ||bestgonews.com^
 ||besthairextensions.com^
 ||besthub.tech^
-||besticity.com^
 ||bestin-bordeaux.fr^
 ||bestin-lyon.fr^
 ||bestin-marseille.fr^
@@ -58522,7 +58482,6 @@
 ||bjsftzxyjhyy.com^
 ||bjsgzgs.com^
 ||bjshaet.com^
-||bjshdjy.com^
 ||bjsheng.com^
 ||bjshgzzxh.com^
 ||bjshowinfilm.com^
@@ -63843,7 +63802,6 @@
 ||bttrack.com^#Bidtellect^-^Tracker^
 ||bttreedingsnetted.info^
 ||btttag.com^#Blue^Triangle^Tech^-^Tracker^
-||btttg.com^
 ||bttzy.com^
 ||btumix-apps.wixstudio.com^
 ||bturnz.anatomaker.com^
@@ -64750,7 +64708,6 @@
 ||bygamesdk.com^
 ||bygn.yt^
 ||bygpu.com^
-||bygqlsj.xyz^
 ||byguitar.com^
 ||bygw.net^
 ||bygx.net.cn.livecdn.liveplay.myqcloud.com^
@@ -65159,7 +65116,6 @@
 ||c-c-c.shop^
 ||c-c-c.store^
 ||c-c.com^
-||c-canyin.com^
 ||c-china.com^
 ||c-chronopost.fr^
 ||c-cpp.com^
@@ -69574,7 +69530,6 @@
 ||ccawz.com^
 ||ccb.com^
 ||ccbagroup.facebook.com^
-||ccbb6be551024.beer^
 ||ccbcos.com^
 ||ccbec-shenzhen.com^
 ||ccbecexpo.com^
@@ -69998,7 +69953,6 @@
 ||ccwcw.com^
 ||ccwcyw.com^
 ||ccwhz.com^
-||ccwifi.cc^
 ||ccwl.net^
 ||ccwonline.com^
 ||ccwonline.net^
@@ -74190,7 +74144,6 @@
 ||chinaeve.com^
 ||chinaexpo365.com^
 ||chinaexpressair.com^
-||chinafa.org^
 ||chinafangxing.com^
 ||chinafarad.com^
 ||chinafarmernet.com^
@@ -82651,7 +82604,6 @@
 ||coockup.online^
 ||coodesker.com^
 ||coodir.com^
-||coodove.com^
 ||coodp.com^
 ||coofandy.com^
 ||coofans.com^
@@ -88428,7 +88380,6 @@
 ||d730.sh.1255690187.clb.myqcloud.com^
 ||d74d.sh.1255524682.clb.myqcloud.com^
 ||d7522e2c-c5f7-4dc8-b83f-9f9dacd15c4d.edgeone.dev^
-||d7585a05210281.beer^
 ||d777.com^
 ||d77thhk8qm.com^
 ||d78c.sh.1255695026.clb.myqcloud.com^
@@ -89161,7 +89112,6 @@
 ||danming-ic.com^
 ||danmo.com^
 ||danmofun.com^
-||danmoshui.com^
 ||danmu-1253626683.cos.ap-beijing.myqcloud.com^
 ||danmu.com^
 ||dannerchaussures.fr^
@@ -90019,7 +89969,6 @@
 ||dbankcloud.ru^
 ||dbankedge.asia^
 ||dbankedge.net^
-||dbanote.com^
 ||dbaobao.com^
 ||dbaqqu.shop^
 ||dbatmb.com^
@@ -99089,7 +99038,6 @@
 ||dudkaro.com^
 ||dudong.com^
 ||dudongsheji.com^
-||duduaa.com^
 ||dudubashi.com^
 ||dududu-46e50.firebaseio.com^
 ||dudujb.com^
@@ -100578,7 +100526,6 @@
 ||e77b0ff1f10241.beer^
 ||e7890.com^
 ||e7b7.sh.1252488361.clb.myqcloud.com^
-||e7ba7566e10291.beer^
 ||e7cc97fab56d13b6.com^
 ||e7cn.net^
 ||e7e6.net^
@@ -100593,7 +100540,6 @@
 ||e7wei.com^
 ||e7z.net^
 ||e8.whatsapp.net^
-||e8034d5ac1022.beer^
 ||e80bf18e978d9e37.com^
 ||e81fd4b49ca5e6a4.com^
 ||e829.sh.1253858465.clb.myqcloud.com^
@@ -101089,7 +101035,6 @@
 ||ebayebay.fr^
 ||ebayreviewa.com^
 ||ebayy.fr^
-||ebbcb476210291.beer^
 ||ebc7.sh.1253257841.clb.myqcloud.com^
 ||ebchina.com^
 ||ebchinatech.com^
@@ -109226,7 +109171,6 @@
 ||f315.cc^
 ||f3322.net^
 ||f3322.org^
-||f33eb245b1022.beer^
 ||f37jw.jm3qgk.qpon^
 ||f385.sh.1256094549.clb.myqcloud.com^
 ||f397350c0958109e.com^
@@ -109289,7 +109233,6 @@
 ||f632.sh.1253844908.clb.myqcloud.com^
 ||f64.or6ayz.cfd^
 ||f643d84d-dnsotls-ds.metric.gstatic.com^
-||f69a662cb11031.beer^
 ||f6c62f7ab11031.beer^
 ||f6eec677a80kdno4pyq-kxornjlf1521512613-sonar.xz.fbcdn.net^
 ||f6f4.sh.1255851209.clb.myqcloud.com^
@@ -115505,7 +115448,6 @@
 ||fishingcapitol.com^
 ||fishingjoy.com^
 ||fishingmarkets.com^
-||fishings.biz^
 ||fishingstore.club^
 ||fishlee.net^
 ||fishmobi.com^
@@ -127110,7 +127052,6 @@
 ||gogofly.com^
 ||gogohomla.com^
 ||gogole.com^
-||gogolinux.com^
 ||gogolos23.page.link^
 ||gogooffer.com^
 ||gogoqq.com^
@@ -132010,7 +131951,6 @@
 ||gxcsfc.com^
 ||gxcskj.com^
 ||gxcsmed.com^
-||gxcsmx.com^
 ||gxcsycj.com^
 ||gxcsypm.com^
 ||gxcszm.com^
@@ -133153,7 +133093,6 @@
 ||gxty.ltd^
 ||gxtydt.com^
 ||gxtydzqy.com^
-||gxtyjc.com^
 ||gxtykj.com^
 ||gxtyw.com^
 ||gxtywj.com^
@@ -134903,6 +134842,7 @@
 ||haishuokj.com^
 ||haishuu.com^
 ||haita.io^
+||haita.tv^
 ||haitaibrowser.com^
 ||haitaichina.com^
 ||haitakuajing.com^
@@ -137138,7 +137078,6 @@
 ||hebbc.org^
 ||hebbr.com^
 ||hebca.com^
-||hebcar.com^
 ||hebe-sale.shop^
 ||hebe-sell.shop^
 ||hebe-sprzedaz.shop^
@@ -137549,6 +137488,7 @@
 ||hellogithub.com^
 ||hellogitlab.com^
 ||helloglobal.com^
+||hellogroup.com^
 ||hellogroup.vip^
 ||hellogslb.com^
 ||hellohandmade.live^
@@ -139025,7 +138965,6 @@
 ||hiofd.com^
 ||hiomiexa.site^
 ||hiosjworjakaodakoad.site^
-||hiosu.com^
 ||hip-engineering.com^
 ||hiparking.com^
 ||hipc123.com^
@@ -139927,7 +139866,6 @@
 ||hnlbdl.com^
 ||hnlens.com^
 ||hnliangku.com^
-||hnlipu.com^
 ||hnlshm.com^
 ||hnltcw.com^
 ||hnlxq.com^
@@ -153913,7 +153851,6 @@
 ||iter168.com^
 ||iterable.com^#Iterable^-^Tracker^
 ||iterationsneon.cfd^
-||itest.info^
 ||itest.qm.tencent.com^
 ||itetc.org^
 ||itexamprep.com^
@@ -154466,7 +154403,6 @@
 ||iydsj.com^
 ||iydu.net^
 ||iyemao.cc^
-||iyeren.com^
 ||iyiji.com^
 ||iyikou.com^
 ||iyilikvakti.net^
@@ -156535,7 +156471,6 @@
 ||jiaoyu361.com^
 ||jiaoyuangroup.com^
 ||jiaoyumao.com^
-||jiaoyundiandongmen.com^
 ||jiaoyunw.com^
 ||jiaoyuwo.com^
 ||jiaoyuzhan.net^
@@ -156553,7 +156488,6 @@
 ||jiashejianyan.com^
 ||jiashengguangdian.com^
 ||jiashida5618.com^
-||jiashiguoji168.com^
 ||jiashuangkuaizi.com^
 ||jiashuba.com^
 ||jiashule.com^
@@ -160782,6 +160716,7 @@
 ||jxic.com^
 ||jximage.com^
 ||jximo.shop^
+||jxinplay.com^
 ||jxjatv.com^
 ||jxjdgy.com^
 ||jxjee.com^
@@ -171723,7 +171658,6 @@
 ||lhh.la^
 ||lhhy.net^
 ||lhihg.com^
-||lhjol.com^
 ||lhjy.net^
 ||lhjyw.vip^
 ||lhjzlw.com^
@@ -185494,7 +185428,6 @@
 ||mianzhouhotel.com^
 ||miao15777790078.com^
 ||miaobe.com^
-||miaobige.com^
 ||miaoche.com^
 ||miaocode.com^
 ||miaodiyun.com^
@@ -185614,7 +185547,6 @@
 ||michong.com^
 ||michplay.com^
 ||mickigrimland.com^
-||miclle.com^
 ||micloud.xiaomi.com^
 ||micloud.xiaomi.net^
 ||mico.io^
@@ -199290,6 +199222,7 @@
 ||mocartoon.com^
 ||mocbezkabla.com^
 ||mocciunmis.cyou^
+||mocdn.net^
 ||mochafengbao.com^
 ||mochateam.com^
 ||mochi.website^
@@ -203655,7 +203588,6 @@
 ||myp-lecture-am.com^
 ||myp-sharedocu-statements-projects-e1565c5e.vercel.app^
 ||myp17.com^
-||myp2pch.net^
 ||mypaas.com^
 ||mypackagearrival.com^
 ||mypackagelogistics.com^
@@ -206733,7 +206665,6 @@
 ||netimedic.store^
 ||netimeteru.site^
 ||netinfi.net^
-||netingcn.com^
 ||netinovazen.site^
 ||netisibrain.site^
 ||netitest.com^
@@ -211648,7 +211579,6 @@
 ||nox-eukurier.com^
 ||noxepalakimiloki.life^
 ||noxgroup.com^
-||noxpadelsale.com^
 ||noxuvel.net^
 ||noxxxx.com^
 ||noyadsquea.store^
@@ -211969,6 +211899,7 @@
 ||nswzs.com^
 ||nsxakrdd.shop^
 ||nsxdns.com^
+||nsxdns.net^
 ||nsxww.com^
 ||nsydt.com^
 ||nsymthrwt.com^
@@ -215081,7 +215012,6 @@
 ||oilzero.nl^
 ||oilzero.org^
 ||oimynaxai.net^
-||oinbag.com^
 ||oincp.com^
 ||oindevista.site^
 ||oinpmrtk.shop^
@@ -221787,7 +221717,6 @@
 ||ouchengzl.com^
 ||oucode.com^
 ||oudapay.com^
-||oudas.tech^
 ||oudcandlekih.top^
 ||oudianyun.com^
 ||ouest--france.fr^
@@ -239044,7 +238973,6 @@
 ||putzmeister.live^
 ||putzvneaumqi-bohfrgzkfexn.firebaseapp.com^
 ||putzvneaumqi-bohfrgzkfexn.web.app^
-||puusa.net^
 ||puvarqoexa.site^
 ||puvexon.net^
 ||puvive.digital^
@@ -239595,7 +239523,6 @@
 ||qbgkebnz.shop^
 ||qbgxl.com^
 ||qbide.com^
-||qbihui.com^
 ||qbit-ai.online^
 ||qbit-ai.space^
 ||qbita.space^
@@ -241511,7 +241438,6 @@
 ||qq1398.com^
 ||qq163.cc^
 ||qq163.com^
-||qq190.com^
 ||qq190.net^
 ||qq2356.com^
 ||qq260.com^
@@ -241664,7 +241590,6 @@
 ||qqwebapp.com^
 ||qqwiki.com^
 ||qqwinner.com^
-||qqwjx.com^
 ||qqwmba.net^
 ||qqwmly.com^
 ||qqwwr.com^
@@ -243557,7 +243482,6 @@
 ||qyloxentra.net^
 ||qyloxentratrade.com^
 ||qymdb.com^
-||qymgc.com^
 ||qynjj.com^
 ||qynkj82lkww-xlzgbwur-7m1m3b-qynk41p.pages.dev^
 ||qynx-ai.com^
@@ -251282,6 +251206,7 @@
 ||rottentomatoes.fr^
 ||rotudya.pro^
 ||rouding.com^
+||roudns.com^
 ||rouet-montivoire.live^
 ||rouetmontivoire-fr.live^
 ||rouetmontivoire.com^
@@ -251630,7 +251555,6 @@
 ||rrxf.online^
 ||rrxiu.cc^
 ||rrxiu.me^
-||rrxiu.net^
 ||rrzu.com^
 ||rrzuji.com^
 ||rrzwl.com^
@@ -260293,7 +260217,6 @@
 ||sfascscaca.store^
 ||sfata.com^
 ||sfazimopoth.lovable.app^
-||sfb-100.com^
 ||sfbest.com^
 ||sfbuy.com^
 ||sfc9g4ddv7.com^
@@ -262065,7 +261988,6 @@
 ||shhella.com^
 ||shhenghesh.com^
 ||shheywow.com^
-||shhezhenzszy.com^
 ||shhic.com^
 ||shhigher.com^
 ||shhkcc.com^
@@ -264217,7 +264139,6 @@
 ||silodev.info^
 ||siloon.com^
 ||silucar.com^
-||siludao.com^
 ||siluecai.com^
 ||siluke.cc^
 ||siluke.info^
@@ -265228,7 +265149,6 @@
 ||sjwt.net^
 ||sjwtlm.com^
 ||sjwx.info^
-||sjxinxiwang.com^
 ||sjxphfhp.shop^
 ||sjxqn.com^
 ||sjxs.la^
@@ -270199,7 +270119,6 @@
 ||spcollege.m.facebook.com^
 ||spcywang.com^
 ||spdbh5.com^
-||spdbuser.com^
 ||spdcat.com^
 ||spdex.com^
 ||spdiy.com^
@@ -281363,7 +281282,6 @@
 ||tcy365.net^
 ||tcyad.com^
 ||tcyazilim.com^
-||tcyfw.com^
 ||tcylgslb.com^
 ||tczj.net^
 ||tczmled.com^
@@ -291307,7 +291225,6 @@
 ||treasuyrprime.com^
 ||treatgut.com^
 ||treatsbytesayold.firebaseapp.com^
-||treazr.store^
 ||trebeca.site^
 ||trebecaas.site^
 ||trebecrtvs.site^
@@ -293040,7 +292957,6 @@
 ||tsinghuaic.com^
 ||tsinghuajournals.com^
 ||tsinghuan.com^
-||tsinghuawoman.com^
 ||tsinghuawuxigz.net^
 ||tsinghydrogen.com^
 ||tsingj.com^
@@ -297010,7 +296926,6 @@
 ||unn114.com^
 ||unnapecoso.cyou^
 ||unncahs.net^
-||unnnnn.com^
 ||uno-x.facebook.com^
 ||unoadsrv.com^#Adtelligent^-^Tracker^
 ||unobsstase.store^
@@ -298036,7 +297951,6 @@
 ||usiminas-ipatinga-u002.sistemastorage.com.br^
 ||using.club^
 ||usingwin.com^
-||usitour.com^
 ||usitrip.com^
 ||usittoro.wixstudio.com^
 ||usiudsjiaddaidida.com^
@@ -305331,7 +305245,6 @@
 ||vipshopyao.com^
 ||vipshou.com^
 ||vipsignalsfx.com^
-||vipsinaapp.com^
 ||vipskill.com^
 ||vipslib.com^
 ||vipsmt.com^
@@ -308317,7 +308230,6 @@
 ||wangchujiang.com^
 ||wangchunsheng.com^
 ||wangcms.com^
-||wangdafeed.com^
 ||wangdahn.com^
 ||wangdai114.com^
 ||wangdai555.com^
@@ -313611,7 +313523,6 @@
 ||winvora-casino.fr^
 ||winvora.fr^
 ||winvoracasino.fr^
-||winvvv.com^
 ||winwaybusiness.com^
 ||winwebmail.com^
 ||winwin-casinos.fr^
@@ -314077,7 +313988,6 @@
 ||wlnh.net^
 ||wlnjsb.com^
 ||wlnmp.com^
-||wlnnosu.xyz^
 ||wloczesie.pl^
 ||wlodarczyk-piano-art.base44.app^
 ||wlol.com^
@@ -322980,7 +322890,6 @@
 ||xima.tv^
 ||ximalaya.com^
 ||ximalaya.fm^
-||ximalaya.men^
 ||ximalaya.tv^
 ||ximalayadata.com^
 ||ximalayaos.com^
@@ -328231,7 +328140,6 @@
 ||ydcb.com^
 ||ydce.com^
 ||ydcloud.cc^
-||yddlgw.com^
 ||yddsha2.com^
 ||yddtiyu.com^
 ||yddxkj.com^
@@ -329256,7 +329164,6 @@
 ||yiminw.com^
 ||yiminyy.com^
 ||yimisoft.com^
-||yimitongxue.com^
 ||yimiyisu.com^
 ||yimqj-bqo-w75-5qug-7u11vw.pages.dev^
 ||yimtcz.divexplorers.pl^
@@ -334365,7 +334272,6 @@
 ||zbhouse.com^
 ||zbhuafx.com^
 ||zbii.com^
-||zbinfo.net^
 ||zbintel.com^
 ||zbird.com^
 ||zbisq.com^
@@ -335876,7 +335782,6 @@
 ||zhaiba.com^
 ||zhaibao.vip^
 ||zhaibian.com^
-||zhaidou.com^
 ||zhaifun.zennailspabeaumont.com^
 ||zhaihai.com^
 ||zhaijis.com^
@@ -337437,7 +337342,6 @@
 ||zhycn.com^
 ||zhyczx.com^
 ||zhyd.me^
-||zhyg.org^
 ||zhyi828.com^
 ||zhylwx.vip^
 ||zhylyy.com^
@@ -340604,7 +340508,6 @@
 ||zykj0668.com^
 ||zykjct.com^
 ||zykjgame.com^
-||zykjnet.com^
 ||zykpic.com^
 ||zykran-vault-ai.de^
 ||zykranvault-ai-com.financecryptoworld.com^
