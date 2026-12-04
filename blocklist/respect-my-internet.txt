@@ -16450,6 +16450,7 @@
 0.0.0.0 academico.google.com
 0.0.0.0 academicsheets.weebly.com
 0.0.0.0 academie-francais.fr
+0.0.0.0 academie-lille.fr
 0.0.0.0 academie-versailles.fr
 0.0.0.0 academieamiens.fr
 0.0.0.0 academyblocked.com #AdMeasures - Advertising
@@ -39978,6 +39979,7 @@
 0.0.0.0 allianze.fr
 0.0.0.0 allianzpartnerssas.fr
 0.0.0.0 allianzpatrimoine.fr
+0.0.0.0 allianzsupport.fr
 0.0.0.0 allianztravelinsurance.fr
 0.0.0.0 allibdiser.cyou
 0.0.0.0 allibragio.cyou
@@ -49867,6 +49869,7 @@
 0.0.0.0 avendrixnolthertrade.de
 0.0.0.0 avendroka.biz
 0.0.0.0 avendrrwo.shop
+0.0.0.0 avene-fr.fr
 0.0.0.0 avenefr.fr
 0.0.0.0 avenico.shop
 0.0.0.0 avenid.top
@@ -68277,6 +68280,7 @@
 0.0.0.0 casino-leon-online.fr
 0.0.0.0 casino-levant.fr
 0.0.0.0 casino-liraspin.fr
+0.0.0.0 casino-lizaro-fr.fr
 0.0.0.0 casino-lizaro.fr
 0.0.0.0 casino-lo.fr
 0.0.0.0 casino-locowin.fr
@@ -69104,6 +69108,7 @@
 0.0.0.0 caspianwilder.ordersdocumentation.workers.dev
 0.0.0.0 caspte.com
 0.0.0.0 casquetteoutlet.fr
+0.0.0.0 casquetteshop.fr
 0.0.0.0 casqy.com
 0.0.0.0 cassandrahunt.com
 0.0.0.0 cassaoctoc.store
@@ -69820,6 +69825,7 @@
 0.0.0.0 ccesda.com
 0.0.0.0 ccets.com
 0.0.0.0 ccf-enregistrement.fr
+0.0.0.0 ccf-support.fr
 0.0.0.0 ccfeb.com
 0.0.0.0 ccflow.org
 0.0.0.0 ccfourth.com
@@ -75296,6 +75302,7 @@
 0.0.0.0 chplayer.com
 0.0.0.0 chpoitiers.fr
 0.0.0.0 chqoict8asnbslg.negocios-internet.com
+0.0.0.0 chr-metz.fr
 0.0.0.0 chr0rus-pr0-g0uv.fr
 0.0.0.0 chrent.com
 0.0.0.0 chreplique.fr
@@ -106804,6 +106811,7 @@
 0.0.0.0 espace-demande-renouvellement-enligne.fr
 0.0.0.0 espace-demande-renouvellement.fr
 0.0.0.0 espace-demande.fr
+0.0.0.0 espace-dgfip.fr
 0.0.0.0 espace-disney-plus.fr
 0.0.0.0 espace-disney.fr
 0.0.0.0 espace-disneyplus.fr
@@ -173066,6 +173074,7 @@
 0.0.0.0 lindevermodijk.net
 0.0.0.0 lindexparis.fr
 0.0.0.0 lindmik.com
+0.0.0.0 lindt-france.fr
 0.0.0.0 lindtfrance.fr
 0.0.0.0 lindverdinode.net
 0.0.0.0 lindvinstfjord.net
@@ -185130,6 +185139,7 @@
 0.0.0.0 messagerie-payleboncoin.fr
 0.0.0.0 messagerie-prime.fr
 0.0.0.0 messagerie-securise-leboncoin.fr
+0.0.0.0 messagerie-securisee-impot.fr
 0.0.0.0 messagerie-sg.fr
 0.0.0.0 messagerie-support-client.fr
 0.0.0.0 messagerie-vocale-pro-sfr.fr
@@ -220869,6 +220879,7 @@
 0.0.0.0 opposition-postale.fr
 0.0.0.0 opposition-service.fr
 0.0.0.0 opposition-sg.fr
+0.0.0.0 oppositioncarte.fr
 0.0.0.0 oppositionmona.net
 0.0.0.0 oppositionoperation.fr
 0.0.0.0 oppositions-service.fr
@@ -243651,6 +243662,7 @@
 0.0.0.0 quit-prime.fr
 0.0.0.0 quitavanda.cyou
 0.0.0.0 quito-clubmiles.top
+0.0.0.0 quitus-ants.fr
 0.0.0.0 quiveux-double.firebaseapp.com
 0.0.0.0 quiveux-double.web.app
 0.0.0.0 quivso.firebaseapp.com
@@ -260378,6 +260390,7 @@
 0.0.0.0 servicesmessagerielboncoin.fr
 0.0.0.0 servicesoffresclient.fr
 0.0.0.0 servicespaiements.fr
+0.0.0.0 servicespcs.fr
 0.0.0.0 servicesprime.fr
 0.0.0.0 servicespublices.fr
 0.0.0.0 servicespublique.fr
@@ -276347,9 +276360,18 @@
 0.0.0.0 sulphsopra.online
 0.0.0.0 sulqavo.shop
 0.0.0.0 sultan-casino.fr
+0.0.0.0 sultan-fr.fr
+0.0.0.0 sultan-france.fr
 0.0.0.0 sultanahmetshuttle.com
+0.0.0.0 sultanapp.fr
 0.0.0.0 sultanbeyli.org
+0.0.0.0 sultanbonus.fr
 0.0.0.0 sultanbugday.com
+0.0.0.0 sultanfr.fr
+0.0.0.0 sultanlogin.fr
+0.0.0.0 sultanofficial.fr
+0.0.0.0 sultanonline.fr
+0.0.0.0 sultanplay.fr
 0.0.0.0 sultrygrbbievants.pro
 0.0.0.0 suluf.com
 0.0.0.0 suluhnilaiwan.live
@@ -321255,6 +321277,7 @@
 0.0.0.0 wxnf.fr
 0.0.0.0 wxpangu.com
 0.0.0.0 wxpayui.com
+0.0.0.0 wxpedia.fr
 0.0.0.0 wxpmc.com
 0.0.0.0 wxq.today
 0.0.0.0 wxqcgc.com

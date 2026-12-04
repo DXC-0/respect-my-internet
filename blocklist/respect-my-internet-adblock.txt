@@ -16448,6 +16448,7 @@
 ||academico.google.com^
 ||academicsheets.weebly.com^
 ||academie-francais.fr^
+||academie-lille.fr^
 ||academie-versailles.fr^
 ||academieamiens.fr^
 ||academyblocked.com^#AdMeasures^-^Advertising^
@@ -39976,6 +39977,7 @@
 ||allianze.fr^
 ||allianzpartnerssas.fr^
 ||allianzpatrimoine.fr^
+||allianzsupport.fr^
 ||allianztravelinsurance.fr^
 ||allibdiser.cyou^
 ||allibragio.cyou^
@@ -49865,6 +49867,7 @@
 ||avendrixnolthertrade.de^
 ||avendroka.biz^
 ||avendrrwo.shop^
+||avene-fr.fr^
 ||avenefr.fr^
 ||avenico.shop^
 ||avenid.top^
@@ -68275,6 +68278,7 @@
 ||casino-leon-online.fr^
 ||casino-levant.fr^
 ||casino-liraspin.fr^
+||casino-lizaro-fr.fr^
 ||casino-lizaro.fr^
 ||casino-lo.fr^
 ||casino-locowin.fr^
@@ -69102,6 +69106,7 @@
 ||caspianwilder.ordersdocumentation.workers.dev^
 ||caspte.com^
 ||casquetteoutlet.fr^
+||casquetteshop.fr^
 ||casqy.com^
 ||cassandrahunt.com^
 ||cassaoctoc.store^
@@ -69818,6 +69823,7 @@
 ||ccesda.com^
 ||ccets.com^
 ||ccf-enregistrement.fr^
+||ccf-support.fr^
 ||ccfeb.com^
 ||ccflow.org^
 ||ccfourth.com^
@@ -75294,6 +75300,7 @@
 ||chplayer.com^
 ||chpoitiers.fr^
 ||chqoict8asnbslg.negocios-internet.com^
+||chr-metz.fr^
 ||chr0rus-pr0-g0uv.fr^
 ||chrent.com^
 ||chreplique.fr^
@@ -106802,6 +106809,7 @@
 ||espace-demande-renouvellement-enligne.fr^
 ||espace-demande-renouvellement.fr^
 ||espace-demande.fr^
+||espace-dgfip.fr^
 ||espace-disney-plus.fr^
 ||espace-disney.fr^
 ||espace-disneyplus.fr^
@@ -173064,6 +173072,7 @@
 ||lindevermodijk.net^
 ||lindexparis.fr^
 ||lindmik.com^
+||lindt-france.fr^
 ||lindtfrance.fr^
 ||lindverdinode.net^
 ||lindvinstfjord.net^
@@ -185128,6 +185137,7 @@
 ||messagerie-payleboncoin.fr^
 ||messagerie-prime.fr^
 ||messagerie-securise-leboncoin.fr^
+||messagerie-securisee-impot.fr^
 ||messagerie-sg.fr^
 ||messagerie-support-client.fr^
 ||messagerie-vocale-pro-sfr.fr^
@@ -220867,6 +220877,7 @@
 ||opposition-postale.fr^
 ||opposition-service.fr^
 ||opposition-sg.fr^
+||oppositioncarte.fr^
 ||oppositionmona.net^
 ||oppositionoperation.fr^
 ||oppositions-service.fr^
@@ -243649,6 +243660,7 @@
 ||quit-prime.fr^
 ||quitavanda.cyou^
 ||quito-clubmiles.top^
+||quitus-ants.fr^
 ||quiveux-double.firebaseapp.com^
 ||quiveux-double.web.app^
 ||quivso.firebaseapp.com^
@@ -260376,6 +260388,7 @@
 ||servicesmessagerielboncoin.fr^
 ||servicesoffresclient.fr^
 ||servicespaiements.fr^
+||servicespcs.fr^
 ||servicesprime.fr^
 ||servicespublices.fr^
 ||servicespublique.fr^
@@ -276345,9 +276358,18 @@
 ||sulphsopra.online^
 ||sulqavo.shop^
 ||sultan-casino.fr^
+||sultan-fr.fr^
+||sultan-france.fr^
 ||sultanahmetshuttle.com^
+||sultanapp.fr^
 ||sultanbeyli.org^
+||sultanbonus.fr^
 ||sultanbugday.com^
+||sultanfr.fr^
+||sultanlogin.fr^
+||sultanofficial.fr^
+||sultanonline.fr^
+||sultanplay.fr^
 ||sultrygrbbievants.pro^
 ||suluf.com^
 ||suluhnilaiwan.live^
@@ -321253,6 +321275,7 @@
 ||wxnf.fr^
 ||wxpangu.com^
 ||wxpayui.com^
+||wxpedia.fr^
 ||wxpmc.com^
 ||wxq.today^
 ||wxqcgc.com^
