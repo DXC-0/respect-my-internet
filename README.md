@@ -1,3 +1,11 @@
+## Deprecation Notice
+
+This blocklist is deprecated and will be archived on 2027-01-01.
+
+If you rely on it, please open an issue to voice your interest, or fork the repository and maintain the pipelines yourself if needed.
+
+Thank you for your support.
+
 # RESPECT-MY-INTERNET
 
 > Privacy is important to you, as I understand you, the internet has become a trash can, filled with big companies wanting to retrieve your data. Surfing the internet is like getting naked on the street. Here I suggest you dress lol! Say goodbye to all gafam, trackers, advertisements, disrespectful services and I will gradually add the CTI feeds, malware, so that you are protected automatically. Formats are available for OpenSnitch, uBlock, and AdGuard.
