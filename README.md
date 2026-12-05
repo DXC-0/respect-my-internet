@@ -1,10 +1,9 @@
-## Deprecation Notice
-
-This blocklist is deprecated and will be archived on 2027-01-01.
-
-If you rely on it, please open an issue to voice your interest, or fork the repository and maintain the pipelines yourself if needed.
-
-Thank you for your support.
+> [!WARNING]
+> **Deprecation Notice:** This blocklist is deprecated and will be removed on 2027-01-01.
+>
+> If you rely on it, please open an issue to voice your interest, or fork the repository and maintain the pipelines yourself if needed.
+>
+> Thank you for your support.
 
 # RESPECT-MY-INTERNET
 
