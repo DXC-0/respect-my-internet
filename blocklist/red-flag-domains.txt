@@ -1576,6 +1576,7 @@
 0.0.0.0 airbuds.fr
 0.0.0.0 airbus-france.fr
 0.0.0.0 airbus-helicopter.fr
+0.0.0.0 airbus42.fr
 0.0.0.0 airbusds.fr
 0.0.0.0 airbusfr.fr
 0.0.0.0 airbuslog.fr
@@ -7442,6 +7443,7 @@
 0.0.0.0 brocodepot.fr
 0.0.0.0 brokercargo-group.fr
 0.0.0.0 brokking.fr
+0.0.0.0 brompton-france.fr
 0.0.0.0 brooks-france.fr
 0.0.0.0 brooks-soldes.fr
 0.0.0.0 brooksbrothersfrance.fr
@@ -7571,6 +7573,7 @@
 0.0.0.0 burgundywineservice.fr
 0.0.0.0 burkina24.fr
 0.0.0.0 burley.fr
+0.0.0.0 burnnorblaze-france.fr
 0.0.0.0 bursorama.fr
 0.0.0.0 burton-fr.fr
 0.0.0.0 burton-france.fr
@@ -18961,6 +18964,7 @@
 0.0.0.0 govee-france.fr
 0.0.0.0 government.wf
 0.0.0.0 govfr.fr
+0.0.0.0 govt.fr
 0.0.0.0 govu.fr
 0.0.0.0 gowin-casino.fr
 0.0.0.0 gowincasino.fr
@@ -22035,6 +22039,7 @@
 0.0.0.0 keolis-angers.fr
 0.0.0.0 kep-france.fr
 0.0.0.0 kepass.fr
+0.0.0.0 kerastasefrance.fr
 0.0.0.0 kettler-france.fr
 0.0.0.0 kevassu.fr
 0.0.0.0 kevlaardiet.fr
@@ -36120,6 +36125,7 @@
 0.0.0.0 service-maladies.fr
 0.0.0.0 service-mesamendes-antai.fr
 0.0.0.0 service-messagerie-leboncoin.fr
+0.0.0.0 service-messageriepay01.fr
 0.0.0.0 service-mma.fr
 0.0.0.0 service-mondiai-relai.fr
 0.0.0.0 service-mondial-relai.fr
@@ -37797,6 +37803,7 @@
 0.0.0.0 societesgenerales.fr
 0.0.0.0 societesuspecte.fr
 0.0.0.0 societgenera.fr
+0.0.0.0 societiegenerale.fr
 0.0.0.0 socigenebanque.fr
 0.0.0.0 socigeneral.fr
 0.0.0.0 socigenerale.fr
@@ -40547,6 +40554,7 @@
 0.0.0.0 total-casino.fr
 0.0.0.0 total-energies-careers.fr
 0.0.0.0 total-fioul.fr
+0.0.0.0 total-fleet-services.fr
 0.0.0.0 total-groupe.fr
 0.0.0.0 totalanergies.fr
 0.0.0.0 totalbet-casino.fr
