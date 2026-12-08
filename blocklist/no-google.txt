@@ -6761,7 +6761,6 @@
 0.0.0.0 store.nest.com
 0.0.0.0 support-assets.nest.com
 0.0.0.0 support.nest.com
-0.0.0.0 tephra.ft.nest.com
 0.0.0.0 time.nest.com
 0.0.0.0 training.nest.com
 0.0.0.0 updates.nest.com
