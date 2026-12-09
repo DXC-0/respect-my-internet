@@ -108,6 +108,8 @@
 0.0.0.0 1spin4win.fr
 0.0.0.0 1tortuga.fr
 0.0.0.0 1win-1.fr
+0.0.0.0 1win-acces-direct-france.fr
+0.0.0.0 1win-acces.fr
 0.0.0.0 1win-bonus.fr
 0.0.0.0 1win-casino.fr
 0.0.0.0 1win-casinos.fr
@@ -118,6 +120,8 @@
 0.0.0.0 1win-france.fr
 0.0.0.0 1win-login.fr
 0.0.0.0 1win-promo.fr
+0.0.0.0 1win-securise.fr
+0.0.0.0 1win-tours-gratuits.fr
 0.0.0.0 1win.pm
 0.0.0.0 1win.re
 0.0.0.0 1win.tf
@@ -673,6 +677,7 @@
 0.0.0.0 acceder-prime.fr
 0.0.0.0 acceprivee-moncompte.fr
 0.0.0.0 acceptation-payement-boncoin-ile-france.fr
+0.0.0.0 acces-afkspin.fr
 0.0.0.0 acces-ameli-info.fr
 0.0.0.0 acces-ameli.fr
 0.0.0.0 acces-amendesgouv.fr
@@ -714,6 +719,8 @@
 0.0.0.0 accesconcert.fr
 0.0.0.0 accesdesign.fr
 0.0.0.0 accesdgfip.fr
+0.0.0.0 accesluckyblock.fr
+0.0.0.0 accesmagicalspin.fr
 0.0.0.0 accesmescomptes.fr
 0.0.0.0 accesperso-voscompte.fr
 0.0.0.0 accesproban-postaleclienpro.fr
@@ -727,6 +734,7 @@
 0.0.0.0 accessorizeparis.fr
 0.0.0.0 accesswebmail-orangepluse.fr
 0.0.0.0 accestore.fr
+0.0.0.0 accesvincispin.fr
 0.0.0.0 acceuil-ameli.fr
 0.0.0.0 acceuil-amendes.fr
 0.0.0.0 acceuil-caf.fr
@@ -6296,6 +6304,8 @@
 0.0.0.0 betsat.fr
 0.0.0.0 betsbunny.fr
 0.0.0.0 betscarab-casino.fr
+0.0.0.0 betscarab1.fr
+0.0.0.0 betscarab2.fr
 0.0.0.0 betscarabcasino.fr
 0.0.0.0 betsclic.fr
 0.0.0.0 betscore-fr.fr
@@ -6473,6 +6483,7 @@
 0.0.0.0 bigclash-onlline.fr
 0.0.0.0 bigclash-review.fr
 0.0.0.0 bigclash-slot.fr
+0.0.0.0 bigclash-vip.fr
 0.0.0.0 bigclash1.fr
 0.0.0.0 bigclash3.fr
 0.0.0.0 bigclash4.fr
@@ -6606,6 +6617,7 @@
 0.0.0.0 billionairespin-france.fr
 0.0.0.0 billionairespin-online.fr
 0.0.0.0 billionairespin2.fr
+0.0.0.0 billionairespinbet.fr
 0.0.0.0 billionairespincasino.fr
 0.0.0.0 billionairetissu.fr
 0.0.0.0 billioner-spin-casino.fr
@@ -7794,6 +7806,7 @@
 0.0.0.0 caf-remboursement.fr
 0.0.0.0 caf-seinesaintdenis.fr
 0.0.0.0 caf33.fr
+0.0.0.0 caf92-caf.fr
 0.0.0.0 caf94.fr
 0.0.0.0 cafcharleville.fr
 0.0.0.0 cafconnect.fr
@@ -12326,6 +12339,7 @@
 0.0.0.0 connexion-macaf.fr
 0.0.0.0 connexion-mescomptes.fr
 0.0.0.0 connexion-mgen.fr
+0.0.0.0 connexion-midasluck.fr
 0.0.0.0 connexion-moncompte.fr
 0.0.0.0 connexion-netfiix.fr
 0.0.0.0 connexion-netflix.fr
@@ -12334,6 +12348,7 @@
 0.0.0.0 connexion-ntlx.fr
 0.0.0.0 connexion-orange-renouvellement.fr
 0.0.0.0 connexion-orange.fr
+0.0.0.0 connexion-oscarspin.fr
 0.0.0.0 connexion-particulier-sg.fr
 0.0.0.0 connexion-particuliers-n.fr
 0.0.0.0 connexion-particuliers-sg.fr
@@ -12352,7 +12367,9 @@
 0.0.0.0 connexion-societegenerale.fr
 0.0.0.0 connexion-suivi-colis.fr
 0.0.0.0 connexion-support.fr
+0.0.0.0 connexion-thor-fortune.fr
 0.0.0.0 connexion-validation.fr
+0.0.0.0 connexion-vegas-plus.fr
 0.0.0.0 connexion-verification.fr
 0.0.0.0 connexion-vitale.fr
 0.0.0.0 connexionalexandercasino.fr
@@ -12368,6 +12385,7 @@
 0.0.0.0 connexionespaceclient.fr
 0.0.0.0 connexionespacepersomaj.fr
 0.0.0.0 connexionlbc.fr
+0.0.0.0 connexionmegawin.fr
 0.0.0.0 connexionmobile.fr
 0.0.0.0 connexionnetflix.fr
 0.0.0.0 connexionolympecasinofr.fr
@@ -12708,6 +12726,7 @@
 0.0.0.0 coolzino-fra.fr
 0.0.0.0 coolzino-france-fr.fr
 0.0.0.0 coolzino-online.fr
+0.0.0.0 coolzino3.fr
 0.0.0.0 coolzinocasina.fr
 0.0.0.0 coolzinocasino-fr.fr
 0.0.0.0 coolzinocasino1.fr
@@ -13081,6 +13100,7 @@
 0.0.0.0 creditagricole-contact.fr
 0.0.0.0 creditagricole-departement.fr
 0.0.0.0 creditagricole-formulaire-remboursement.fr
+0.0.0.0 creditagricole-immobilier.fr
 0.0.0.0 creditagricole-pass.fr
 0.0.0.0 creditagricole-securpass.fr
 0.0.0.0 creditagricole-service.fr
@@ -13577,6 +13597,7 @@
 0.0.0.0 damblecasino.fr
 0.0.0.0 damrt.fr
 0.0.0.0 danbet.fr
+0.0.0.0 danielcasino.fr
 0.0.0.0 dannerchaussures.fr
 0.0.0.0 dansnoscoeur.fr
 0.0.0.0 darjeelin.fr
@@ -16101,6 +16122,7 @@
 0.0.0.0 essai-videoprime.fr
 0.0.0.0 essaiprime-video.fr
 0.0.0.0 essence-pas-cher.fr
+0.0.0.0 essentialsoutlet.fr
 0.0.0.0 essentialssiteofficiel.fr
 0.0.0.0 essofrance.fr
 0.0.0.0 est-r-reprogrammation.fr
@@ -16641,6 +16663,7 @@
 0.0.0.0 felixsp1n.fr
 0.0.0.0 felixspin-casino.fr
 0.0.0.0 felixspin-official.fr
+0.0.0.0 felixspin-site.fr
 0.0.0.0 felixspin1.fr
 0.0.0.0 felixspinfr.fr
 0.0.0.0 felixspinjouer.fr
@@ -17110,7 +17133,9 @@
 0.0.0.0 foyersdesaines.fr
 0.0.0.0 fp-impot-gouv-tva.fr
 0.0.0.0 fpashscore.fr
+0.0.0.0 fr-1win-bonus.fr
 0.0.0.0 fr-absys-cyborg.fr
+0.0.0.0 fr-acces-goldenpanda.fr
 0.0.0.0 fr-access.fr
 0.0.0.0 fr-actualisation-situation.fr
 0.0.0.0 fr-adameteve.fr
@@ -17344,6 +17369,7 @@
 0.0.0.0 fr-nisshamedicaltechnologiessas.fr
 0.0.0.0 fr-nomini.fr
 0.0.0.0 fr-nomios.fr
+0.0.0.0 fr-nouveau-1win.fr
 0.0.0.0 fr-nv.fr
 0.0.0.0 fr-nxotelecom.fr
 0.0.0.0 fr-olympecasino.fr
@@ -17372,6 +17398,7 @@
 0.0.0.0 fr-renouveler.fr
 0.0.0.0 fr-robocat.fr
 0.0.0.0 fr-rocketman.fr
+0.0.0.0 fr-rockyspin-nouveau.fr
 0.0.0.0 fr-roobet.fr
 0.0.0.0 fr-roobetcasino.fr
 0.0.0.0 fr-safran-nacelles.fr
@@ -17432,6 +17459,7 @@
 0.0.0.0 fr-sweet-bonanza.fr
 0.0.0.0 fr-talismania.fr
 0.0.0.0 fr-technologiemedicale.fr
+0.0.0.0 fr-test-spinbara.fr
 0.0.0.0 fr-tiktok.fr
 0.0.0.0 fr-tkhsecuritysas.fr
 0.0.0.0 fr-tortuga.fr
@@ -17447,6 +17475,7 @@
 0.0.0.0 fr-unilever.fr
 0.0.0.0 fr-uniquecasino.fr
 0.0.0.0 fr-vegashero.fr
+0.0.0.0 fr-vegasplus-jeux.fr
 0.0.0.0 fr-vegasplus.fr
 0.0.0.0 fr-veoneerfrancesas.fr
 0.0.0.0 fr-vet.fr
@@ -17462,6 +17491,7 @@
 0.0.0.0 fr1-amazon.fr
 0.0.0.0 fr1-cic.fr
 0.0.0.0 fr1-espace-cic.fr
+0.0.0.0 fr1winapp.fr
 0.0.0.0 fr856paiement-securise.fr
 0.0.0.0 fra-amunra.fr
 0.0.0.0 fra-betzino.fr
@@ -17527,6 +17557,7 @@
 0.0.0.0 france-electrodepot.fr
 0.0.0.0 france-en-ligne-sante.fr
 0.0.0.0 france-enligne-sante.fr
+0.0.0.0 france-goldenpanda-officiel.fr
 0.0.0.0 france-gouvedpl-etranger.fr
 0.0.0.0 france-gouvernement.fr
 0.0.0.0 france-govu.fr
@@ -17582,6 +17613,8 @@
 0.0.0.0 france-tortugacasino-connexion.fr
 0.0.0.0 france-travail82.fr
 0.0.0.0 france-travaill.fr
+0.0.0.0 france-vave-promo.fr
+0.0.0.0 france-vegasplus-code-bonus.fr
 0.0.0.0 france-verif-id-administration.fr
 0.0.0.0 france-verif.fr
 0.0.0.0 france-verify-connect.fr
@@ -17820,6 +17853,8 @@
 0.0.0.0 fridayrollfr.fr
 0.0.0.0 frinstant.fr
 0.0.0.0 frinstantcasino.fr
+0.0.0.0 frjouermagius.fr
+0.0.0.0 frjouervave.fr
 0.0.0.0 frlizaro.fr
 0.0.0.0 frmafia.fr
 0.0.0.0 frmaillotfoot.fr
@@ -17845,6 +17880,7 @@
 0.0.0.0 frsneakshop.fr
 0.0.0.0 frtortuga.fr
 0.0.0.0 frtortugacasino.fr
+0.0.0.0 fruitoftheloomfrance.fr
 0.0.0.0 frumzi-bonus.fr
 0.0.0.0 frumzi-casino1.fr
 0.0.0.0 frumzi-casinoo.fr
@@ -17869,6 +17905,7 @@
 0.0.0.0 frunique.fr
 0.0.0.0 fruniv-reims.fr
 0.0.0.0 frvegasino.fr
+0.0.0.0 frvegasplussite.fr
 0.0.0.0 frvpl-prime.fr
 0.0.0.0 frvr-prime.fr
 0.0.0.0 frwdossiers.fr
@@ -18478,6 +18515,7 @@
 0.0.0.0 golden-panda-app.fr
 0.0.0.0 golden-panda-bonus.fr
 0.0.0.0 golden-panda-casinos.fr
+0.0.0.0 golden-panda-code-promo.fr
 0.0.0.0 golden-panda-fr.fr
 0.0.0.0 golden-panda-fra.fr
 0.0.0.0 golden-panda-france.fr
@@ -18485,7 +18523,9 @@
 0.0.0.0 golden-panda-jeux.fr
 0.0.0.0 golden-panda-login.fr
 0.0.0.0 golden-panda-mobile.fr
+0.0.0.0 golden-panda-officiel.fr
 0.0.0.0 golden-panda-online.fr
+0.0.0.0 golden-panda-test-fr.fr
 0.0.0.0 golden-panda1.fr
 0.0.0.0 golden-panda8.fr
 0.0.0.0 golden-pandaa.fr
@@ -18568,6 +18608,8 @@
 0.0.0.0 goldenpanda-enligne.fr
 0.0.0.0 goldenpanda-fr.fr
 0.0.0.0 goldenpanda-france.fr
+0.0.0.0 goldenpanda-info-france.fr
+0.0.0.0 goldenpanda-jouer-fr.fr
 0.0.0.0 goldenpanda-login.fr
 0.0.0.0 goldenpanda-m.fr
 0.0.0.0 goldenpanda-official.fr
@@ -18619,6 +18661,7 @@
 0.0.0.0 goldentiger-casino.fr
 0.0.0.0 goldentiger.fr
 0.0.0.0 goldentiger1.fr
+0.0.0.0 goldentigerapp.fr
 0.0.0.0 goldentigercasino.fr
 0.0.0.0 goldenvegas-casino.fr
 0.0.0.0 goldenvegas-enligne.fr
@@ -21215,6 +21258,7 @@
 0.0.0.0 instagrram.fr
 0.0.0.0 instancasino.fr
 0.0.0.0 instance-chronopost.fr
+0.0.0.0 instant-bet.fr
 0.0.0.0 instant-cas1no.fr
 0.0.0.0 instant-casino-evaluation-france.fr
 0.0.0.0 instant-casino-fr.fr
@@ -21810,21 +21854,30 @@
 0.0.0.0 jouer-casinia.fr
 0.0.0.0 jouer-casino-extra.fr
 0.0.0.0 jouer-crownplay.fr
+0.0.0.0 jouer-gratowin.fr
 0.0.0.0 jouer-jackpot-bob.fr
 0.0.0.0 jouer-joker8.fr
 0.0.0.0 jouer-legianocasino.fr
+0.0.0.0 jouer-locowin.fr
+0.0.0.0 jouer-lolajack.fr
 0.0.0.0 jouer-mafia-casino.fr
 0.0.0.0 jouer-nine-casino.fr
 0.0.0.0 jouer-nirvanacasino.fr
 0.0.0.0 jouer-nvcasino-france.fr
+0.0.0.0 jouer-onlyspins.fr
+0.0.0.0 jouer-shinywilds.fr
+0.0.0.0 jouer-sportaza.fr
 0.0.0.0 jouer-swiper.fr
 0.0.0.0 jouer-talismania.fr
+0.0.0.0 jouer-win-beast.fr
 0.0.0.0 joueraucasinoargentreel.fr
 0.0.0.0 jouerbetclic.fr
 0.0.0.0 jouerbetclicfr.fr
 0.0.0.0 jouerbetzino.fr
 0.0.0.0 jouerclub.fr
 0.0.0.0 jouermafiacasino.fr
+0.0.0.0 jouerneon54.fr
+0.0.0.0 jouerspinboss.fr
 0.0.0.0 jouertowerrush.fr
 0.0.0.0 jouetdisney.fr
 0.0.0.0 jouetsclub.fr
@@ -25119,6 +25172,7 @@
 0.0.0.0 magius-casino.fr
 0.0.0.0 magius-casino1.fr
 0.0.0.0 magius-casinoofficiel.fr
+0.0.0.0 magius-compte.fr
 0.0.0.0 magius-en-ligne.fr
 0.0.0.0 magius-enligne.fr
 0.0.0.0 magius-officiel.fr
@@ -28611,6 +28665,7 @@
 0.0.0.0 newbalances.fr
 0.0.0.0 newbalancesoldes.fr
 0.0.0.0 newboots.fr
+0.0.0.0 newdealfrance.fr
 0.0.0.0 neweracasquetteparis.fr
 0.0.0.0 newerafrance.fr
 0.0.0.0 newerapascher.fr
@@ -28855,6 +28910,7 @@
 0.0.0.0 ninecasinos-fr.fr
 0.0.0.0 ninecasinos1.fr
 0.0.0.0 ninecasinosfr.fr
+0.0.0.0 ninecasinospin.fr
 0.0.0.0 ninecasinots.fr
 0.0.0.0 ninecasinou.fr
 0.0.0.0 ninecasyno.fr
@@ -35712,6 +35768,7 @@
 0.0.0.0 securiter-societe-general.fr
 0.0.0.0 securiterenforcee.fr
 0.0.0.0 securiteroutieregouv.fr
+0.0.0.0 securitesg.fr
 0.0.0.0 securitesocial-verif.fr
 0.0.0.0 securitesocialameli.fr
 0.0.0.0 securitesocialamelie.fr
@@ -36957,6 +37014,9 @@
 0.0.0.0 shiny-wilds-casino.fr
 0.0.0.0 shiny-wilds-france.fr
 0.0.0.0 shiny-wilds-officiale.fr
+0.0.0.0 shiny-wilds-s-inscrire-france.fr
+0.0.0.0 shiny-wilds-telecharger-france.fr
+0.0.0.0 shiny-wilds-web.fr
 0.0.0.0 shiny-wildsfr.fr
 0.0.0.0 shiny-wildsfrance.fr
 0.0.0.0 shinywilds-fr.fr
@@ -38226,9 +38286,11 @@
 0.0.0.0 spinbara-fr.fr
 0.0.0.0 spinbara-francais.fr
 0.0.0.0 spinbara-jouer.fr
+0.0.0.0 spinbara-mon-compte-france.fr
 0.0.0.0 spinbara-officiel.fr
 0.0.0.0 spinbara-online.fr
 0.0.0.0 spinbara-onlline.fr
+0.0.0.0 spinbara-web.fr
 0.0.0.0 spinbara2.fr
 0.0.0.0 spinbara3.fr
 0.0.0.0 spinbara777.fr
@@ -38236,6 +38298,7 @@
 0.0.0.0 spinbaracasino1.fr
 0.0.0.0 spinbarafr.fr
 0.0.0.0 spinbarafrance.fr
+0.0.0.0 spinbarajouerfrance.fr
 0.0.0.0 spinbaraonline.fr
 0.0.0.0 spinbarra.fr
 0.0.0.0 spinbetter.fr
@@ -38561,6 +38624,7 @@
 0.0.0.0 spintropolis8.fr
 0.0.0.0 spintropolisonline.fr
 0.0.0.0 spinvibe-casino.fr
+0.0.0.0 spinvibe-fr.fr
 0.0.0.0 spinvibe.fr
 0.0.0.0 spinvibecasino.fr
 0.0.0.0 spinvoyagecasino.fr
@@ -40050,6 +40114,7 @@
 0.0.0.0 teslastore.fr
 0.0.0.0 tesmskeet.fr
 0.0.0.0 test-dgfip.fr
+0.0.0.0 test-vegasplus-france.fr
 0.0.0.0 testbook.fr
 0.0.0.0 testpaypal.fr
 0.0.0.0 tevaesoldes.fr
@@ -40495,6 +40560,7 @@
 0.0.0.0 tools-prime.fr
 0.0.0.0 toonzshopfrance.fr
 0.0.0.0 top-ice-casino.fr
+0.0.0.0 top-vegasplus-fr.fr
 0.0.0.0 top10casinosenligne.fr
 0.0.0.0 top14-billetterie-lnr.fr
 0.0.0.0 topachatss.fr
@@ -41370,6 +41436,7 @@
 0.0.0.0 universitedetoulouse.fr
 0.0.0.0 universitedeversailles.fr
 0.0.0.0 universiteelsan.fr
+0.0.0.0 universitegustaveeiffel.fr
 0.0.0.0 universitelyon.fr
 0.0.0.0 universitenice.fr
 0.0.0.0 universiteparis-saclay.fr
@@ -41679,6 +41746,11 @@
 0.0.0.0 vegas-heroreview-login.fr
 0.0.0.0 vegas-nowcasino.fr
 0.0.0.0 vegas-plus-casinos.fr
+0.0.0.0 vegas-plus-en-ligne-fr.fr
+0.0.0.0 vegas-plus-mobile.fr
+0.0.0.0 vegas-plus-sans-depot-france.fr
+0.0.0.0 vegas-plus-se-connecter.fr
+0.0.0.0 vegas-plus-site-officiel-france.fr
 0.0.0.0 vegas-plus-win.fr
 0.0.0.0 vegas11.fr
 0.0.0.0 vegascrest-casino.fr
@@ -41748,6 +41820,7 @@
 0.0.0.0 vegasplus-com.fr
 0.0.0.0 vegasplus-en-ligne.fr
 0.0.0.0 vegasplus-enligne.fr
+0.0.0.0 vegasplus-experience.fr
 0.0.0.0 vegasplus-fr.fr
 0.0.0.0 vegasplus-france.fr
 0.0.0.0 vegasplus-official.fr
@@ -41758,6 +41831,8 @@
 0.0.0.0 vegaspluscasinoo.fr
 0.0.0.0 vegaspluscasinos.fr
 0.0.0.0 vegasplusfr.fr
+0.0.0.0 vegasplusseconnecterfrance.fr
+0.0.0.0 vegasplustemoignages.fr
 0.0.0.0 vegasrush.fr
 0.0.0.0 vegasslot-casino.fr
 0.0.0.0 vegasslot.fr
