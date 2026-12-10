@@ -15561,6 +15561,7 @@
 0.0.0.0 ac-limooges.fr
 0.0.0.0 ac-marseille-aix.fr
 0.0.0.0 ac-matrinique.fr
+0.0.0.0 ac-metz-nancy.fr
 0.0.0.0 ac-monptellier.fr
 0.0.0.0 ac-montepellier.fr
 0.0.0.0 ac-montpelier.fr
@@ -16517,6 +16518,7 @@
 0.0.0.0 action.mgi-es.com
 0.0.0.0 action.nuvora.top
 0.0.0.0 action.ro-mediagalaxysale.shop
+0.0.0.0 action24-24.fr
 0.0.0.0 actionantigua.com
 0.0.0.0 actioncamerafr.fr
 0.0.0.0 actionenlivraison.fr
@@ -42292,6 +42294,7 @@
 0.0.0.0 amon-online.fr
 0.0.0.0 amonapp.fr
 0.0.0.0 amonbe-t.fr
+0.0.0.0 amonbet-casino-fr.fr
 0.0.0.0 amonbet-casino.fr
 0.0.0.0 amonbet-casinos.fr
 0.0.0.0 amonbet-com.fr
@@ -49489,6 +49492,7 @@
 0.0.0.0 autodiscover.microsoft.com
 0.0.0.0 autodiscover.staging.twitch.tv
 0.0.0.0 autodiscover.whatsapp.com
+0.0.0.0 autodistribution-sas.fr
 0.0.0.0 autodl.com
 0.0.0.0 autodmp.com
 0.0.0.0 autodnsv1.com
@@ -49986,19 +49990,23 @@
 0.0.0.0 avis-antai-amende.fr
 0.0.0.0 avis-bourso-app.fr
 0.0.0.0 avis-contravention.fr
+0.0.0.0 avis-gratorama-fr.fr
 0.0.0.0 avis-is.m.facebook.com
 0.0.0.0 avis-pagejaune.fr
 0.0.0.0 avis-penal.fr
 0.0.0.0 avis-penalite.fr
 0.0.0.0 avis-penalites.fr
+0.0.0.0 avis-rocky-spin.fr
 0.0.0.0 avis-stationnement-telepaiement.fr
 0.0.0.0 avis-susp.fr
+0.0.0.0 avis-winbeast.fr
 0.0.0.0 avischina.com
 0.0.0.0 avisclient-gbdh.fr
 0.0.0.0 aviscontravention.fr
 0.0.0.0 avisdecontraventionmail.fr
 0.0.0.0 avisdexpedition.fr
 0.0.0.0 avispenalite.fr
+0.0.0.0 avisstonevegas.fr
 0.0.0.0 aviszeitmeister2026.pro
 0.0.0.0 avito.re
 0.0.0.0 avivaqueen.com
@@ -55533,6 +55541,7 @@
 0.0.0.0 betsat.fr
 0.0.0.0 betsbunny.fr
 0.0.0.0 betscarab-casino.fr
+0.0.0.0 betscarab-france.fr
 0.0.0.0 betscarab1.fr
 0.0.0.0 betscarab2.fr
 0.0.0.0 betscarabcasino.fr
@@ -68221,6 +68230,8 @@
 0.0.0.0 casiniaenligne.fr
 0.0.0.0 casiniafrance.fr
 0.0.0.0 casiniajouer.fr
+0.0.0.0 casinio.fr
+0.0.0.0 casinio1.fr
 0.0.0.0 casinmegawin.fr
 0.0.0.0 casino-007.fr
 0.0.0.0 casino-148.fr
@@ -68346,6 +68357,7 @@
 0.0.0.0 casino-komobet.fr
 0.0.0.0 casino-lab-fr.fr
 0.0.0.0 casino-labofficiel.fr
+0.0.0.0 casino-legal.fr
 0.0.0.0 casino-legendplay.fr
 0.0.0.0 casino-legiano-fr.fr
 0.0.0.0 casino-legiano.fr
@@ -99713,6 +99725,7 @@
 0.0.0.0 duospin-enligne.fr
 0.0.0.0 duospin1.fr
 0.0.0.0 duospincasino.fr
+0.0.0.0 duospintestfr.fr
 0.0.0.0 duost.com
 0.0.0.0 duosuna.lenovo.com
 0.0.0.0 duotai.net
@@ -110907,6 +110920,7 @@
 0.0.0.0 fastvinstmark.com
 0.0.0.0 fat-boss-casino.fr
 0.0.0.0 fat-pirate-fr.fr
+0.0.0.0 fat-pirate-france.fr
 0.0.0.0 fat-tail.com
 0.0.0.0 fat999.com
 0.0.0.0 fatalivideo.com
@@ -111764,6 +111778,7 @@
 0.0.0.0 felixspin-site.fr
 0.0.0.0 felixspin1.fr
 0.0.0.0 felixspinfr.fr
+0.0.0.0 felixspininfofr.fr
 0.0.0.0 felixspinjouer.fr
 0.0.0.0 felizpg.com
 0.0.0.0 fellarebol.store
@@ -120741,6 +120756,7 @@
 0.0.0.0 frfee.fr
 0.0.0.0 frfnkxpl.shop
 0.0.0.0 frgenrl1.com
+0.0.0.0 frgoldenpandainfo.fr
 0.0.0.0 frgrth.com
 0.0.0.0 frhelper.com
 0.0.0.0 friboi-swift.com
@@ -120852,6 +120868,7 @@
 0.0.0.0 frmaillotfoot.fr
 0.0.0.0 frmalina.fr
 0.0.0.0 frmedialive.fr
+0.0.0.0 frmegawinbilan.fr
 0.0.0.0 frmene.com
 0.0.0.0 frmiseajourdesinfosetdesdecouvertspourvous.fr
 0.0.0.0 frmrdo-onlline.top
@@ -121464,6 +121481,7 @@
 0.0.0.0 fufuok.com
 0.0.0.0 fugary.com
 0.0.0.0 fugetech.com
+0.0.0.0 fuggler-france.fr
 0.0.0.0 fugglerfrance.fr
 0.0.0.0 fugiat61.sbs
 0.0.0.0 fuglesoscr.store
@@ -123052,6 +123070,8 @@
 0.0.0.0 gamboge-socque.shop
 0.0.0.0 gamboge-solleret.shop
 0.0.0.0 gamboge-wimple.shop
+0.0.0.0 gambrik-casino.fr
+0.0.0.0 gambrikcasino.fr
 0.0.0.0 gamder.cc
 0.0.0.0 gamdom-cas1no.fr
 0.0.0.0 gamdom-casino.fr
@@ -127532,6 +127552,8 @@
 0.0.0.0 goldbet-france.fr
 0.0.0.0 goldbet-lion.fr
 0.0.0.0 goldbet-online.fr
+0.0.0.0 goldbet1.fr
+0.0.0.0 goldbet2.fr
 0.0.0.0 goldbetcasino.fr
 0.0.0.0 goldbetcasinofrance.fr
 0.0.0.0 goldbetfrance.fr
@@ -129067,6 +129089,7 @@
 0.0.0.0 gouv-certificatcritair.fr
 0.0.0.0 gouv-certification-air.fr
 0.0.0.0 gouv-certification.fr
+0.0.0.0 gouv-clbc.fr
 0.0.0.0 gouv-cni.fr
 0.0.0.0 gouv-connect.fr
 0.0.0.0 gouv-contact.fr
@@ -129788,6 +129811,7 @@
 0.0.0.0 gransinocasinoo.fr
 0.0.0.0 gransinoenligne.fr
 0.0.0.0 gransinofr.fr
+0.0.0.0 gransinoinfo.fr
 0.0.0.0 gransinojeux.fr
 0.0.0.0 gransinor.fr
 0.0.0.0 gransinos.fr
@@ -131507,6 +131531,7 @@
 0.0.0.0 guide-legar-us.wixstudio.com
 0.0.0.0 guide-starten.wixstudio.com
 0.0.0.0 guide-vitale.fr
+0.0.0.0 guide1winfr.fr
 0.0.0.0 guideable.top
 0.0.0.0 guideapp-ledzercdn.wixstudio.com
 0.0.0.0 guidechem.com
@@ -175281,6 +175306,7 @@
 0.0.0.0 locowin-france.fr
 0.0.0.0 locowin-online.fr
 0.0.0.0 locowin-promo.fr
+0.0.0.0 locowin-test.fr
 0.0.0.0 locowin7.fr
 0.0.0.0 locowincasino-fr.fr
 0.0.0.0 locowincasinoapp.fr
@@ -177567,6 +177593,7 @@
 0.0.0.0 lucky7evencasino.fr
 0.0.0.0 lucky8-app.fr
 0.0.0.0 lucky8-bonus.fr
+0.0.0.0 lucky8-casino-fr.fr
 0.0.0.0 lucky8-casino-france.fr
 0.0.0.0 lucky8-casino.fr
 0.0.0.0 lucky8-casinos.fr
@@ -177625,6 +177652,7 @@
 0.0.0.0 luckyaceclub-ph.com
 0.0.0.0 luckyacehub.info
 0.0.0.0 luckyair.net
+0.0.0.0 luckyblock-avis.fr
 0.0.0.0 luckyblock-casino.fr
 0.0.0.0 luckyblock-fr.fr
 0.0.0.0 luckyblock-france.fr
@@ -182081,6 +182109,7 @@
 0.0.0.0 maraeveltesse.live
 0.0.0.0 marafantini.live
 0.0.0.0 maranellospolka.com
+0.0.0.0 marantoutlet.fr
 0.0.0.0 mararun.com
 0.0.0.0 maraslioglu.net
 0.0.0.0 marathonbm.com
@@ -209092,6 +209121,7 @@
 0.0.0.0 nine-casino1.fr
 0.0.0.0 nine-casino2.fr
 0.0.0.0 nine-casinofr.fr
+0.0.0.0 nine-casinofrance.fr
 0.0.0.0 nine-casinoonline.fr
 0.0.0.0 nine-casinos-fr.fr
 0.0.0.0 nine-casinos.fr
@@ -220530,6 +220560,7 @@
 0.0.0.0 onlyspins-francais.fr
 0.0.0.0 onlyspins-france.fr
 0.0.0.0 onlyspins-officiel.fr
+0.0.0.0 onlyspins.fr
 0.0.0.0 onlyspins1.fr
 0.0.0.0 onlyspins2.fr
 0.0.0.0 onlyspinscasino-fr.fr
@@ -220538,6 +220569,7 @@
 0.0.0.0 onlyspinss-fr.fr
 0.0.0.0 onlyspinss-france.fr
 0.0.0.0 onlyspinss.fr
+0.0.0.0 onlyspinstop.fr
 0.0.0.0 onlyspinz.fr
 0.0.0.0 onlystem.com
 0.0.0.0 onlywem.com
@@ -222152,6 +222184,7 @@
 0.0.0.0 oscarspin-fr.fr
 0.0.0.0 oscarspin-france.fr
 0.0.0.0 oscarspin-login.fr
+0.0.0.0 oscarspin-top.fr
 0.0.0.0 oscarspincasino.fr
 0.0.0.0 oscarspincasinos.fr
 0.0.0.0 oscarspinfr.fr
@@ -225057,6 +225090,7 @@
 0.0.0.0 paragonvirexonsystem.shop
 0.0.0.0 paragoosefrance.fr
 0.0.0.0 paragooseofficial.fr
+0.0.0.0 paragooseofficials.fr
 0.0.0.0 paragooseofficiel.fr
 0.0.0.0 paraisodosorriso.com.br
 0.0.0.0 parajonline.shop
@@ -251187,6 +251221,7 @@
 0.0.0.0 rnac.fr
 0.0.0.0 rnarkdills52-my-cheetah-website.site.builderallsite.com
 0.0.0.0 rncc.webflow.io
+0.0.0.0 rncdonalds.fr
 0.0.0.0 rndegamba.cyou
 0.0.0.0 rneocmdpszx.site
 0.0.0.0 rnepaiementfr.fr
@@ -259784,6 +259819,7 @@
 0.0.0.0 servce-public.fr
 0.0.0.0 servcenligne.fr
 0.0.0.0 servcivsantevitale.fr
+0.0.0.0 servclientdarty.fr
 0.0.0.0 serve-108042.square.site
 0.0.0.0 serve-passbnsecu.fr
 0.0.0.0 servebom.com #Unknown - Tracker
@@ -296932,6 +296968,7 @@
 0.0.0.0 unionpay95516.cc
 0.0.0.0 unionpayintl.com
 0.0.0.0 unionpaysecure.com
+0.0.0.0 unionpompier13.fr
 0.0.0.0 unionsy.com
 0.0.0.0 uniontech.com
 0.0.0.0 unionterriensemble.firebaseapp.com

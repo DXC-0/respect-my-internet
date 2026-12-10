@@ -15559,6 +15559,7 @@
 ||ac-limooges.fr^
 ||ac-marseille-aix.fr^
 ||ac-matrinique.fr^
+||ac-metz-nancy.fr^
 ||ac-monptellier.fr^
 ||ac-montepellier.fr^
 ||ac-montpelier.fr^
@@ -16515,6 +16516,7 @@
 ||action.mgi-es.com^
 ||action.nuvora.top^
 ||action.ro-mediagalaxysale.shop^
+||action24-24.fr^
 ||actionantigua.com^
 ||actioncamerafr.fr^
 ||actionenlivraison.fr^
@@ -42290,6 +42292,7 @@
 ||amon-online.fr^
 ||amonapp.fr^
 ||amonbe-t.fr^
+||amonbet-casino-fr.fr^
 ||amonbet-casino.fr^
 ||amonbet-casinos.fr^
 ||amonbet-com.fr^
@@ -49487,6 +49490,7 @@
 ||autodiscover.microsoft.com^
 ||autodiscover.staging.twitch.tv^
 ||autodiscover.whatsapp.com^
+||autodistribution-sas.fr^
 ||autodl.com^
 ||autodmp.com^
 ||autodnsv1.com^
@@ -49984,19 +49988,23 @@
 ||avis-antai-amende.fr^
 ||avis-bourso-app.fr^
 ||avis-contravention.fr^
+||avis-gratorama-fr.fr^
 ||avis-is.m.facebook.com^
 ||avis-pagejaune.fr^
 ||avis-penal.fr^
 ||avis-penalite.fr^
 ||avis-penalites.fr^
+||avis-rocky-spin.fr^
 ||avis-stationnement-telepaiement.fr^
 ||avis-susp.fr^
+||avis-winbeast.fr^
 ||avischina.com^
 ||avisclient-gbdh.fr^
 ||aviscontravention.fr^
 ||avisdecontraventionmail.fr^
 ||avisdexpedition.fr^
 ||avispenalite.fr^
+||avisstonevegas.fr^
 ||aviszeitmeister2026.pro^
 ||avito.re^
 ||avivaqueen.com^
@@ -55531,6 +55539,7 @@
 ||betsat.fr^
 ||betsbunny.fr^
 ||betscarab-casino.fr^
+||betscarab-france.fr^
 ||betscarab1.fr^
 ||betscarab2.fr^
 ||betscarabcasino.fr^
@@ -68219,6 +68228,8 @@
 ||casiniaenligne.fr^
 ||casiniafrance.fr^
 ||casiniajouer.fr^
+||casinio.fr^
+||casinio1.fr^
 ||casinmegawin.fr^
 ||casino-007.fr^
 ||casino-148.fr^
@@ -68344,6 +68355,7 @@
 ||casino-komobet.fr^
 ||casino-lab-fr.fr^
 ||casino-labofficiel.fr^
+||casino-legal.fr^
 ||casino-legendplay.fr^
 ||casino-legiano-fr.fr^
 ||casino-legiano.fr^
@@ -99711,6 +99723,7 @@
 ||duospin-enligne.fr^
 ||duospin1.fr^
 ||duospincasino.fr^
+||duospintestfr.fr^
 ||duost.com^
 ||duosuna.lenovo.com^
 ||duotai.net^
@@ -110905,6 +110918,7 @@
 ||fastvinstmark.com^
 ||fat-boss-casino.fr^
 ||fat-pirate-fr.fr^
+||fat-pirate-france.fr^
 ||fat-tail.com^
 ||fat999.com^
 ||fatalivideo.com^
@@ -111762,6 +111776,7 @@
 ||felixspin-site.fr^
 ||felixspin1.fr^
 ||felixspinfr.fr^
+||felixspininfofr.fr^
 ||felixspinjouer.fr^
 ||felizpg.com^
 ||fellarebol.store^
@@ -120739,6 +120754,7 @@
 ||frfee.fr^
 ||frfnkxpl.shop^
 ||frgenrl1.com^
+||frgoldenpandainfo.fr^
 ||frgrth.com^
 ||frhelper.com^
 ||friboi-swift.com^
@@ -120850,6 +120866,7 @@
 ||frmaillotfoot.fr^
 ||frmalina.fr^
 ||frmedialive.fr^
+||frmegawinbilan.fr^
 ||frmene.com^
 ||frmiseajourdesinfosetdesdecouvertspourvous.fr^
 ||frmrdo-onlline.top^
@@ -121462,6 +121479,7 @@
 ||fufuok.com^
 ||fugary.com^
 ||fugetech.com^
+||fuggler-france.fr^
 ||fugglerfrance.fr^
 ||fugiat61.sbs^
 ||fuglesoscr.store^
@@ -123050,6 +123068,8 @@
 ||gamboge-socque.shop^
 ||gamboge-solleret.shop^
 ||gamboge-wimple.shop^
+||gambrik-casino.fr^
+||gambrikcasino.fr^
 ||gamder.cc^
 ||gamdom-cas1no.fr^
 ||gamdom-casino.fr^
@@ -127530,6 +127550,8 @@
 ||goldbet-france.fr^
 ||goldbet-lion.fr^
 ||goldbet-online.fr^
+||goldbet1.fr^
+||goldbet2.fr^
 ||goldbetcasino.fr^
 ||goldbetcasinofrance.fr^
 ||goldbetfrance.fr^
@@ -129065,6 +129087,7 @@
 ||gouv-certificatcritair.fr^
 ||gouv-certification-air.fr^
 ||gouv-certification.fr^
+||gouv-clbc.fr^
 ||gouv-cni.fr^
 ||gouv-connect.fr^
 ||gouv-contact.fr^
@@ -129786,6 +129809,7 @@
 ||gransinocasinoo.fr^
 ||gransinoenligne.fr^
 ||gransinofr.fr^
+||gransinoinfo.fr^
 ||gransinojeux.fr^
 ||gransinor.fr^
 ||gransinos.fr^
@@ -131505,6 +131529,7 @@
 ||guide-legar-us.wixstudio.com^
 ||guide-starten.wixstudio.com^
 ||guide-vitale.fr^
+||guide1winfr.fr^
 ||guideable.top^
 ||guideapp-ledzercdn.wixstudio.com^
 ||guidechem.com^
@@ -175279,6 +175304,7 @@
 ||locowin-france.fr^
 ||locowin-online.fr^
 ||locowin-promo.fr^
+||locowin-test.fr^
 ||locowin7.fr^
 ||locowincasino-fr.fr^
 ||locowincasinoapp.fr^
@@ -177565,6 +177591,7 @@
 ||lucky7evencasino.fr^
 ||lucky8-app.fr^
 ||lucky8-bonus.fr^
+||lucky8-casino-fr.fr^
 ||lucky8-casino-france.fr^
 ||lucky8-casino.fr^
 ||lucky8-casinos.fr^
@@ -177623,6 +177650,7 @@
 ||luckyaceclub-ph.com^
 ||luckyacehub.info^
 ||luckyair.net^
+||luckyblock-avis.fr^
 ||luckyblock-casino.fr^
 ||luckyblock-fr.fr^
 ||luckyblock-france.fr^
@@ -182079,6 +182107,7 @@
 ||maraeveltesse.live^
 ||marafantini.live^
 ||maranellospolka.com^
+||marantoutlet.fr^
 ||mararun.com^
 ||maraslioglu.net^
 ||marathonbm.com^
@@ -209090,6 +209119,7 @@
 ||nine-casino1.fr^
 ||nine-casino2.fr^
 ||nine-casinofr.fr^
+||nine-casinofrance.fr^
 ||nine-casinoonline.fr^
 ||nine-casinos-fr.fr^
 ||nine-casinos.fr^
@@ -220528,6 +220558,7 @@
 ||onlyspins-francais.fr^
 ||onlyspins-france.fr^
 ||onlyspins-officiel.fr^
+||onlyspins.fr^
 ||onlyspins1.fr^
 ||onlyspins2.fr^
 ||onlyspinscasino-fr.fr^
@@ -220536,6 +220567,7 @@
 ||onlyspinss-fr.fr^
 ||onlyspinss-france.fr^
 ||onlyspinss.fr^
+||onlyspinstop.fr^
 ||onlyspinz.fr^
 ||onlystem.com^
 ||onlywem.com^
@@ -222150,6 +222182,7 @@
 ||oscarspin-fr.fr^
 ||oscarspin-france.fr^
 ||oscarspin-login.fr^
+||oscarspin-top.fr^
 ||oscarspincasino.fr^
 ||oscarspincasinos.fr^
 ||oscarspinfr.fr^
@@ -225055,6 +225088,7 @@
 ||paragonvirexonsystem.shop^
 ||paragoosefrance.fr^
 ||paragooseofficial.fr^
+||paragooseofficials.fr^
 ||paragooseofficiel.fr^
 ||paraisodosorriso.com.br^
 ||parajonline.shop^
@@ -251185,6 +251219,7 @@
 ||rnac.fr^
 ||rnarkdills52-my-cheetah-website.site.builderallsite.com^
 ||rncc.webflow.io^
+||rncdonalds.fr^
 ||rndegamba.cyou^
 ||rneocmdpszx.site^
 ||rnepaiementfr.fr^
@@ -259782,6 +259817,7 @@
 ||servce-public.fr^
 ||servcenligne.fr^
 ||servcivsantevitale.fr^
+||servclientdarty.fr^
 ||serve-108042.square.site^
 ||serve-passbnsecu.fr^
 ||servebom.com^#Unknown^-^Tracker^
@@ -296930,6 +296966,7 @@
 ||unionpay95516.cc^
 ||unionpayintl.com^
 ||unionpaysecure.com^
+||unionpompier13.fr^
 ||unionsy.com^
 ||uniontech.com^
 ||unionterriensemble.firebaseapp.com^
