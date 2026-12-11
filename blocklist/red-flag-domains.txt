@@ -588,6 +588,7 @@
 0.0.0.0 ac-amins.fr
 0.0.0.0 ac-angers.fr
 0.0.0.0 ac-antibes.fr
+0.0.0.0 ac-beauvais.fr
 0.0.0.0 ac-besabcon.fr
 0.0.0.0 ac-besanco.fr
 0.0.0.0 ac-borbeaux.fr
@@ -5827,6 +5828,7 @@
 0.0.0.0 bet-westcasino.fr
 0.0.0.0 bet-zinos.fr
 0.0.0.0 bet24-casino.fr
+0.0.0.0 bet24.fr
 0.0.0.0 bet241.fr
 0.0.0.0 bet24casino.fr
 0.0.0.0 bet25-casino.fr
@@ -5897,6 +5899,7 @@
 0.0.0.0 betbraincasino.fr
 0.0.0.0 betbrightcasino.fr
 0.0.0.0 betbuffoon-cas1no.fr
+0.0.0.0 betcabaret.fr
 0.0.0.0 betcic.fr
 0.0.0.0 betcio.fr
 0.0.0.0 betciocasino.fr
@@ -5973,6 +5976,7 @@
 0.0.0.0 bethall7-casino.fr
 0.0.0.0 bethallcasino.fr
 0.0.0.0 bethalls.fr
+0.0.0.0 bethehero.fr
 0.0.0.0 bethub.fr
 0.0.0.0 beti-fy.fr
 0.0.0.0 betibet-casino.fr
@@ -6576,6 +6580,7 @@
 0.0.0.0 billetsjul.fr
 0.0.0.0 billetsmatchs.fr
 0.0.0.0 billetsrugby.fr
+0.0.0.0 billetterie-6nations.fr
 0.0.0.0 billetterie-accorarena.fr
 0.0.0.0 billetterie-ayanakamura.fr
 0.0.0.0 billetterie-blackpink2025worldtour.fr
@@ -6760,6 +6765,7 @@
 0.0.0.0 bitkingzcasino.fr
 0.0.0.0 bitplay-casino.fr
 0.0.0.0 bitslercasino.fr
+0.0.0.0 bitsmafia.fr
 0.0.0.0 bitsoin.fr
 0.0.0.0 bitstake.fr
 0.0.0.0 bitstarz-casino.fr
@@ -7571,6 +7577,7 @@
 0.0.0.0 bullesonore.fr
 0.0.0.0 bullspins.fr
 0.0.0.0 bundesanzeiger.fr
+0.0.0.0 bunnicocasino.fr
 0.0.0.0 bunqsupport.fr
 0.0.0.0 bunsbet.fr
 0.0.0.0 buraccosas.fr
@@ -9933,6 +9940,7 @@
 0.0.0.0 cetelem-connecte.fr
 0.0.0.0 cetelem-contact.fr
 0.0.0.0 cetelem-financement.fr
+0.0.0.0 cetelem-finances.fr
 0.0.0.0 cetelem-particulier-notifications.fr
 0.0.0.0 ceteleme.fr
 0.0.0.0 ceteleml.fr
@@ -17235,6 +17243,7 @@
 0.0.0.0 fr-comptes.fr
 0.0.0.0 fr-confirmationmobile.fr
 0.0.0.0 fr-connect-compte.fr
+0.0.0.0 fr-contact-rexel.fr
 0.0.0.0 fr-contester-details.fr
 0.0.0.0 fr-coolzino.fr
 0.0.0.0 fr-cora.fr
@@ -19237,6 +19246,7 @@
 0.0.0.0 groupamz.fr
 0.0.0.0 groupapa.fr
 0.0.0.0 groupassur-france.fr
+0.0.0.0 groupbayard.fr
 0.0.0.0 groupcolas.fr
 0.0.0.0 groupcreditmutuel.fr
 0.0.0.0 groupcybertek.fr
@@ -29390,6 +29400,7 @@
 0.0.0.0 o-creeditmutuuel.fr
 0.0.0.0 oac-versailles.fr
 0.0.0.0 oagesjaunes.fr
+0.0.0.0 oakley-france.fr
 0.0.0.0 oakleyfrance.fr
 0.0.0.0 oakleymarseille.fr
 0.0.0.0 oakleyoutlet.fr
@@ -32892,6 +32903,7 @@
 0.0.0.0 quickpay.fr
 0.0.0.0 quickslot.fr
 0.0.0.0 quickwin-app.fr
+0.0.0.0 quickwin-casinos.fr
 0.0.0.0 quickwin-en-ligne.fr
 0.0.0.0 quickwin-enligne.fr
 0.0.0.0 quickwin-france.fr
@@ -34841,6 +34853,7 @@
 0.0.0.0 ryih.fr
 0.0.0.0 rylc.fr
 0.0.0.0 ryobi-france.fr
+0.0.0.0 ryobifrance.fr
 0.0.0.0 ryth.fr
 0.0.0.0 ryther.fr
 0.0.0.0 rzye.fr
@@ -37003,6 +37016,7 @@
 0.0.0.0 sgeneinfoclients.fr
 0.0.0.0 sgenerale.fr
 0.0.0.0 sgenparticuliers.fr
+0.0.0.0 sgfinance.fr
 0.0.0.0 sgfinancialservicesholding.fr
 0.0.0.0 sgfsh.fr
 0.0.0.0 sgidf-societegenerale.fr
