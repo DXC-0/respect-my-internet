@@ -6487,13 +6487,20 @@
 0.0.0.0 bigclash-casinos.fr
 0.0.0.0 bigclash-en-ligne.fr
 0.0.0.0 bigclash-enligne.fr
+0.0.0.0 bigclash-fr-app.fr
+0.0.0.0 bigclash-fr-official.fr
+0.0.0.0 bigclash-fr-online.fr
+0.0.0.0 bigclash-fr-play.fr
 0.0.0.0 bigclash-fr.fr
 0.0.0.0 bigclash-france.fr
 0.0.0.0 bigclash-frrance.fr
 0.0.0.0 bigclash-game.fr
+0.0.0.0 bigclash-login.fr
+0.0.0.0 bigclash-official.fr
 0.0.0.0 bigclash-officiel.fr
 0.0.0.0 bigclash-online.fr
 0.0.0.0 bigclash-onlline.fr
+0.0.0.0 bigclash-play.fr
 0.0.0.0 bigclash-review.fr
 0.0.0.0 bigclash-slot.fr
 0.0.0.0 bigclash-vip.fr
@@ -8813,6 +8820,7 @@
 0.0.0.0 casino770-casino.fr
 0.0.0.0 casino770-fr.fr
 0.0.0.0 casino770-france.fr
+0.0.0.0 casino770-officiel.fr
 0.0.0.0 casino770com.fr
 0.0.0.0 casino770fr.fr
 0.0.0.0 casino770france.fr
@@ -9941,6 +9949,7 @@
 0.0.0.0 cetelem-contact.fr
 0.0.0.0 cetelem-financement.fr
 0.0.0.0 cetelem-finances.fr
+0.0.0.0 cetelem-financier.fr
 0.0.0.0 cetelem-particulier-notifications.fr
 0.0.0.0 ceteleme.fr
 0.0.0.0 ceteleml.fr
@@ -16925,6 +16934,7 @@
 0.0.0.0 flushcasino-france.fr
 0.0.0.0 fly-store.fr
 0.0.0.0 flyby11.fr
+0.0.0.0 flylondon-france.fr
 0.0.0.0 flylondonchaussure.fr
 0.0.0.0 flylondonsaleparis.fr
 0.0.0.0 flyoobe.fr
@@ -17300,6 +17310,7 @@
 0.0.0.0 fr-funbetcasino.fr
 0.0.0.0 fr-galec.fr
 0.0.0.0 fr-galy.fr
+0.0.0.0 fr-gambiva.fr
 0.0.0.0 fr-gameavenue.fr
 0.0.0.0 fr-gatesofolympus.fr
 0.0.0.0 fr-gcc.fr
@@ -18071,8 +18082,16 @@
 0.0.0.0 gamacasino.fr
 0.0.0.0 gamba-casino.fr
 0.0.0.0 gambacasino.fr
+0.0.0.0 gambiva-app.fr
+0.0.0.0 gambiva-bonus.fr
 0.0.0.0 gambiva-enligne.fr
+0.0.0.0 gambiva-fr-online.fr
+0.0.0.0 gambiva-fr-play.fr
+0.0.0.0 gambiva-login.fr
+0.0.0.0 gambiva-official.fr
 0.0.0.0 gambiva-officiel.fr
+0.0.0.0 gambiva-online.fr
+0.0.0.0 gambiva-play.fr
 0.0.0.0 gamble-zen.fr
 0.0.0.0 gamblerina-fr.fr
 0.0.0.0 gamblerina-france.fr
@@ -35944,6 +35963,7 @@
 0.0.0.0 seexmo.re
 0.0.0.0 seezeit.fr
 0.0.0.0 sefphora.fr
+0.0.0.0 segafredoparis.fr
 0.0.0.0 segens.fr
 0.0.0.0 segre-leclerc.fr
 0.0.0.0 seguropays.fr
@@ -38453,6 +38473,7 @@
 0.0.0.0 spinit1.fr
 0.0.0.0 spinita.fr
 0.0.0.0 spinitfrance.fr
+0.0.0.0 spinjam.fr
 0.0.0.0 spinjo.fr
 0.0.0.0 spinkocasino.fr
 0.0.0.0 spinkong-casino.fr
