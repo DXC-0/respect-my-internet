@@ -1969,6 +1969,7 @@
 0.0.0.0 altricks.fr
 0.0.0.0 aluceadsl.fr
 0.0.0.0 alumni-u-paris.fr
+0.0.0.0 alumnilyon2.fr
 0.0.0.0 alyastore.fr
 0.0.0.0 alzy.fr
 0.0.0.0 am-ameli.fr
@@ -5344,6 +5345,7 @@
 0.0.0.0 ballysbet.fr
 0.0.0.0 ballyshop.fr
 0.0.0.0 ballyvestes.fr
+0.0.0.0 balmain-france.fr
 0.0.0.0 balmainfr.fr
 0.0.0.0 balmainfrance.fr
 0.0.0.0 balmainoutlet.fr
@@ -6441,6 +6443,8 @@
 0.0.0.0 bibiloufrance.fr
 0.0.0.0 bibita.fr
 0.0.0.0 biblioinserm.fr
+0.0.0.0 bibliotheque-saint-amand-montrond.fr
+0.0.0.0 bibliotheque-saintaubindaubigne.fr
 0.0.0.0 bibmaths.fr
 0.0.0.0 biboushop.fr
 0.0.0.0 bicodepot.fr
@@ -6889,6 +6893,7 @@
 0.0.0.0 blundstone-outlet.fr
 0.0.0.0 blushconceptstore.fr
 0.0.0.0 bluvegas1.fr
+0.0.0.0 bmw-groupe.fr
 0.0.0.0 bnbhotel.fr
 0.0.0.0 bnbhotels.fr
 0.0.0.0 bnbparibas.fr
@@ -8511,6 +8516,7 @@
 0.0.0.0 casinado-online.fr
 0.0.0.0 casinado.fr
 0.0.0.0 casinado1.fr
+0.0.0.0 casinado7.fr
 0.0.0.0 casinadocasino.fr
 0.0.0.0 casinadofr.fr
 0.0.0.0 casineia.fr
@@ -9112,6 +9118,7 @@
 0.0.0.0 casinom1.fr
 0.0.0.0 casinomad.fr
 0.0.0.0 casinomadness.fr
+0.0.0.0 casinomadnix.fr
 0.0.0.0 casinomafia-fr.fr
 0.0.0.0 casinomagical-spin.fr
 0.0.0.0 casinomagicfrancais.fr
@@ -9725,6 +9732,7 @@
 0.0.0.0 celsius-casino-france.fr
 0.0.0.0 celsius-casino.fr
 0.0.0.0 celsius-casinos.fr
+0.0.0.0 celsius-officiel.fr
 0.0.0.0 celsius-play.fr
 0.0.0.0 celsiuscasino-connexion.fr
 0.0.0.0 celsiuscasino-fr.fr
@@ -11238,6 +11246,7 @@
 0.0.0.0 cleopatra-fr.fr
 0.0.0.0 cleopatracasino.fr
 0.0.0.0 clesvacances.fr
+0.0.0.0 clg-jeanperrin-vitry.fr
 0.0.0.0 cliccasino.fr
 0.0.0.0 click-to-pay.fr
 0.0.0.0 click360.fr
@@ -11416,6 +11425,8 @@
 0.0.0.0 clover-spin.fr
 0.0.0.0 clover-spincasino.fr
 0.0.0.0 cloverspin-casino1.fr
+0.0.0.0 cloverspin-fr.fr
+0.0.0.0 cloverspin6.fr
 0.0.0.0 cloverspincasino.fr
 0.0.0.0 clovisfrance.fr
 0.0.0.0 clronopost.fr
@@ -11860,8 +11871,23 @@
 0.0.0.0 colisuivis.fr
 0.0.0.0 colisups-douane.fr
 0.0.0.0 collection-nike.fr
+0.0.0.0 college-aubrac-plouagat.fr
+0.0.0.0 college-braque.fr
+0.0.0.0 college-de-leurope.fr
 0.0.0.0 college-defrance.fr
+0.0.0.0 college-etiennedolet.fr
+0.0.0.0 college-montand.fr
 0.0.0.0 collegeaimecesaire.fr
+0.0.0.0 collegecolonelarnaudbeltrame77.fr
+0.0.0.0 collegedelarc.fr
+0.0.0.0 collegedumontdesprinces.fr
+0.0.0.0 collegedumontois.fr
+0.0.0.0 collegeguymoquetvillejuif.fr
+0.0.0.0 collegelaplace.fr
+0.0.0.0 collegelavanoise.fr
+0.0.0.0 collegelesmaillettes.fr
+0.0.0.0 collegemontabuzard.fr
+0.0.0.0 collegeronsard-tremblayenfrance.fr
 0.0.0.0 collierpandora.fr
 0.0.0.0 collisimo-distrbution.fr
 0.0.0.0 collissimo-info.fr
@@ -12457,6 +12483,8 @@
 0.0.0.0 conseillersg.fr
 0.0.0.0 conseillersgclient-societegenerale.fr
 0.0.0.0 conseillier-agricole.fr
+0.0.0.0 conservatoire-ciol.fr
+0.0.0.0 conservatoire-grand-cognac.fr
 0.0.0.0 consignation-amende.fr
 0.0.0.0 consignation-contravention.fr
 0.0.0.0 consignations-amendes.fr
@@ -14283,6 +14311,7 @@
 0.0.0.0 discord-verif.fr
 0.0.0.0 discord-verification.fr
 0.0.0.0 discount-autosport.fr
+0.0.0.0 discount-live.fr
 0.0.0.0 discount-prime.fr
 0.0.0.0 discount-shop.fr
 0.0.0.0 discount-sneaks.fr
@@ -14457,6 +14486,7 @@
 0.0.0.0 dlsneyplusclient.fr
 0.0.0.0 dlsneyplusweb.fr
 0.0.0.0 dmb-prime.fr
+0.0.0.0 dmca-canalplus.fr
 0.0.0.0 dmdij.yt
 0.0.0.0 dmdjzf.yt
 0.0.0.0 dmlight.fr
@@ -15033,7 +15063,11 @@
 0.0.0.0 eclercdrive.fr
 0.0.0.0 eco-critair.fr
 0.0.0.0 ecole-centrale-toulouse.fr
+0.0.0.0 ecole-de-france.fr
 0.0.0.0 ecole-gouvernement.fr
+0.0.0.0 ecole-stcyrsurlerhone.fr
+0.0.0.0 ecole-verlinghem.fr
+0.0.0.0 ecoledutoisonevlm.fr
 0.0.0.0 ecologie-gouv-france.fr
 0.0.0.0 econnect-prime.fr
 0.0.0.0 econocom-france.fr
@@ -16934,6 +16968,7 @@
 0.0.0.0 flushcasino-france.fr
 0.0.0.0 fly-store.fr
 0.0.0.0 flyby11.fr
+0.0.0.0 flyemirates.fr
 0.0.0.0 flylondon-france.fr
 0.0.0.0 flylondonchaussure.fr
 0.0.0.0 flylondonsaleparis.fr
@@ -17233,6 +17268,7 @@
 0.0.0.0 fr-cbet.fr
 0.0.0.0 fr-cegedim-activ.fr
 0.0.0.0 fr-celad.fr
+0.0.0.0 fr-celsius.fr
 0.0.0.0 fr-celsiuscasino.fr
 0.0.0.0 fr-ch-chinon.fr
 0.0.0.0 fr-charal.fr
@@ -17369,6 +17405,7 @@
 0.0.0.0 fr-luckywave.fr
 0.0.0.0 fr-mad.fr
 0.0.0.0 fr-madcasino.fr
+0.0.0.0 fr-madnix.fr
 0.0.0.0 fr-mafia.fr
 0.0.0.0 fr-mafiacasino-telecharger.fr
 0.0.0.0 fr-magius.fr
@@ -17628,6 +17665,7 @@
 0.0.0.0 france-premiere.fr
 0.0.0.0 france-prime.fr
 0.0.0.0 france-pyfib.fr
+0.0.0.0 france-qrcode.fr
 0.0.0.0 france-renov.fr
 0.0.0.0 france-renovgouv.fr
 0.0.0.0 france-sante-assure.fr
@@ -18700,6 +18738,7 @@
 0.0.0.0 goldenplayonline.fr
 0.0.0.0 goldenplays.fr
 0.0.0.0 goldenr.fr
+0.0.0.0 goldens-goose.fr
 0.0.0.0 goldensgoose.fr
 0.0.0.0 goldenshoes.fr
 0.0.0.0 goldenspanda.fr
@@ -19204,6 +19243,7 @@
 0.0.0.0 grennluck-fr.fr
 0.0.0.0 grenoble-alpes-univ.fr
 0.0.0.0 grenobleuniversity.fr
+0.0.0.0 greta-bretagnesud.fr
 0.0.0.0 greta-grand-est.fr
 0.0.0.0 gricole.fr
 0.0.0.0 griupama.fr
@@ -19389,6 +19429,7 @@
 0.0.0.0 gshocks.fr
 0.0.0.0 gslot-casino.fr
 0.0.0.0 gstaroutlet.fr
+0.0.0.0 gt-beet.fr
 0.0.0.0 gt-bet-casino.fr
 0.0.0.0 gt-bet-evaluation-france.fr
 0.0.0.0 gt-bet-fr.fr
@@ -19405,6 +19446,7 @@
 0.0.0.0 gtah.fr
 0.0.0.0 gtamoding.fr
 0.0.0.0 gtapro.fr
+0.0.0.0 gtbeet-fr.fr
 0.0.0.0 gtbet-alternatif.fr
 0.0.0.0 gtbet-casino1.fr
 0.0.0.0 gtbet-casinos.fr
@@ -20318,6 +20360,7 @@
 0.0.0.0 iew-mo.re
 0.0.0.0 if-prime.fr
 0.0.0.0 ifea.fr
+0.0.0.0 ifi-rouen.fr
 0.0.0.0 ifload-leboncoin.fr
 0.0.0.0 ifogreffe.fr
 0.0.0.0 ifpimpotsdgfip.fr
@@ -21385,7 +21428,9 @@
 0.0.0.0 instaspin-fr.fr
 0.0.0.0 instaspincasino.fr
 0.0.0.0 instastory.fr
+0.0.0.0 instawin-casino.fr
 0.0.0.0 instawin.fr
+0.0.0.0 instawincasino.fr
 0.0.0.0 instgram.fr
 0.0.0.0 institut-vitale.fr
 0.0.0.0 institutpasteur.fr
@@ -21438,6 +21483,7 @@
 0.0.0.0 interieur-gouv-france.fr
 0.0.0.0 interieur-gouv-justice.fr
 0.0.0.0 interieur-gov.fr
+0.0.0.0 interieur-lab.fr
 0.0.0.0 interieur-ofast-gov.fr
 0.0.0.0 interieur-pn.fr
 0.0.0.0 interieur-qouv.fr
@@ -24304,6 +24350,7 @@
 0.0.0.0 lozl.fr
 0.0.0.0 lozzinaoutlet.fr
 0.0.0.0 lozzinaoutlets.fr
+0.0.0.0 lpo-maryse-conde.fr
 0.0.0.0 lpoint.fr
 0.0.0.0 lpsg.fr
 0.0.0.0 lqcontrevoie.fr
@@ -24727,10 +24774,14 @@
 0.0.0.0 lycamobilepassnationals.fr
 0.0.0.0 lycamovile.fr
 0.0.0.0 lycee-charlespeguy.fr
+0.0.0.0 lycee-victor-lepine-normandie.fr
 0.0.0.0 lyceebrequigny.fr
 0.0.0.0 lyceecned.fr
 0.0.0.0 lyceedadulte.fr
 0.0.0.0 lyceedecornouaille.fr
+0.0.0.0 lyceelouisemichelepinay93.fr
+0.0.0.0 lyceepontdebuis.fr
+0.0.0.0 lyceeuniversite-grenoblealpes.fr
 0.0.0.0 lydia-app.fr
 0.0.0.0 lydiasecurise.fr
 0.0.0.0 lyfpaiement.fr
@@ -27598,6 +27649,7 @@
 0.0.0.0 montauban1-cybertek.fr
 0.0.0.0 montaubancybertek.fr
 0.0.0.0 montbellfrance.fr
+0.0.0.0 montblanc-boutique.fr
 0.0.0.0 montblancfrance.fr
 0.0.0.0 montclaire-paris.fr
 0.0.0.0 montclairfrance.fr
@@ -31090,6 +31142,7 @@
 0.0.0.0 pcsrecharge.fr
 0.0.0.0 pdf-creator.fr
 0.0.0.0 pdf-wetransfer.fr
+0.0.0.0 pdumetzmetropole.fr
 0.0.0.0 peaches-casino.fr
 0.0.0.0 peachesfr.fr
 0.0.0.0 peage-reglement.fr
@@ -31735,6 +31788,7 @@
 0.0.0.0 pmsa-amiens.fr
 0.0.0.0 pmuturf.fr
 0.0.0.0 pmuu.fr
+0.0.0.0 pneumologie-chu-besancon.fr
 0.0.0.0 pns-prime.fr
 0.0.0.0 pnuriemonessence.fr
 0.0.0.0 po-prime.fr
@@ -32599,6 +32653,7 @@
 0.0.0.0 princess-casino.fr
 0.0.0.0 princesscasino.fr
 0.0.0.0 princesscasino1.fr
+0.0.0.0 princessetamtams.fr
 0.0.0.0 princesspollyfr.fr
 0.0.0.0 princessroomfr.fr
 0.0.0.0 principaute-monaco.fr
@@ -38707,6 +38762,8 @@
 0.0.0.0 spinxtremecasino.fr
 0.0.0.0 spinybet.fr
 0.0.0.0 spinzen.fr
+0.0.0.0 spinzino-casino.fr
+0.0.0.0 spinzino.fr
 0.0.0.0 spirit-casino.fr
 0.0.0.0 spiritcasino.fr
 0.0.0.0 splendidstore.fr
@@ -38727,6 +38784,7 @@
 0.0.0.0 sportbet-casino.fr
 0.0.0.0 sportbetcasino.fr
 0.0.0.0 sportcentercasino.fr
+0.0.0.0 sportcrousmontpellier.fr
 0.0.0.0 sportingbets.fr
 0.0.0.0 sportingbetscasino.fr
 0.0.0.0 sportitalia-bet.fr
@@ -42195,6 +42253,7 @@
 0.0.0.0 verisure-france.fr
 0.0.0.0 verisure-systeme.fr
 0.0.0.0 verrouillage-netfiix.fr
+0.0.0.0 versace-france.fr
 0.0.0.0 versacefrance.fr
 0.0.0.0 versaceparis.fr
 0.0.0.0 versbaudet.fr
