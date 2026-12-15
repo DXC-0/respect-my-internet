@@ -17331,6 +17331,7 @@
 0.0.0.0 admin-engie.fr
 0.0.0.0 admin-fallback.instagram.com
 0.0.0.0 admin-for-sex-offender-and-korean.vercel.app
+0.0.0.0 admin-fortuneo.fr
 0.0.0.0 admin-lebon-coin.fr
 0.0.0.0 admin-livelo.vercel.app
 0.0.0.0 admin-migration.nest.com
@@ -18918,6 +18919,7 @@
 0.0.0.0 ag03.com
 0.0.0.0 ag2.dji.com
 0.0.0.0 ag2riamondiale.fr
+0.0.0.0 ag2rlamondialematmut.fr
 0.0.0.0 ag2rlemondiale.fr
 0.0.0.0 ag2rlmondiale.fr
 0.0.0.0 ag2rmondiale.fr
@@ -52280,6 +52282,8 @@
 0.0.0.0 baluartivo.space
 0.0.0.0 balugdefle.store
 0.0.0.0 balugfrivo.store
+0.0.0.0 balunfrance.fr
+0.0.0.0 balunshoes.fr
 0.0.0.0 balvionex-ai.com
 0.0.0.0 balvionex-system.com
 0.0.0.0 balvionex.live
@@ -59496,6 +59500,7 @@
 0.0.0.0 bloheryxai.net
 0.0.0.0 bloheryxaitrade.com
 0.0.0.0 bloiummatrix.com
+0.0.0.0 blokees-france.fr
 0.0.0.0 blokemra.net
 0.0.0.0 blomquistusa.com
 0.0.0.0 blonde-azure-gkmnqhal-dpx51ozigcy9.edgeone.dev
@@ -59913,6 +59918,7 @@
 0.0.0.0 bnhj.tw0jkurierc.cam
 0.0.0.0 bnhshiguan.com
 0.0.0.0 bnic-interieurgouv.fr
+0.0.0.0 bniv-ants.fr
 0.0.0.0 bniv-sivinterieurgouv.fr
 0.0.0.0 bnivinterieurgouv.fr
 0.0.0.0 bnivpref-interieurgouv.fr
@@ -76445,6 +76451,7 @@
 0.0.0.0 chuchujie.com
 0.0.0.0 chuchur.com
 0.0.0.0 chucksting.store
+0.0.0.0 chudeamiens.fr
 0.0.0.0 chudenantes.fr
 0.0.0.0 chudestrasbourg.fr
 0.0.0.0 chufaba.me
@@ -85089,6 +85096,7 @@
 0.0.0.0 crazy-towercasino.fr
 0.0.0.0 crazy.imdb.com
 0.0.0.0 crazybet-casino.fr
+0.0.0.0 crazybet.fr
 0.0.0.0 crazybig.fun
 0.0.0.0 crazycuts.in
 0.0.0.0 crazyegg.com #Crazy Egg - Tracker
@@ -111638,6 +111646,7 @@
 0.0.0.0 fedexairline.shop
 0.0.0.0 fedexexpress.fr
 0.0.0.0 fedexexpressworldwide-dppndrdvej54.edgeone.dev
+0.0.0.0 fedexfrance.fr
 0.0.0.0 fedexgroupement.fr
 0.0.0.0 fedexptl.top
 0.0.0.0 fedexsv.com
@@ -120242,6 +120251,7 @@
 0.0.0.0 france-assure-sante.fr
 0.0.0.0 france-auchan.fr
 0.0.0.0 france-aujourdhui.fr
+0.0.0.0 france-betify.fr
 0.0.0.0 france-betzino.fr
 0.0.0.0 france-bigclash.fr
 0.0.0.0 france-bleu.ovh
@@ -120348,6 +120358,7 @@
 0.0.0.0 franceasics.fr
 0.0.0.0 franceavanttout.fr
 0.0.0.0 francebenevolat.fr
+0.0.0.0 francebetify.fr
 0.0.0.0 francebetwinner.fr
 0.0.0.0 francebonhomme.fr
 0.0.0.0 francebootball.fr
@@ -120430,6 +120441,7 @@
 0.0.0.0 francevignettecritairgouv.fr
 0.0.0.0 francevinfo.fr
 0.0.0.0 francevisasmaroc.fr
+0.0.0.0 francewilddice.fr
 0.0.0.0 francfacades.fr
 0.0.0.0 francfinance.fr
 0.0.0.0 francfootball.fr
@@ -168719,6 +168731,7 @@
 0.0.0.0 lapatata.mom
 0.0.0.0 lapax.net
 0.0.0.0 lapaxe.com
+0.0.0.0 lapazoutlet.fr
 0.0.0.0 lapc.cc
 0.0.0.0 lapdswat.com
 0.0.0.0 lapeyer.fr
@@ -170066,6 +170079,7 @@
 0.0.0.0 leboncoin-post.fr
 0.0.0.0 leboncoin-pro.fr
 0.0.0.0 leboncoin-reply.fr
+0.0.0.0 leboncoin-reservation.fr
 0.0.0.0 leboncoin-rib.fr
 0.0.0.0 leboncoin-secu.fr
 0.0.0.0 leboncoin-secure.fr
@@ -178837,14 +178851,17 @@
 0.0.0.0 lycamobilepassnationals.fr
 0.0.0.0 lycamovile.fr
 0.0.0.0 lycee-charlespeguy.fr
+0.0.0.0 lycee-douai-biotech.fr
 0.0.0.0 lycee-victor-lepine-normandie.fr
 0.0.0.0 lyceebrequigny.fr
 0.0.0.0 lyceecned.fr
 0.0.0.0 lyceedadulte.fr
 0.0.0.0 lyceedecornouaille.fr
+0.0.0.0 lyceegalilee.fr
 0.0.0.0 lyceelouisemichelepinay93.fr
 0.0.0.0 lyceepontdebuis.fr
 0.0.0.0 lyceeuniversite-grenoblealpes.fr
+0.0.0.0 lyceevoltaire.fr
 0.0.0.0 lycheer.net
 0.0.0.0 lychenn.vip
 0.0.0.0 lyckw.com
@@ -312381,6 +312398,7 @@
 0.0.0.0 wildcardx.net
 0.0.0.0 wildcrownvoyage.live
 0.0.0.0 wilddice-casino-fr.fr
+0.0.0.0 wilddice-casino-france.fr
 0.0.0.0 wilddice-casino.fr
 0.0.0.0 wilddice-casinos.fr
 0.0.0.0 wilddice-online.fr
@@ -312388,7 +312406,9 @@
 0.0.0.0 wilddicecas1no-fr.fr
 0.0.0.0 wilddicecas1no.fr
 0.0.0.0 wilddicecasino-fr.fr
+0.0.0.0 wilddicecasino-france.fr
 0.0.0.0 wilddicecasino24.fr
+0.0.0.0 wilddicecasinofrance.fr
 0.0.0.0 wilddicecasinoo.fr
 0.0.0.0 wilddicecasinos.fr
 0.0.0.0 wilddicefrance-fr.fr

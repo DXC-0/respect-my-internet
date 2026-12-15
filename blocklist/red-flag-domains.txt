@@ -1226,6 +1226,7 @@
 0.0.0.0 adldas-campus.fr
 0.0.0.0 admin-carrefour.fr
 0.0.0.0 admin-engie.fr
+0.0.0.0 admin-fortuneo.fr
 0.0.0.0 admin-lebon-coin.fr
 0.0.0.0 admin-pay.fr
 0.0.0.0 admin-uber.fr
@@ -1342,6 +1343,7 @@
 0.0.0.0 afssapssante.fr
 0.0.0.0 afvilleneuvoise.fr
 0.0.0.0 ag2riamondiale.fr
+0.0.0.0 ag2rlamondialematmut.fr
 0.0.0.0 ag2rlemondiale.fr
 0.0.0.0 ag2rlmondiale.fr
 0.0.0.0 ag2rmondiale.fr
@@ -5354,6 +5356,8 @@
 0.0.0.0 baloocasino.fr
 0.0.0.0 balsamhill-fr.fr
 0.0.0.0 balsamick.fr
+0.0.0.0 balunfrance.fr
+0.0.0.0 balunshoes.fr
 0.0.0.0 balzac-editeur.fr
 0.0.0.0 bambaata-streetwear-store.fr
 0.0.0.0 bammbukastore.fr
@@ -6882,6 +6886,7 @@
 0.0.0.0 blockspinscasino.fr
 0.0.0.0 bloctelgouv.fr
 0.0.0.0 blogpsot.fr
+0.0.0.0 blokees-france.fr
 0.0.0.0 bloody-win.fr
 0.0.0.0 bloodywin-fr.fr
 0.0.0.0 bloodywin.fr
@@ -6901,6 +6906,7 @@
 0.0.0.0 bnce-bank.fr
 0.0.0.0 bnfparis.fr
 0.0.0.0 bnic-interieurgouv.fr
+0.0.0.0 bniv-ants.fr
 0.0.0.0 bniv-sivinterieurgouv.fr
 0.0.0.0 bnivinterieurgouv.fr
 0.0.0.0 bnivpref-interieurgouv.fr
@@ -11121,6 +11127,7 @@
 0.0.0.0 chuamiens.fr
 0.0.0.0 chuaphm.fr
 0.0.0.0 chubordeaux.fr
+0.0.0.0 chudeamiens.fr
 0.0.0.0 chudenantes.fr
 0.0.0.0 chudestrasbourg.fr
 0.0.0.0 chug-alpes.fr
@@ -13041,6 +13048,7 @@
 0.0.0.0 crazy-time-casino.fr
 0.0.0.0 crazy-towercasino.fr
 0.0.0.0 crazybet-casino.fr
+0.0.0.0 crazybet.fr
 0.0.0.0 crazyfortunecasino.fr
 0.0.0.0 crazyking-casino.fr
 0.0.0.0 crazykingcasino.fr
@@ -16720,6 +16728,7 @@
 0.0.0.0 fedex-invoice.fr
 0.0.0.0 fedex-tracking.fr
 0.0.0.0 fedexexpress.fr
+0.0.0.0 fedexfrance.fr
 0.0.0.0 fedexgroupement.fr
 0.0.0.0 feee.fr
 0.0.0.0 feelgroundsshoes.fr
@@ -17609,6 +17618,7 @@
 0.0.0.0 france-assure-sante.fr
 0.0.0.0 france-auchan.fr
 0.0.0.0 france-aujourdhui.fr
+0.0.0.0 france-betify.fr
 0.0.0.0 france-betzino.fr
 0.0.0.0 france-bigclash.fr
 0.0.0.0 france-bleu.ovh
@@ -17714,6 +17724,7 @@
 0.0.0.0 franceasics.fr
 0.0.0.0 franceavanttout.fr
 0.0.0.0 francebenevolat.fr
+0.0.0.0 francebetify.fr
 0.0.0.0 francebetwinner.fr
 0.0.0.0 francebonhomme.fr
 0.0.0.0 francebootball.fr
@@ -17794,6 +17805,7 @@
 0.0.0.0 francevignettecritairgouv.fr
 0.0.0.0 francevinfo.fr
 0.0.0.0 francevisasmaroc.fr
+0.0.0.0 francewilddice.fr
 0.0.0.0 francfacades.fr
 0.0.0.0 francfinance.fr
 0.0.0.0 francfootball.fr
@@ -22723,6 +22735,7 @@
 0.0.0.0 laopostemobile.fr
 0.0.0.0 laopste.fr
 0.0.0.0 laparisien.fr
+0.0.0.0 lapazoutlet.fr
 0.0.0.0 lapeyer.fr
 0.0.0.0 laphoceen.fr
 0.0.0.0 laposqte.fr
@@ -23142,6 +23155,7 @@
 0.0.0.0 leboncoin-post.fr
 0.0.0.0 leboncoin-pro.fr
 0.0.0.0 leboncoin-reply.fr
+0.0.0.0 leboncoin-reservation.fr
 0.0.0.0 leboncoin-rib.fr
 0.0.0.0 leboncoin-secu.fr
 0.0.0.0 leboncoin-secure.fr
@@ -24778,14 +24792,17 @@
 0.0.0.0 lycamobilepassnationals.fr
 0.0.0.0 lycamovile.fr
 0.0.0.0 lycee-charlespeguy.fr
+0.0.0.0 lycee-douai-biotech.fr
 0.0.0.0 lycee-victor-lepine-normandie.fr
 0.0.0.0 lyceebrequigny.fr
 0.0.0.0 lyceecned.fr
 0.0.0.0 lyceedadulte.fr
 0.0.0.0 lyceedecornouaille.fr
+0.0.0.0 lyceegalilee.fr
 0.0.0.0 lyceelouisemichelepinay93.fr
 0.0.0.0 lyceepontdebuis.fr
 0.0.0.0 lyceeuniversite-grenoblealpes.fr
+0.0.0.0 lyceevoltaire.fr
 0.0.0.0 lydia-app.fr
 0.0.0.0 lydiasecurise.fr
 0.0.0.0 lyfpaiement.fr
@@ -43259,6 +43276,7 @@
 0.0.0.0 wildberries.re
 0.0.0.0 wildcard-casino.fr
 0.0.0.0 wilddice-casino-fr.fr
+0.0.0.0 wilddice-casino-france.fr
 0.0.0.0 wilddice-casino.fr
 0.0.0.0 wilddice-casinos.fr
 0.0.0.0 wilddice-online.fr
@@ -43266,7 +43284,9 @@
 0.0.0.0 wilddicecas1no-fr.fr
 0.0.0.0 wilddicecas1no.fr
 0.0.0.0 wilddicecasino-fr.fr
+0.0.0.0 wilddicecasino-france.fr
 0.0.0.0 wilddicecasino24.fr
+0.0.0.0 wilddicecasinofrance.fr
 0.0.0.0 wilddicecasinoo.fr
 0.0.0.0 wilddicecasinos.fr
 0.0.0.0 wilddicefrance-fr.fr
