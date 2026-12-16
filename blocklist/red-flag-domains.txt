@@ -381,6 +381,7 @@
 0.0.0.0 777casinofrance.fr
 0.0.0.0 777vaultcasino.fr
 0.0.0.0 77casino.fr
+0.0.0.0 789bet.fr
 0.0.0.0 78hotmail.fr
 0.0.0.0 7andvirgo.fr
 0.0.0.0 7bit-casino.fr
@@ -1917,6 +1918,7 @@
 0.0.0.0 allyspincasino.fr
 0.0.0.0 allyspincasino1.fr
 0.0.0.0 allyspinfrance.fr
+0.0.0.0 allyspinjouer.fr
 0.0.0.0 allyspins.fr
 0.0.0.0 allyspinscasino.fr
 0.0.0.0 almaenpenafrance.fr
@@ -2058,6 +2060,7 @@
 0.0.0.0 amazon-info-colis.fr
 0.0.0.0 amazon-info.fr
 0.0.0.0 amazon-informations.fr
+0.0.0.0 amazon-kdp.fr
 0.0.0.0 amazon-leo.fr
 0.0.0.0 amazon-livraison-aide.fr
 0.0.0.0 amazon-livraison.fr
@@ -4780,6 +4783,7 @@
 0.0.0.0 attestation-critair.fr
 0.0.0.0 attestation-enligne.fr
 0.0.0.0 attestation-paymentsecurise-vehicule.fr
+0.0.0.0 attestation-ticket.fr
 0.0.0.0 attestation-vaccin-ameli.fr
 0.0.0.0 attestation-vignettecritair.fr
 0.0.0.0 attestationcoupon.fr
@@ -5862,6 +5866,7 @@
 0.0.0.0 betalright-fr.fr
 0.0.0.0 betamina.fr
 0.0.0.0 betamo-casino.fr
+0.0.0.0 betamo.fr
 0.0.0.0 betamo1.fr
 0.0.0.0 betamocasino.fr
 0.0.0.0 betandplay-casino.fr
@@ -5896,6 +5901,7 @@
 0.0.0.0 betblastcasinos.fr
 0.0.0.0 betblastes.fr
 0.0.0.0 betblastfr.fr
+0.0.0.0 betblastjouer.fr
 0.0.0.0 betbolt-casino.fr
 0.0.0.0 betbolt.fr
 0.0.0.0 betboltcasino.fr
@@ -6127,6 +6133,7 @@
 0.0.0.0 betifycasinos.fr
 0.0.0.0 betifycasinos1.fr
 0.0.0.0 betifyconnexion11.fr
+0.0.0.0 betifyconnexion12.fr
 0.0.0.0 betifyfiable.fr
 0.0.0.0 betifyfr.fr
 0.0.0.0 betifyfrancecasino.fr
@@ -6410,6 +6417,7 @@
 0.0.0.0 betzino1-france.fr
 0.0.0.0 betzino11.fr
 0.0.0.0 betzinoavis11.fr
+0.0.0.0 betzinoavis12.fr
 0.0.0.0 betzinocasino-fr.fr
 0.0.0.0 betzinocasino-france.fr
 0.0.0.0 betzinocasino-online.fr
@@ -7777,6 +7785,7 @@
 0.0.0.0 ca3dgfipverif.fr
 0.0.0.0 caabaia.fr
 0.0.0.0 caandyspinz.fr
+0.0.0.0 caashed.fr
 0.0.0.0 caasino777.fr
 0.0.0.0 caasinozer-fr.fr
 0.0.0.0 caasinozer.fr
@@ -8057,6 +8066,7 @@
 0.0.0.0 candidaturemissfrance.fr
 0.0.0.0 candimix.fr
 0.0.0.0 candy-casino.fr
+0.0.0.0 candy-space.fr
 0.0.0.0 candy-spins.fr
 0.0.0.0 candy-spinz-casino.fr
 0.0.0.0 candy-spinzcasino.fr
@@ -8071,6 +8081,7 @@
 0.0.0.0 candyspinz-casinos.fr
 0.0.0.0 candyspinz-francais.fr
 0.0.0.0 candyspinz-france.fr
+0.0.0.0 candyspinzjouer.fr
 0.0.0.0 cannonbet.fr
 0.0.0.0 cannondale-france.fr
 0.0.0.0 canonfr.fr
@@ -8163,6 +8174,7 @@
 0.0.0.0 carrefour-infos.fr
 0.0.0.0 carrefour-location.fr
 0.0.0.0 carrefour-mabanque.fr
+0.0.0.0 carrefour-prive.fr
 0.0.0.0 carrefour-services.fr
 0.0.0.0 carrefourbanqueservices.fr
 0.0.0.0 carrefourcityvitry.fr
@@ -8188,6 +8200,7 @@
 0.0.0.0 carrycasino-fr.fr
 0.0.0.0 carrycasino.fr
 0.0.0.0 carrycasino1.fr
+0.0.0.0 carsaf.fr
 0.0.0.0 carsat.fr
 0.0.0.0 carsatretraite.fr
 0.0.0.0 carsglass.fr
@@ -8441,6 +8454,7 @@
 0.0.0.0 cashed-france.fr
 0.0.0.0 cashed-online.fr
 0.0.0.0 cashed0.fr
+0.0.0.0 cashed8.fr
 0.0.0.0 cashedcasino-fr.fr
 0.0.0.0 cashedcasino-fra.fr
 0.0.0.0 cashedcasino-france.fr
@@ -8971,6 +8985,7 @@
 0.0.0.0 casinoextraaccesfr.fr
 0.0.0.0 casinoextrafrance.fr
 0.0.0.0 casinoextrafrance11.fr
+0.0.0.0 casinoextrafrance12.fr
 0.0.0.0 casinoextraofficiel.fr
 0.0.0.0 casinoextraonline.fr
 0.0.0.0 casinoextraseconnecter.fr
@@ -11651,6 +11666,7 @@
 0.0.0.0 coinpoker-casino.fr
 0.0.0.0 coinpoker-fr.fr
 0.0.0.0 coinpokercasino.fr
+0.0.0.0 coinpokerfr.fr
 0.0.0.0 coins-strike.fr
 0.0.0.0 coins-strikes.fr
 0.0.0.0 coinstrike-fr.fr
@@ -13288,6 +13304,7 @@
 0.0.0.0 cresusapp-fr.fr
 0.0.0.0 cresusapp.fr
 0.0.0.0 cresusavis11.fr
+0.0.0.0 cresusavis12.fr
 0.0.0.0 cresusbonus.fr
 0.0.0.0 cresuscasina.fr
 0.0.0.0 cresuscasino-1.fr
@@ -13299,6 +13316,7 @@
 0.0.0.0 cresuscasino-win.fr
 0.0.0.0 cresuscasino1.fr
 0.0.0.0 cresuscasino11.fr
+0.0.0.0 cresuscasino12.fr
 0.0.0.0 cresuscasino2.fr
 0.0.0.0 cresuscasino366.fr
 0.0.0.0 cresuscasinofr.fr
@@ -13509,6 +13527,7 @@
 0.0.0.0 csi-sante.fr
 0.0.0.0 cso-renouvellement.fr
 0.0.0.0 csq.yt
+0.0.0.0 csshopfr.fr
 0.0.0.0 cstorama.fr
 0.0.0.0 csuivi-chronopost.fr
 0.0.0.0 ctc-recouvrement.fr
@@ -14921,6 +14940,7 @@
 0.0.0.0 dudespin-france.fr
 0.0.0.0 dudespin-officiel.fr
 0.0.0.0 dudespincasino.fr
+0.0.0.0 dudespinonline.fr
 0.0.0.0 dudespn-play.fr
 0.0.0.0 duel-bitscasino.fr
 0.0.0.0 duel-casino.fr
@@ -16244,6 +16264,7 @@
 0.0.0.0 etu-paris.fr
 0.0.0.0 etu-parisdescartes.fr
 0.0.0.0 etu-pec.fr
+0.0.0.0 etu-rouen.fr
 0.0.0.0 etu-u-pec.fr
 0.0.0.0 etu-unicaen.fr
 0.0.0.0 etu-unistra.fr
@@ -16777,6 +16798,7 @@
 0.0.0.0 ffboxe-prime.fr
 0.0.0.0 ffesm.fr
 0.0.0.0 fff-billetterie-france.fr
+0.0.0.0 fff-billetterie-nationsleague.fr
 0.0.0.0 fff-billetterie.fr
 0.0.0.0 fffbilletterie.fr
 0.0.0.0 fffhaltero.fr
@@ -17810,6 +17832,7 @@
 0.0.0.0 francfinance.fr
 0.0.0.0 francfootball.fr
 0.0.0.0 franchise-carrefour.fr
+0.0.0.0 franchise-casinosparvival.fr
 0.0.0.0 franciaflex.fr
 0.0.0.0 francinfo.fr
 0.0.0.0 franckprovost.fr
@@ -17853,6 +17876,7 @@
 0.0.0.0 frcasino-cresus11.fr
 0.0.0.0 frcasinogamdom11.fr
 0.0.0.0 frcasinojulius11.fr
+0.0.0.0 frcasinojulius12.fr
 0.0.0.0 frcasinozer.fr
 0.0.0.0 frcazeus.fr
 0.0.0.0 frchickenroad.fr
@@ -18775,12 +18799,14 @@
 0.0.0.0 goldenvegascasino.fr
 0.0.0.0 goldenvegascasinoapp.fr
 0.0.0.0 goldenvegascasinoavis11.fr
+0.0.0.0 goldenvegascasinoavis12.fr
 0.0.0.0 goldenvegascasinobonus.fr
 0.0.0.0 goldenvegascasinode777.fr
 0.0.0.0 goldenvegascasinologin.fr
 0.0.0.0 goldenvegascasinopromocode.fr
 0.0.0.0 goldenvegasfrance.fr
 0.0.0.0 goldenvegasfrcasino11.fr
+0.0.0.0 goldenvegasfrcasino12.fr
 0.0.0.0 goldenwatches.fr
 0.0.0.0 goldex-casino-fr.fr
 0.0.0.0 goldex-casino.fr
@@ -20599,10 +20625,13 @@
 0.0.0.0 inf-sfr.fr
 0.0.0.0 infernocasino.fr
 0.0.0.0 infernos-casino.fr
+0.0.0.0 infernos-fr.fr
 0.0.0.0 infernos-official.fr
 0.0.0.0 infernos-officiel.fr
+0.0.0.0 infernos2.fr
 0.0.0.0 infernoscasino-fr.fr
 0.0.0.0 infernoscasino.fr
+0.0.0.0 infernoscasinofr.fr
 0.0.0.0 infigreffe.fr
 0.0.0.0 infinite-casino.fr
 0.0.0.0 infinite777.fr
@@ -21697,6 +21726,9 @@
 0.0.0.0 jackcasino.fr
 0.0.0.0 jackcasino1.fr
 0.0.0.0 jacketshopsfrance.fr
+0.0.0.0 jackgambler.fr
+0.0.0.0 jackgamblers.fr
+0.0.0.0 jackgamblervip.fr
 0.0.0.0 jackjonesfr.fr
 0.0.0.0 jackjonesfrance.fr
 0.0.0.0 jackpokercasino.fr
@@ -24396,6 +24428,9 @@
 0.0.0.0 luckiestcasino.fr
 0.0.0.0 luckis.fr
 0.0.0.0 luckleopard-fr.fr
+0.0.0.0 luckquack1.fr
+0.0.0.0 luckquack2.fr
+0.0.0.0 luckquack3.fr
 0.0.0.0 luckquackcasino.fr
 0.0.0.0 luckrio-casino.fr
 0.0.0.0 luckrio.fr
@@ -24455,6 +24490,7 @@
 0.0.0.0 lucky-wave-fr.fr
 0.0.0.0 lucky-wave.fr
 0.0.0.0 lucky-wins.fr
+0.0.0.0 lucky-zap.fr
 0.0.0.0 lucky1boom.fr
 0.0.0.0 lucky31-casino.fr
 0.0.0.0 lucky31-casinos.fr
@@ -24477,6 +24513,7 @@
 0.0.0.0 lucky31connexion.fr
 0.0.0.0 lucky31france.fr
 0.0.0.0 lucky31frcasino11.fr
+0.0.0.0 lucky31frcasino12.fr
 0.0.0.0 lucky31i.fr
 0.0.0.0 lucky31officiel.fr
 0.0.0.0 lucky31s.fr
@@ -24515,6 +24552,7 @@
 0.0.0.0 lucky81.fr
 0.0.0.0 lucky811.fr
 0.0.0.0 lucky8avis11.fr
+0.0.0.0 lucky8avis12.fr
 0.0.0.0 lucky8cas1no.fr
 0.0.0.0 lucky8casino-com.fr
 0.0.0.0 lucky8casino-fr.fr
@@ -24538,6 +24576,7 @@
 0.0.0.0 lucky8france.fr
 0.0.0.0 lucky8france1.fr
 0.0.0.0 lucky8frcasino11.fr
+0.0.0.0 lucky8frcasino12.fr
 0.0.0.0 lucky8licence.fr
 0.0.0.0 lucky8official.fr
 0.0.0.0 lucky8officiel.fr
@@ -24688,6 +24727,7 @@
 0.0.0.0 luckywins-casino.fr
 0.0.0.0 luckywinscasino.fr
 0.0.0.0 luckyy8.fr
+0.0.0.0 luckyzap-fr.fr
 0.0.0.0 lucrocasino.fr
 0.0.0.0 ludioscasino.fr
 0.0.0.0 ludovicblancsocietegenralefr.fr
@@ -30208,6 +30248,7 @@
 0.0.0.0 outletjbl.fr
 0.0.0.0 outletjonak.fr
 0.0.0.0 outletlab.fr
+0.0.0.0 outletlux.fr
 0.0.0.0 outletmaglieshop.fr
 0.0.0.0 outletmiumiu.fr
 0.0.0.0 outletnike.fr
@@ -32151,6 +32192,7 @@
 0.0.0.0 portailsgsocietegenerales.fr
 0.0.0.0 portal-facturation.ovh
 0.0.0.0 portalimpost.fr
+0.0.0.0 portaloutlet.fr
 0.0.0.0 portalpubliques.fr
 0.0.0.0 portdusoleil.fr
 0.0.0.0 portet-cybertek.fr
@@ -32206,6 +32248,7 @@
 0.0.0.0 potplayer.fr
 0.0.0.0 poujalat.fr
 0.0.0.0 poulascience.fr
+0.0.0.0 poupette-store.fr
 0.0.0.0 pour-macartevitale.fr
 0.0.0.0 pourbienviellir.fr
 0.0.0.0 pourvoiries.fr
@@ -33345,6 +33388,7 @@
 0.0.0.0 recherche-prime.fr
 0.0.0.0 recherge.fr
 0.0.0.0 rechrge.fr
+0.0.0.0 reclamation-cetelem.fr
 0.0.0.0 reclamation-cnil.fr
 0.0.0.0 reclamation-cofidis.fr
 0.0.0.0 reclamation-critairgouv.fr
@@ -33352,6 +33396,7 @@
 0.0.0.0 reclamation-primevideo.fr
 0.0.0.0 reclamationprime.fr
 0.0.0.0 reclamations-mondial-relai.fr
+0.0.0.0 reclamationservice-client-cetelem.fr
 0.0.0.0 reconduction-mon-espace-assure.fr
 0.0.0.0 reconnexion-client.fr
 0.0.0.0 recordsecurabo.fr
@@ -36237,6 +36282,7 @@
 0.0.0.0 service-client-ameli.fr
 0.0.0.0 service-client-bnp-paribas.fr
 0.0.0.0 service-client-bnpparibas.fr
+0.0.0.0 service-client-cetelem.fr
 0.0.0.0 service-client-chronopost.fr
 0.0.0.0 service-client-chronoposte.fr
 0.0.0.0 service-client-finom.fr
@@ -36548,6 +36594,7 @@
 0.0.0.0 serviceclient-banquedefrance.fr
 0.0.0.0 serviceclient-bitpanda.fr
 0.0.0.0 serviceclient-bnpparibas-pf.fr
+0.0.0.0 serviceclient-cetelem.fr
 0.0.0.0 serviceclient-chronopost.fr
 0.0.0.0 serviceclient-espace.fr
 0.0.0.0 serviceclient-inform.fr
@@ -36566,6 +36613,7 @@
 0.0.0.0 serviceclientbnpparis.fr
 0.0.0.0 serviceclientboursorama.fr
 0.0.0.0 serviceclientbuylive.fr
+0.0.0.0 serviceclientcetelem.fr
 0.0.0.0 serviceclientedf.fr
 0.0.0.0 serviceclientelpaypal.fr
 0.0.0.0 serviceclientfree.fr
@@ -37311,6 +37359,7 @@
 0.0.0.0 simsinoscasinologin.fr
 0.0.0.0 simsinosfrance.fr
 0.0.0.0 simsinosfrcasino11.fr
+0.0.0.0 simsinosfrcasino12.fr
 0.0.0.0 simsinosofficiel.fr
 0.0.0.0 simsinosonline.fr
 0.0.0.0 simsinoss-france.fr
@@ -38452,6 +38501,7 @@
 0.0.0.0 spinbi.fr
 0.0.0.0 spinbicasino.fr
 0.0.0.0 spinbit-casino.fr
+0.0.0.0 spinbob-casino.fr
 0.0.0.0 spinbos.fr
 0.0.0.0 spinboss-2026.fr
 0.0.0.0 spinboss-casino-fr.fr
@@ -38462,6 +38512,7 @@
 0.0.0.0 spinboss-online.fr
 0.0.0.0 spinboss1.fr
 0.0.0.0 spinboss2.fr
+0.0.0.0 spinboss3.fr
 0.0.0.0 spinbosscasino1.fr
 0.0.0.0 spinbosse.fr
 0.0.0.0 spinbosses.fr
@@ -41749,6 +41800,7 @@
 0.0.0.0 uwebmail-orange.fr
 0.0.0.0 uwestore.fr
 0.0.0.0 uwnd.fr
+0.0.0.0 uyahoo.fr
 0.0.0.0 uyeg.fr
 0.0.0.0 v-bet-casino.fr
 0.0.0.0 v-betcasino.fr
@@ -43297,6 +43349,7 @@
 0.0.0.0 wildhub-casino.fr
 0.0.0.0 wildhub-fr.fr
 0.0.0.0 wildhub1.fr
+0.0.0.0 wildies-fr.fr
 0.0.0.0 wildiescasino.fr
 0.0.0.0 wildlingshoesfrance.fr
 0.0.0.0 wildrob1nplays.fr
@@ -43341,8 +43394,10 @@
 0.0.0.0 wildsultan-casino-france.fr
 0.0.0.0 wildsultan-online.fr
 0.0.0.0 wildsultancasino-france.fr
+0.0.0.0 wildsultancasino12.fr
 0.0.0.0 wildsultancasinofrance.fr
 0.0.0.0 wildsultanfr.fr
+0.0.0.0 wildsultanfrance.fr
 0.0.0.0 wildsultanonline.fr
 0.0.0.0 wildtokio-casino.fr
 0.0.0.0 wildtokio.fr
@@ -43571,6 +43626,7 @@
 0.0.0.0 winmega.fr
 0.0.0.0 winmegacasino.fr
 0.0.0.0 winmerge.fr
+0.0.0.0 winmore.fr
 0.0.0.0 winnamax.fr
 0.0.0.0 winner-cas1no.fr
 0.0.0.0 winner-casinos.fr
@@ -43658,6 +43714,7 @@
 0.0.0.0 winouiconnexion.fr
 0.0.0.0 winouifr.fr
 0.0.0.0 winouifrcasino11.fr
+0.0.0.0 winouifrcasino12.fr
 0.0.0.0 winouionline.fr
 0.0.0.0 winouis.fr
 0.0.0.0 winouiw.fr
