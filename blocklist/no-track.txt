@@ -15069,7 +15069,6 @@
 0.0.0.0 visistat.com #Unknown - Tracker
 0.0.0.0 visitor-analytics.io #Visitor Analytics - Tracker
 0.0.0.0 visitorqueue.com #VisitorQueue - Tracker
-0.0.0.0 visitortracklog.com #Unknown - Tracker
 0.0.0.0 visualrevenue.com #Outbrain - Tracker
 0.0.0.0 visualwebsiteoptimizer.com #Visual Website Optimizer - Tracker
 0.0.0.0 vizu.com #Unknown - Tracker
@@ -15174,7 +15173,6 @@
 0.0.0.0 yadro.ru #Unknown - Advertising
 0.0.0.0 yandexadexchange.net #Yandex - Advertising
 0.0.0.0 yarpp.org #Unknown - Tracker
-0.0.0.0 ybsitecenter.com #Unknown - Tracker
 0.0.0.0 yeahdsp.com #Yeahmobi - Advertising
 0.0.0.0 yellgroup.com #Unknown - Tracker
 0.0.0.0 yellowblue.io #Unknown - Advertising
@@ -15187,8 +15185,6 @@
 0.0.0.0 yieldmo.com #Yieldmo - Tracker
 0.0.0.0 yieldoptimizer.com #Yield - Advertising
 0.0.0.0 yjtag.jp #Unknown - Tracker
-0.0.0.0 ykvlen.com #Unknown - Tracker
-0.0.0.0 yldbt.com #YeildBot - Tracker
 0.0.0.0 ymmobi.com #Yeahmobi - Tracker
 0.0.0.0 yollamedia.com #Yolla - Advertising
 0.0.0.0 yomedia.vn #Yo Media - Tracker
@@ -15197,7 +15193,6 @@
 0.0.0.0 youborafds01.com #Nice People At Work - Tracker
 0.0.0.0 youboranqs01.com #Nice People At Work - Tracker
 0.0.0.0 youradexchange.com #Popups - Advertising
-0.0.0.0 youramigo.com #Unknown - Tracker
 0.0.0.0 yourwebbars.com #Unknown - Advertising
 0.0.0.0 zatnoh.com #Unknown - Advertising
 0.0.0.0 zbuckz.com #zBUCKz - Advertising
