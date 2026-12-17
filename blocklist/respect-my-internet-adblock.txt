@@ -61911,6 +61911,7 @@
 ||bp371.com^
 ||bpaurabanquepopulaire.fr^
 ||bpaykwai.com^
+||bpbanquepopulaires.fr^
 ||bpbfc-banque-centrale.fr^
 ||bpce-financements.fr^
 ||bpce-idf.fr^
@@ -68810,6 +68811,7 @@
 ||casino-olympe.fr^
 ||casino-pampago.fr^
 ||casino-park.fr^
+||casino-paysafecard-fr.fr^
 ||casino-peaches-fr.fr^
 ||casino-peaches-france.fr^
 ||casino-peaches.fr^
@@ -68950,6 +68952,7 @@
 ||casinoantibes.fr^
 ||casinoaphrodite.fr^
 ||casinoas.fr^
+||casinoavecpaysafecard.fr^
 ||casinoazurfr.fr^
 ||casinobanque.fr^
 ||casinobanzai.fr^
@@ -81407,6 +81410,7 @@
 ||colomberendif-nl.live^
 ||colomberendif.live^
 ||colomberndef.com^
+||colombooutlet.fr^
 ||colomboporto.com^
 ||colomproto.click^
 ||colonincip.cyou^
@@ -110343,6 +110347,7 @@
 ||facturation-client.fr^
 ||facturation-doc-wetransfer.fr^
 ||facturation-impayer.fr^
+||facturation-leclerc.fr^
 ||facturation-leroymerlin.fr^
 ||facturation-litige.fr^
 ||facturation-mensuelle.fr^
@@ -120020,6 +120025,7 @@
 ||fr-bdm.fr^
 ||fr-berger-levrault.fr^
 ||fr-bergeratmonnoyeur.fr^
+||fr-betify.fr^
 ||fr-betonred.fr^
 ||fr-betzino.fr^
 ||fr-bienetre.firebaseapp.com^
@@ -120895,6 +120901,7 @@
 ||fravuneko.shop^
 ||frbarmenorlding.web.app^
 ||frbetclicenligne.fr^
+||frbetify.fr^
 ||frbetzino.fr^
 ||frboncoin.fr^
 ||frcaled.firebaseapp.com^
@@ -121301,6 +121308,7 @@
 ||frlidlpromo.com^
 ||frlizaro.fr^
 ||frmafia.fr^
+||frmagicalspin.fr^
 ||frmaillotfoot.fr^
 ||frmalina.fr^
 ||frmedialive.fr^
@@ -180791,6 +180799,7 @@
 ||magicalcasino.fr^
 ||magicalspin-app.fr^
 ||magicalspin-bonus.fr^
+||magicalspin-casino-france.fr^
 ||magicalspin-com.fr^
 ||magicalspin-en-ligne.fr^
 ||magicalspin-enligne.fr^
@@ -180800,7 +180809,9 @@
 ||magicalspin-mobile.fr^
 ||magicalspin-online.fr^
 ||magicalspin24.fr^
+||magicalspincasino.fr^
 ||magicalspincasino1.fr^
+||magicalspincasinofrance.fr^
 ||magicalspincasinos.fr^
 ||magicalspinfr.fr^
 ||magicalspinfrance.fr^
@@ -226591,6 +226602,7 @@
 ||paxini-robot.net^
 ||paxmiri.shop^
 ||paxylca.facebook.com^
+||pay-annulation.fr^
 ||pay-appie.com^
 ||pay-blablacar.fr^
 ||pay-cybertek.fr^
@@ -226932,6 +226944,7 @@
 ||pb6srl.sbs^
 ||pb89.com^
 ||pba0.apple.com^
+||pbanquepopulaires.fr^
 ||pbaohza.com^
 ||pbaohzc.com^
 ||pbc-dcep.com^
@@ -233006,9 +233019,12 @@
 ||playerinfinite.com^
 ||playersloungefalkirk.com^
 ||playffarena.vercel.app^
+||playffina.fr^
 ||playfifa.com^
 ||playfina-casino.fr^
+||playfina-france.fr^
 ||playfinacasino.fr^
+||playfinafr.fr^
 ||playfootballoverseas.com^
 ||playful-overlaid-broadly.ngrok-free.dev^
 ||playgateway-pa.googleapis.com^
@@ -278161,6 +278177,7 @@
 ||support-utilisateur-navig.com^
 ||support-validation-securisation.fr^
 ||support-verify.fr^
+||support-virement-france.fr^
 ||support-vital.fr^
 ||support-vitale.fr^
 ||support-vitaleameli.fr^
@@ -302354,6 +302371,7 @@
 ||verticemedravanza-ai.com^
 ||verticemedravanza.live^
 ||vertidisco.store^
+||vertigo-outlet.fr^
 ||vertigotattoo.xyz^
 ||vertionautomation.com^
 ||vertisiner.store^

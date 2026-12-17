@@ -61913,6 +61913,7 @@
 0.0.0.0 bp371.com
 0.0.0.0 bpaurabanquepopulaire.fr
 0.0.0.0 bpaykwai.com
+0.0.0.0 bpbanquepopulaires.fr
 0.0.0.0 bpbfc-banque-centrale.fr
 0.0.0.0 bpce-financements.fr
 0.0.0.0 bpce-idf.fr
@@ -68812,6 +68813,7 @@
 0.0.0.0 casino-olympe.fr
 0.0.0.0 casino-pampago.fr
 0.0.0.0 casino-park.fr
+0.0.0.0 casino-paysafecard-fr.fr
 0.0.0.0 casino-peaches-fr.fr
 0.0.0.0 casino-peaches-france.fr
 0.0.0.0 casino-peaches.fr
@@ -68952,6 +68954,7 @@
 0.0.0.0 casinoantibes.fr
 0.0.0.0 casinoaphrodite.fr
 0.0.0.0 casinoas.fr
+0.0.0.0 casinoavecpaysafecard.fr
 0.0.0.0 casinoazurfr.fr
 0.0.0.0 casinobanque.fr
 0.0.0.0 casinobanzai.fr
@@ -81409,6 +81412,7 @@
 0.0.0.0 colomberendif-nl.live
 0.0.0.0 colomberendif.live
 0.0.0.0 colomberndef.com
+0.0.0.0 colombooutlet.fr
 0.0.0.0 colomboporto.com
 0.0.0.0 colomproto.click
 0.0.0.0 colonincip.cyou
@@ -110345,6 +110349,7 @@
 0.0.0.0 facturation-client.fr
 0.0.0.0 facturation-doc-wetransfer.fr
 0.0.0.0 facturation-impayer.fr
+0.0.0.0 facturation-leclerc.fr
 0.0.0.0 facturation-leroymerlin.fr
 0.0.0.0 facturation-litige.fr
 0.0.0.0 facturation-mensuelle.fr
@@ -120022,6 +120027,7 @@
 0.0.0.0 fr-bdm.fr
 0.0.0.0 fr-berger-levrault.fr
 0.0.0.0 fr-bergeratmonnoyeur.fr
+0.0.0.0 fr-betify.fr
 0.0.0.0 fr-betonred.fr
 0.0.0.0 fr-betzino.fr
 0.0.0.0 fr-bienetre.firebaseapp.com
@@ -120897,6 +120903,7 @@
 0.0.0.0 fravuneko.shop
 0.0.0.0 frbarmenorlding.web.app
 0.0.0.0 frbetclicenligne.fr
+0.0.0.0 frbetify.fr
 0.0.0.0 frbetzino.fr
 0.0.0.0 frboncoin.fr
 0.0.0.0 frcaled.firebaseapp.com
@@ -121303,6 +121310,7 @@
 0.0.0.0 frlidlpromo.com
 0.0.0.0 frlizaro.fr
 0.0.0.0 frmafia.fr
+0.0.0.0 frmagicalspin.fr
 0.0.0.0 frmaillotfoot.fr
 0.0.0.0 frmalina.fr
 0.0.0.0 frmedialive.fr
@@ -180793,6 +180801,7 @@
 0.0.0.0 magicalcasino.fr
 0.0.0.0 magicalspin-app.fr
 0.0.0.0 magicalspin-bonus.fr
+0.0.0.0 magicalspin-casino-france.fr
 0.0.0.0 magicalspin-com.fr
 0.0.0.0 magicalspin-en-ligne.fr
 0.0.0.0 magicalspin-enligne.fr
@@ -180802,7 +180811,9 @@
 0.0.0.0 magicalspin-mobile.fr
 0.0.0.0 magicalspin-online.fr
 0.0.0.0 magicalspin24.fr
+0.0.0.0 magicalspincasino.fr
 0.0.0.0 magicalspincasino1.fr
+0.0.0.0 magicalspincasinofrance.fr
 0.0.0.0 magicalspincasinos.fr
 0.0.0.0 magicalspinfr.fr
 0.0.0.0 magicalspinfrance.fr
@@ -226593,6 +226604,7 @@
 0.0.0.0 paxini-robot.net
 0.0.0.0 paxmiri.shop
 0.0.0.0 paxylca.facebook.com
+0.0.0.0 pay-annulation.fr
 0.0.0.0 pay-appie.com
 0.0.0.0 pay-blablacar.fr
 0.0.0.0 pay-cybertek.fr
@@ -226934,6 +226946,7 @@
 0.0.0.0 pb6srl.sbs
 0.0.0.0 pb89.com
 0.0.0.0 pba0.apple.com
+0.0.0.0 pbanquepopulaires.fr
 0.0.0.0 pbaohza.com
 0.0.0.0 pbaohzc.com
 0.0.0.0 pbc-dcep.com
@@ -233008,9 +233021,12 @@
 0.0.0.0 playerinfinite.com
 0.0.0.0 playersloungefalkirk.com
 0.0.0.0 playffarena.vercel.app
+0.0.0.0 playffina.fr
 0.0.0.0 playfifa.com
 0.0.0.0 playfina-casino.fr
+0.0.0.0 playfina-france.fr
 0.0.0.0 playfinacasino.fr
+0.0.0.0 playfinafr.fr
 0.0.0.0 playfootballoverseas.com
 0.0.0.0 playful-overlaid-broadly.ngrok-free.dev
 0.0.0.0 playgateway-pa.googleapis.com
@@ -278163,6 +278179,7 @@
 0.0.0.0 support-utilisateur-navig.com
 0.0.0.0 support-validation-securisation.fr
 0.0.0.0 support-verify.fr
+0.0.0.0 support-virement-france.fr
 0.0.0.0 support-vital.fr
 0.0.0.0 support-vitale.fr
 0.0.0.0 support-vitaleameli.fr
@@ -302356,6 +302373,7 @@
 0.0.0.0 verticemedravanza-ai.com
 0.0.0.0 verticemedravanza.live
 0.0.0.0 vertidisco.store
+0.0.0.0 vertigo-outlet.fr
 0.0.0.0 vertigotattoo.xyz
 0.0.0.0 vertionautomation.com
 0.0.0.0 vertisiner.store

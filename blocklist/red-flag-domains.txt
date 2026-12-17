@@ -7386,6 +7386,7 @@
 0.0.0.0 bp-service.fr
 0.0.0.0 bp-sneakers.fr
 0.0.0.0 bpaurabanquepopulaire.fr
+0.0.0.0 bpbanquepopulaires.fr
 0.0.0.0 bpbfc-banque-centrale.fr
 0.0.0.0 bpce-financements.fr
 0.0.0.0 bpce-idf.fr
@@ -8727,6 +8728,7 @@
 0.0.0.0 casino-olympe.fr
 0.0.0.0 casino-pampago.fr
 0.0.0.0 casino-park.fr
+0.0.0.0 casino-paysafecard-fr.fr
 0.0.0.0 casino-peaches-fr.fr
 0.0.0.0 casino-peaches-france.fr
 0.0.0.0 casino-peaches.fr
@@ -8867,6 +8869,7 @@
 0.0.0.0 casinoantibes.fr
 0.0.0.0 casinoaphrodite.fr
 0.0.0.0 casinoas.fr
+0.0.0.0 casinoavecpaysafecard.fr
 0.0.0.0 casinoazurfr.fr
 0.0.0.0 casinobanque.fr
 0.0.0.0 casinobanzai.fr
@@ -11923,6 +11926,7 @@
 0.0.0.0 colmar-cci.fr
 0.0.0.0 colmar-soldes.fr
 0.0.0.0 colmarfr.fr
+0.0.0.0 colombooutlet.fr
 0.0.0.0 colossimo.fr
 0.0.0.0 colruyt-france.fr
 0.0.0.0 colruyt-groupe.fr
@@ -16537,6 +16541,7 @@
 0.0.0.0 facturation-client.fr
 0.0.0.0 facturation-doc-wetransfer.fr
 0.0.0.0 facturation-impayer.fr
+0.0.0.0 facturation-leclerc.fr
 0.0.0.0 facturation-leroymerlin.fr
 0.0.0.0 facturation-litige.fr
 0.0.0.0 facturation-mensuelle.fr
@@ -17277,6 +17282,7 @@
 0.0.0.0 fr-bdm.fr
 0.0.0.0 fr-berger-levrault.fr
 0.0.0.0 fr-bergeratmonnoyeur.fr
+0.0.0.0 fr-betify.fr
 0.0.0.0 fr-betonred.fr
 0.0.0.0 fr-betzino.fr
 0.0.0.0 fr-bigclash.fr
@@ -17870,6 +17876,7 @@
 0.0.0.0 fraudepaypal.fr
 0.0.0.0 frauderpal.fr
 0.0.0.0 frbetclicenligne.fr
+0.0.0.0 frbetify.fr
 0.0.0.0 frbetzino.fr
 0.0.0.0 frboncoin.fr
 0.0.0.0 frcasino-cresus.fr
@@ -17971,6 +17978,7 @@
 0.0.0.0 frjouervave.fr
 0.0.0.0 frlizaro.fr
 0.0.0.0 frmafia.fr
+0.0.0.0 frmagicalspin.fr
 0.0.0.0 frmaillotfoot.fr
 0.0.0.0 frmalina.fr
 0.0.0.0 frmedialive.fr
@@ -25304,6 +25312,7 @@
 0.0.0.0 magicalcasino.fr
 0.0.0.0 magicalspin-app.fr
 0.0.0.0 magicalspin-bonus.fr
+0.0.0.0 magicalspin-casino-france.fr
 0.0.0.0 magicalspin-com.fr
 0.0.0.0 magicalspin-en-ligne.fr
 0.0.0.0 magicalspin-enligne.fr
@@ -25313,7 +25322,9 @@
 0.0.0.0 magicalspin-mobile.fr
 0.0.0.0 magicalspin-online.fr
 0.0.0.0 magicalspin24.fr
+0.0.0.0 magicalspincasino.fr
 0.0.0.0 magicalspincasino1.fr
+0.0.0.0 magicalspincasinofrance.fr
 0.0.0.0 magicalspincasinos.fr
 0.0.0.0 magicalspinfr.fr
 0.0.0.0 magicalspinfrance.fr
@@ -31018,6 +31029,7 @@
 0.0.0.0 paws-casino.fr
 0.0.0.0 paws1.fr
 0.0.0.0 pawscasino.fr
+0.0.0.0 pay-annulation.fr
 0.0.0.0 pay-blablacar.fr
 0.0.0.0 pay-cybertek.fr
 0.0.0.0 pay-dsp2.fr
@@ -31195,6 +31207,7 @@
 0.0.0.0 paywerxx.fr
 0.0.0.0 paywise.fr
 0.0.0.0 payzone.fr
+0.0.0.0 pbanquepopulaires.fr
 0.0.0.0 pbworks.fr
 0.0.0.0 pc-cybertek.fr
 0.0.0.0 pcblibraries.fr
@@ -31734,8 +31747,11 @@
 0.0.0.0 playbet.fr
 0.0.0.0 playbetcasino.fr
 0.0.0.0 playboy.wf
+0.0.0.0 playffina.fr
 0.0.0.0 playfina-casino.fr
+0.0.0.0 playfina-france.fr
 0.0.0.0 playfinacasino.fr
+0.0.0.0 playfinafr.fr
 0.0.0.0 playid-casino.fr
 0.0.0.0 playid.fr
 0.0.0.0 playidcasino.fr
@@ -39897,6 +39913,7 @@
 0.0.0.0 support-ups.fr
 0.0.0.0 support-validation-securisation.fr
 0.0.0.0 support-verify.fr
+0.0.0.0 support-virement-france.fr
 0.0.0.0 support-vital.fr
 0.0.0.0 support-vitale.fr
 0.0.0.0 support-vitaleameli.fr
@@ -42339,6 +42356,7 @@
 0.0.0.0 vertaudet.fr
 0.0.0.0 vertbeaudet.fr
 0.0.0.0 vertice-store.fr
+0.0.0.0 vertigo-outlet.fr
 0.0.0.0 vervor.fr
 0.0.0.0 verywellcasino.fr
 0.0.0.0 vessishoes.fr
