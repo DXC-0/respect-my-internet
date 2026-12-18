@@ -5401,6 +5401,7 @@
 0.0.0.0 bankrollfr.fr
 0.0.0.0 bannerbuzz.fr
 0.0.0.0 bannersnack.fr
+0.0.0.0 banprestofr.fr
 0.0.0.0 banq2france.fr
 0.0.0.0 banqepopulaire.fr
 0.0.0.0 banqne-france.fr
@@ -5911,6 +5912,7 @@
 0.0.0.0 betbraincasino.fr
 0.0.0.0 betbrightcasino.fr
 0.0.0.0 betbuffoon-cas1no.fr
+0.0.0.0 betbuffoon.fr
 0.0.0.0 betcabaret.fr
 0.0.0.0 betcic.fr
 0.0.0.0 betcio.fr
@@ -7199,6 +7201,7 @@
 0.0.0.0 bot-verification.fr
 0.0.0.0 botemania.fr
 0.0.0.0 botemaniacasino.fr
+0.0.0.0 botigachaussures.fr
 0.0.0.0 botmail.fr
 0.0.0.0 bottegasveneta.fr
 0.0.0.0 bottegaveneta-fr.fr
@@ -8168,6 +8171,7 @@
 0.0.0.0 carrefour-banque-service.fr
 0.0.0.0 carrefour-club.fr
 0.0.0.0 carrefour-conexion.fr
+0.0.0.0 carrefour-conformite.fr
 0.0.0.0 carrefour-connexion-clients.fr
 0.0.0.0 carrefour-distribution.fr
 0.0.0.0 carrefour-finance.fr
@@ -9521,8 +9525,15 @@
 0.0.0.0 casquetteoutlet.fr
 0.0.0.0 casquetteshop.fr
 0.0.0.0 cassert-financement.fr
+0.0.0.0 cassino-en-ligne-fr.fr
+0.0.0.0 cassino-en-ligne-france.fr
+0.0.0.0 cassino-en-ligne.fr
+0.0.0.0 cassino-en-lignefr.fr
 0.0.0.0 cassino-en-lignes-fr.fr
+0.0.0.0 cassino-en-lignes-france.fr
 0.0.0.0 cassino-en-lignes.fr
+0.0.0.0 cassino-en-lignesfr.fr
+0.0.0.0 cassino-enlignes-fr.fr
 0.0.0.0 cassino-extra-fr.fr
 0.0.0.0 cassino-extra-france.fr
 0.0.0.0 cassino-extrafr.fr
@@ -9530,12 +9541,28 @@
 0.0.0.0 cassino-extras-france.fr
 0.0.0.0 cassino-extrasfr.fr
 0.0.0.0 cassino770.fr
+0.0.0.0 cassinoen-ligne-fr.fr
+0.0.0.0 cassinoen-ligne-france.fr
+0.0.0.0 cassinoen-ligne.fr
+0.0.0.0 cassinoen-lignefr.fr
+0.0.0.0 cassinoen-lignes-fr.fr
+0.0.0.0 cassinoen-lignes-france.fr
 0.0.0.0 cassinoen-lignes.fr
+0.0.0.0 cassinoen-lignesfr.fr
+0.0.0.0 cassinoenligne-fr.fr
+0.0.0.0 cassinoenligne-france.fr
+0.0.0.0 cassinoenligne.fr
+0.0.0.0 cassinoenlignefr.fr
 0.0.0.0 cassinoenlignes-fr.fr
 0.0.0.0 cassinoenlignes-france.fr
+0.0.0.0 cassinoenlignes.fr
+0.0.0.0 cassinoenlignesfr.fr
 0.0.0.0 cassinoextras-fr.fr
 0.0.0.0 cassinoextras-france.fr
 0.0.0.0 cassinoextrasfr.fr
+0.0.0.0 cassinos-en-ligne.fr
+0.0.0.0 cassinos-en-lignes.fr
+0.0.0.0 cassinos-enligne.fr
 0.0.0.0 castanerchaussures.fr
 0.0.0.0 castanerfrance.fr
 0.0.0.0 castaneroutlet.fr
@@ -14465,6 +14492,7 @@
 0.0.0.0 distribution-prime.fr
 0.0.0.0 distributions-carrefour.fr
 0.0.0.0 distributions-prime.fr
+0.0.0.0 disturbia-fr.fr
 0.0.0.0 disturbiafrance.fr
 0.0.0.0 diuke.fr
 0.0.0.0 diva-spin-casino.fr
@@ -18669,6 +18697,7 @@
 0.0.0.0 golden-pandar.fr
 0.0.0.0 golden-pandas.fr
 0.0.0.0 golden-pass.fr
+0.0.0.0 golden-paw-hold-win.fr
 0.0.0.0 golden-penny-x1000-super-wheel.fr
 0.0.0.0 golden-play.fr
 0.0.0.0 golden-star-casino.fr
@@ -21868,6 +21897,8 @@
 0.0.0.0 jeton-rouge-france.fr
 0.0.0.0 jeton-rouge-online.fr
 0.0.0.0 jeton-rouge-play.fr
+0.0.0.0 jeton-rougecassino.fr
+0.0.0.0 jeton-rougecassinos.fr
 0.0.0.0 jeton-rougefr.fr
 0.0.0.0 jeton-rouges-fr.fr
 0.0.0.0 jeton-rouges-france.fr
@@ -21876,6 +21907,8 @@
 0.0.0.0 jeton-rougex.fr
 0.0.0.0 jetonrouge-app.fr
 0.0.0.0 jetonrouge-bonus.fr
+0.0.0.0 jetonrouge-cassino.fr
+0.0.0.0 jetonrouge-cassinos.fr
 0.0.0.0 jetonrouge-enligne.fr
 0.0.0.0 jetonrouge-fr.fr
 0.0.0.0 jetonrouge-login.fr
@@ -21928,6 +21961,7 @@
 0.0.0.0 jeuxolympiqueparis2024.fr
 0.0.0.0 jeuxparis2024.fr
 0.0.0.0 jevalidemonnina.fr
+0.0.0.0 jevendsmesculottes.fr
 0.0.0.0 jewelly-jeans.fr
 0.0.0.0 jfu-prime.fr
 0.0.0.0 jhgy.yt
@@ -22181,6 +22215,7 @@
 0.0.0.0 kalokalocasino.fr
 0.0.0.0 kamagraonline.fr
 0.0.0.0 kamandeintermarche.fr
+0.0.0.0 kangol-france.fr
 0.0.0.0 kangolfrance.fr
 0.0.0.0 kanojo.fr
 0.0.0.0 kansino-casino.fr
@@ -24393,6 +24428,7 @@
 0.0.0.0 loungeunderwearfrance.fr
 0.0.0.0 lourdes-france.fr
 0.0.0.0 louvre-espaces-client.fr
+0.0.0.0 louvre-titkets.fr
 0.0.0.0 louvremuseum.paris
 0.0.0.0 louvretickets.fr
 0.0.0.0 lovecasino3.fr
@@ -29845,6 +29881,9 @@
 0.0.0.0 online-wildsino.fr
 0.0.0.0 onlinecasino-runa.fr
 0.0.0.0 onlinecasinoextra2.fr
+0.0.0.0 onlinecassino-fr.fr
+0.0.0.0 onlinecassino-france.fr
+0.0.0.0 onlinecassinos-fr.fr
 0.0.0.0 onlinefastslots-fr.fr
 0.0.0.0 onlinefastslots.fr
 0.0.0.0 onlinegransino.fr
@@ -30261,6 +30300,7 @@
 0.0.0.0 outletlab.fr
 0.0.0.0 outletlux.fr
 0.0.0.0 outletmaglieshop.fr
+0.0.0.0 outletmakeup.fr
 0.0.0.0 outletmiumiu.fr
 0.0.0.0 outletnike.fr
 0.0.0.0 outletpace.fr
@@ -33089,6 +33129,8 @@
 0.0.0.0 quirinale.fr
 0.0.0.0 quit-prime.fr
 0.0.0.0 quitus-ants.fr
+0.0.0.0 quitus-interieurgouv.fr
+0.0.0.0 quitusfiscal-ants.fr
 0.0.0.0 quiz-lapostemobile.fr
 0.0.0.0 quizphotocnil.fr
 0.0.0.0 quona.yt
@@ -34389,6 +34431,7 @@
 0.0.0.0 reservation-vehicule-acheteurlbc.fr
 0.0.0.0 reservation-vehiculelbc.fr
 0.0.0.0 reservation-vehicules-acheteurs.fr
+0.0.0.0 reservationbouygues.fr
 0.0.0.0 reservations-oui-car.fr
 0.0.0.0 reservedfrance.fr
 0.0.0.0 reservlbc.fr

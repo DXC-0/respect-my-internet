@@ -52694,6 +52694,7 @@
 0.0.0.0 bannersnack.fr
 0.0.0.0 bannesospi.click
 0.0.0.0 banniuyun.com
+0.0.0.0 banprestofr.fr
 0.0.0.0 banq2france.fr
 0.0.0.0 banqepopulaire.fr
 0.0.0.0 banqne-france.fr
@@ -55452,6 +55453,7 @@
 0.0.0.0 betbraincasino.fr
 0.0.0.0 betbrightcasino.fr
 0.0.0.0 betbuffoon-cas1no.fr
+0.0.0.0 betbuffoon.fr
 0.0.0.0 betc.facebook.com
 0.0.0.0 betcabaret.fr
 0.0.0.0 betcctv.com
@@ -61465,6 +61467,7 @@
 0.0.0.0 botemaniacasino.fr
 0.0.0.0 botemotor.com
 0.0.0.0 bothtunsou.cyou
+0.0.0.0 botigachaussures.fr
 0.0.0.0 botik.dk
 0.0.0.0 botmail.fr
 0.0.0.0 botnet.cc
@@ -67926,6 +67929,7 @@
 0.0.0.0 carrefour-banque-service.fr
 0.0.0.0 carrefour-club.fr
 0.0.0.0 carrefour-conexion.fr
+0.0.0.0 carrefour-conformite.fr
 0.0.0.0 carrefour-connexion-clients.fr
 0.0.0.0 carrefour-distribution.fr
 0.0.0.0 carrefour-finance.fr
@@ -69562,8 +69566,15 @@
 0.0.0.0 cassianwhitlock.com
 0.0.0.0 cassidacapital.com
 0.0.0.0 cassidaholdings.com
+0.0.0.0 cassino-en-ligne-fr.fr
+0.0.0.0 cassino-en-ligne-france.fr
+0.0.0.0 cassino-en-ligne.fr
+0.0.0.0 cassino-en-lignefr.fr
 0.0.0.0 cassino-en-lignes-fr.fr
+0.0.0.0 cassino-en-lignes-france.fr
 0.0.0.0 cassino-en-lignes.fr
+0.0.0.0 cassino-en-lignesfr.fr
+0.0.0.0 cassino-enlignes-fr.fr
 0.0.0.0 cassino-extra-fr.fr
 0.0.0.0 cassino-extra-france.fr
 0.0.0.0 cassino-extrafr.fr
@@ -69571,12 +69582,28 @@
 0.0.0.0 cassino-extras-france.fr
 0.0.0.0 cassino-extrasfr.fr
 0.0.0.0 cassino770.fr
+0.0.0.0 cassinoen-ligne-fr.fr
+0.0.0.0 cassinoen-ligne-france.fr
+0.0.0.0 cassinoen-ligne.fr
+0.0.0.0 cassinoen-lignefr.fr
+0.0.0.0 cassinoen-lignes-fr.fr
+0.0.0.0 cassinoen-lignes-france.fr
 0.0.0.0 cassinoen-lignes.fr
+0.0.0.0 cassinoen-lignesfr.fr
+0.0.0.0 cassinoenligne-fr.fr
+0.0.0.0 cassinoenligne-france.fr
+0.0.0.0 cassinoenligne.fr
+0.0.0.0 cassinoenlignefr.fr
 0.0.0.0 cassinoenlignes-fr.fr
 0.0.0.0 cassinoenlignes-france.fr
+0.0.0.0 cassinoenlignes.fr
+0.0.0.0 cassinoenlignesfr.fr
 0.0.0.0 cassinoextras-fr.fr
 0.0.0.0 cassinoextras-france.fr
 0.0.0.0 cassinoextrasfr.fr
+0.0.0.0 cassinos-en-ligne.fr
+0.0.0.0 cassinos-en-lignes.fr
+0.0.0.0 cassinos-enligne.fr
 0.0.0.0 cassiopeiamerbau.shop
 0.0.0.0 cassmmiterite.info
 0.0.0.0 casszzy.com
@@ -95265,6 +95292,7 @@
 0.0.0.0 distrritas.cyou
 0.0.0.0 distrrodig.store
 0.0.0.0 distrterri.online
+0.0.0.0 disturbia-fr.fr
 0.0.0.0 disturbiafrance.fr
 0.0.0.0 disubfranz.store
 0.0.0.0 disugforte.store
@@ -127940,6 +127968,7 @@
 0.0.0.0 golden-pandar.fr
 0.0.0.0 golden-pandas.fr
 0.0.0.0 golden-pass.fr
+0.0.0.0 golden-paw-hold-win.fr
 0.0.0.0 golden-penny-x1000-super-wheel.fr
 0.0.0.0 golden-play.fr
 0.0.0.0 golden-soft.com
@@ -156141,6 +156170,8 @@
 0.0.0.0 jeton-rouge-france.fr
 0.0.0.0 jeton-rouge-online.fr
 0.0.0.0 jeton-rouge-play.fr
+0.0.0.0 jeton-rougecassino.fr
+0.0.0.0 jeton-rougecassinos.fr
 0.0.0.0 jeton-rougefr.fr
 0.0.0.0 jeton-rouges-fr.fr
 0.0.0.0 jeton-rouges-france.fr
@@ -156149,6 +156180,8 @@
 0.0.0.0 jeton-rougex.fr
 0.0.0.0 jetonrouge-app.fr
 0.0.0.0 jetonrouge-bonus.fr
+0.0.0.0 jetonrouge-cassino.fr
+0.0.0.0 jetonrouge-cassinos.fr
 0.0.0.0 jetonrouge-enligne.fr
 0.0.0.0 jetonrouge-fr.fr
 0.0.0.0 jetonrouge-login.fr
@@ -156214,6 +156247,7 @@
 0.0.0.0 jeuxolympiqueparis2024.fr
 0.0.0.0 jeuxparis2024.fr
 0.0.0.0 jevalidemonnina.fr
+0.0.0.0 jevendsmesculottes.fr
 0.0.0.0 jevikkuvra.com
 0.0.0.0 jevkano-esluqir-be.com
 0.0.0.0 jevolpu.com
@@ -162181,6 +162215,7 @@
 0.0.0.0 kanglepharm.com
 0.0.0.0 kanglisha.com
 0.0.0.0 kangnai.com
+0.0.0.0 kangol-france.fr
 0.0.0.0 kangolfrance.fr
 0.0.0.0 kangpeining.com
 0.0.0.0 kangpugroup.com
@@ -176921,6 +176956,7 @@
 0.0.0.0 loutard.direc4570521.pro
 0.0.0.0 loutrevalleyfarmguesthouse.com
 0.0.0.0 louvre-espaces-client.fr
+0.0.0.0 louvre-titkets.fr
 0.0.0.0 louvremuseum.paris
 0.0.0.0 louvretickets.fr
 0.0.0.0 louwekapitange.com
@@ -220730,6 +220766,9 @@
 0.0.0.0 onlineaxvip.shop
 0.0.0.0 onlinecasino-runa.fr
 0.0.0.0 onlinecasinoextra2.fr
+0.0.0.0 onlinecassino-fr.fr
+0.0.0.0 onlinecassino-france.fr
+0.0.0.0 onlinecassinos-fr.fr
 0.0.0.0 onlinecn.com
 0.0.0.0 onlinedakotawest-v9.firebaseapp.com
 0.0.0.0 onlinedakotawest-v9.web.app
@@ -223157,6 +223196,7 @@
 0.0.0.0 outletlab.fr
 0.0.0.0 outletlux.fr
 0.0.0.0 outletmaglieshop.fr
+0.0.0.0 outletmakeup.fr
 0.0.0.0 outletmalleu.com
 0.0.0.0 outletmallse.shop
 0.0.0.0 outletmiumiu.fr
@@ -244322,6 +244362,8 @@
 0.0.0.0 quitavanda.cyou
 0.0.0.0 quito-clubmiles.top
 0.0.0.0 quitus-ants.fr
+0.0.0.0 quitus-interieurgouv.fr
+0.0.0.0 quitusfiscal-ants.fr
 0.0.0.0 quivento.top
 0.0.0.0 quiveux-double.firebaseapp.com
 0.0.0.0 quiveux-double.web.app
@@ -249550,6 +249592,7 @@
 0.0.0.0 reservation.qy2727.com
 0.0.0.0 reservation.sh-yszh.com
 0.0.0.0 reservation36-booking.com
+0.0.0.0 reservationbouygues.fr
 0.0.0.0 reservationpoland-pl.cfd
 0.0.0.0 reservations-oui-car.fr
 0.0.0.0 reservationstep-booking.com
