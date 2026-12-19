@@ -5138,6 +5138,7 @@
 0.0.0.0 avendresalouer.fr
 0.0.0.0 avene-fr.fr
 0.0.0.0 avenefr.fr
+0.0.0.0 avenefrance.fr
 0.0.0.0 avenuebirkenstock.fr
 0.0.0.0 avertissement-ameli.fr
 0.0.0.0 avertissement-prime.fr
@@ -6395,6 +6396,7 @@
 0.0.0.0 betwin-casino.fr
 0.0.0.0 betwin360.fr
 0.0.0.0 betwin360casino.fr
+0.0.0.0 betwinner-casino.fr
 0.0.0.0 betwinnercasino.fr
 0.0.0.0 betwinnerfrance.fr
 0.0.0.0 betwix.fr
@@ -7791,10 +7793,12 @@
 0.0.0.0 caandyspinz.fr
 0.0.0.0 caashed.fr
 0.0.0.0 caasino777.fr
+0.0.0.0 caasinostars.fr
 0.0.0.0 caasinozer-fr.fr
 0.0.0.0 caasinozer.fr
 0.0.0.0 caatlantiquevendee.fr
 0.0.0.0 caazeus.fr
+0.0.0.0 cab-outlet.fr
 0.0.0.0 cabaia-france.fr
 0.0.0.0 cabaia-online.fr
 0.0.0.0 cabaiafrance.fr
@@ -8596,6 +8600,7 @@
 0.0.0.0 casino-betriviera.fr
 0.0.0.0 casino-betsio.fr
 0.0.0.0 casino-betting-news.fr
+0.0.0.0 casino-betwinner.fr
 0.0.0.0 casino-bety.fr
 0.0.0.0 casino-betzino.fr
 0.0.0.0 casino-blitz.fr
@@ -8605,6 +8610,7 @@
 0.0.0.0 casino-candyspinz.fr
 0.0.0.0 casino-captainjack.fr
 0.0.0.0 casino-casea.fr
+0.0.0.0 casino-casinia.fr
 0.0.0.0 casino-casinoextra.fr
 0.0.0.0 casino-casinolab.fr
 0.0.0.0 casino-casinozer-fr.fr
@@ -8616,6 +8622,7 @@
 0.0.0.0 casino-classic.fr
 0.0.0.0 casino-clic.fr
 0.0.0.0 casino-coin.fr
+0.0.0.0 casino-cosmobet.fr
 0.0.0.0 casino-crazyking.fr
 0.0.0.0 casino-cresus-enligne.fr
 0.0.0.0 casino-crownplay.fr
@@ -8715,6 +8722,7 @@
 0.0.0.0 casino-manga.fr
 0.0.0.0 casino-mega-dice.fr
 0.0.0.0 casino-megawin.fr
+0.0.0.0 casino-melbet.fr
 0.0.0.0 casino-millioner-fr.fr
 0.0.0.0 casino-millioner.fr
 0.0.0.0 casino-millionz-france.fr
@@ -8794,6 +8802,7 @@
 0.0.0.0 casino-superspin.fr
 0.0.0.0 casino-sweepstakes-france.fr
 0.0.0.0 casino-tenbet.fr
+0.0.0.0 casino-tenobet.fr
 0.0.0.0 casino-thor.fr
 0.0.0.0 casino-thorfortune.fr
 0.0.0.0 casino-tikitaka.fr
@@ -11449,6 +11458,7 @@
 0.0.0.0 clim-pascher.fr
 0.0.0.0 clim-performance.fr
 0.0.0.0 clim-prodestock.fr
+0.0.0.0 climaoutletonline.fr
 0.0.0.0 climcaniq.fr
 0.0.0.0 climediat.fr
 0.0.0.0 climnovate-discount.fr
@@ -12323,7 +12333,10 @@
 0.0.0.0 conforamaa.fr
 0.0.0.0 conforme-interieurgouv.fr
 0.0.0.0 conformite-ants.fr
+0.0.0.0 conformite-auchan.fr
 0.0.0.0 conformite-boursorama.fr
+0.0.0.0 conformite-carrefour.fr
+0.0.0.0 conformite-eleclerc.fr
 0.0.0.0 conformite-fortuneo.fr
 0.0.0.0 conformite-interieurgouv.fr
 0.0.0.0 conformite-lbp.fr
@@ -12842,6 +12855,7 @@
 0.0.0.0 coolzino-france-fr.fr
 0.0.0.0 coolzino-online.fr
 0.0.0.0 coolzino3.fr
+0.0.0.0 coolzino8.fr
 0.0.0.0 coolzinocasina.fr
 0.0.0.0 coolzinocasino-fr.fr
 0.0.0.0 coolzinocasino1.fr
@@ -12853,6 +12867,7 @@
 0.0.0.0 coolzinofr1.fr
 0.0.0.0 coolzinofrance-fr.fr
 0.0.0.0 coolzinofrance.fr
+0.0.0.0 coolzinoplay-fr.fr
 0.0.0.0 coolzinos.fr
 0.0.0.0 coolzinoscasino.fr
 0.0.0.0 coonexion-compte.fr
@@ -12922,6 +12937,7 @@
 0.0.0.0 cosmo-betcasino.fr
 0.0.0.0 cosmobet-casino.fr
 0.0.0.0 cosmobet-casinos.fr
+0.0.0.0 cosmobet-online.fr
 0.0.0.0 cosmopolian.fr
 0.0.0.0 cosmopolita.fr
 0.0.0.0 cosmostore.fr
@@ -14826,11 +14842,14 @@
 0.0.0.0 dragonia-game.fr
 0.0.0.0 dragonia-mobile.fr
 0.0.0.0 dragonia-slots.fr
+0.0.0.0 dragonia9.fr
 0.0.0.0 dragoniacasino-enligne.fr
 0.0.0.0 dragoniacasino-fr.fr
 0.0.0.0 dragoniacasino.fr
 0.0.0.0 dragoniacasinos.fr
 0.0.0.0 dragoniaofficial.fr
+0.0.0.0 dragoniaplay-fr.fr
+0.0.0.0 dragoniaplay.fr
 0.0.0.0 dragonmoneyfr.fr
 0.0.0.0 dragonmoneys.fr
 0.0.0.0 drakaris-casino.fr
@@ -16338,6 +16357,8 @@
 0.0.0.0 eurockennes.fr
 0.0.0.0 eurodisneyland.fr
 0.0.0.0 eurofinsmesanalyses.fr
+0.0.0.0 eurofortune-fr.fr
+0.0.0.0 eurofortune6.fr
 0.0.0.0 eurolottocasino.fr
 0.0.0.0 euromaster-france.fr
 0.0.0.0 euromediterrane.fr
@@ -17477,6 +17498,7 @@
 0.0.0.0 fr-madnix.fr
 0.0.0.0 fr-mafia.fr
 0.0.0.0 fr-mafiacasino-telecharger.fr
+0.0.0.0 fr-magicalspincasino.fr
 0.0.0.0 fr-magius.fr
 0.0.0.0 fr-maincare-solutions.fr
 0.0.0.0 fr-malina.fr
@@ -24198,6 +24220,7 @@
 0.0.0.0 locvisitplyap.fr
 0.0.0.0 lodichaussuresfrance.fr
 0.0.0.0 loewefr.fr
+0.0.0.0 loewefrance.fr
 0.0.0.0 loeweparis.fr
 0.0.0.0 loewereplica.re
 0.0.0.0 log-cetelm.fr
@@ -26027,6 +26050,7 @@
 0.0.0.0 meindlsiteofficiel.fr
 0.0.0.0 mel-bet.fr
 0.0.0.0 melbet-casino.fr
+0.0.0.0 melbet-online.fr
 0.0.0.0 melbetcasino.fr
 0.0.0.0 melbets.fr
 0.0.0.0 melijoe.fr
@@ -29897,6 +29921,7 @@
 0.0.0.0 only-shoes.fr
 0.0.0.0 only-spin.fr
 0.0.0.0 only-spins-casino-fr.fr
+0.0.0.0 only-spins-fr.fr
 0.0.0.0 only-spinss.fr
 0.0.0.0 onlydan.fr
 0.0.0.0 onlydans.fr
@@ -29924,6 +29949,7 @@
 0.0.0.0 onlyspin1.fr
 0.0.0.0 onlyspincasino.fr
 0.0.0.0 onlyspins-casino-fr.fr
+0.0.0.0 onlyspins-casino.fr
 0.0.0.0 onlyspins-casinos.fr
 0.0.0.0 onlyspins-en-ligne.fr
 0.0.0.0 onlyspins-enligne.fr
@@ -31760,6 +31786,10 @@
 0.0.0.0 platinmods.fr
 0.0.0.0 play-amo-casino.fr
 0.0.0.0 play-amocasino.fr
+0.0.0.0 play-arlequin.fr
+0.0.0.0 play-betify.fr
+0.0.0.0 play-cashed.fr
+0.0.0.0 play-casinia.fr
 0.0.0.0 play-corgibet.fr
 0.0.0.0 play-fina.fr
 0.0.0.0 play-flix.fr
@@ -31771,6 +31801,7 @@
 0.0.0.0 play-jonnys-fr.fr
 0.0.0.0 play-magneticslots.fr
 0.0.0.0 play-one-prime.fr
+0.0.0.0 play-posido.fr
 0.0.0.0 play-prime.fr
 0.0.0.0 play-regal-france.fr
 0.0.0.0 play-regalcasino.fr
@@ -31880,6 +31911,7 @@
 0.0.0.0 plinko-bonuscasino.fr
 0.0.0.0 plinko-casinoenligne.fr
 0.0.0.0 plinko-demo.fr
+0.0.0.0 plinko-game-fr.fr
 0.0.0.0 plinko-jeuxenligne.fr
 0.0.0.0 plinko-prediction.fr
 0.0.0.0 plinkobonus.fr
@@ -35219,6 +35251,7 @@
 0.0.0.0 samu-toulon.fr
 0.0.0.0 sanadoo.fr
 0.0.0.0 sanctions-cnil.fr
+0.0.0.0 sandales-enfant.fr
 0.0.0.0 sandales-outlet.fr
 0.0.0.0 sandalesaltwater.fr
 0.0.0.0 sandalesetrobes.fr
@@ -40341,8 +40374,12 @@
 0.0.0.0 telpay.fr
 0.0.0.0 tempobet.fr
 0.0.0.0 tempobetcasino.fr
+0.0.0.0 temu-aide.fr
+0.0.0.0 temu-help.fr
 0.0.0.0 temu-nouvelle.fr
+0.0.0.0 temu-partenariat.fr
 0.0.0.0 temu-seller.fr
+0.0.0.0 temu-vendeurs.fr
 0.0.0.0 temu.pm
 0.0.0.0 temu.re
 0.0.0.0 temu.tf
@@ -41007,6 +41044,7 @@
 0.0.0.0 towerrushsllots.fr
 0.0.0.0 toxicasino.fr
 0.0.0.0 toyotaparis.fr
+0.0.0.0 toyrush.fr
 0.0.0.0 toysrus-fr.fr
 0.0.0.0 toysrus-france.fr
 0.0.0.0 toysrusfr.fr
