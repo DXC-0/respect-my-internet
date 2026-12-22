@@ -378,6 +378,7 @@
 0.0.0.0 777casino-fr.fr
 0.0.0.0 777casino-france.fr
 0.0.0.0 777casino1.fr
+0.0.0.0 777casinofr.fr
 0.0.0.0 777casinofrance.fr
 0.0.0.0 777vaultcasino.fr
 0.0.0.0 77casino.fr
@@ -877,6 +878,7 @@
 0.0.0.0 achatlbc-confirmation.fr
 0.0.0.0 achatleboncoin-secure.fr
 0.0.0.0 achatleboncoin.fr
+0.0.0.0 achatpeptides.fr
 0.0.0.0 achatpermifrancais.fr
 0.0.0.0 achatpermisfrancais.fr
 0.0.0.0 achats-fnac.fr
@@ -932,6 +934,7 @@
 0.0.0.0 acheter-viagra.fr
 0.0.0.0 acheterachat.fr
 0.0.0.0 acheterdelacocaneenligneenfrance.fr
+0.0.0.0 acheterdespeptides.fr
 0.0.0.0 acheterfauxbillet.fr
 0.0.0.0 acheteriptv.fr
 0.0.0.0 acheterlepermisdeconduire.fr
@@ -6338,6 +6341,7 @@
 0.0.0.0 betscarab1.fr
 0.0.0.0 betscarab2.fr
 0.0.0.0 betscarabcasino.fr
+0.0.0.0 betscarabfr.fr
 0.0.0.0 betsclic.fr
 0.0.0.0 betscore-fr.fr
 0.0.0.0 betscorecasino.fr
@@ -6680,6 +6684,7 @@
 0.0.0.0 billybillioncasino.fr
 0.0.0.0 biltzbet.fr
 0.0.0.0 bilucky-fr.fr
+0.0.0.0 biluckycasino.fr
 0.0.0.0 bimbaylolafrance.fr
 0.0.0.0 bimbaylolaparis.fr
 0.0.0.0 binance-france.fr
@@ -8639,6 +8644,8 @@
 0.0.0.0 casino-en-ligne-argen-treel.fr
 0.0.0.0 casino-en-ligne-betify.fr
 0.0.0.0 casino-en-ligne-paysafecard.fr
+0.0.0.0 casino-en-ligne-sans-kyc-fr.fr
+0.0.0.0 casino-en-ligne-sans-kyc.fr
 0.0.0.0 casino-en-ligne-sans-verification.fr
 0.0.0.0 casino-en-lignes-france.fr
 0.0.0.0 casino-enligne-argentreel.fr
@@ -8759,6 +8766,7 @@
 0.0.0.0 casino-prive-web-fr.fr
 0.0.0.0 casino-ragnaro.fr
 0.0.0.0 casino-repere.fr
+0.0.0.0 casino-retrait-instantane-fr.fr
 0.0.0.0 casino-reveryplay.fr
 0.0.0.0 casino-revolut.fr
 0.0.0.0 casino-rizz.fr
@@ -11282,6 +11290,7 @@
 0.0.0.0 clarksfranceoutlet.fr
 0.0.0.0 clarksfrsoldes.fr
 0.0.0.0 classes2024gouv.fr
+0.0.0.0 clauthz-store.fr
 0.0.0.0 clawbetlive.fr
 0.0.0.0 clawlivebet.fr
 0.0.0.0 clcbanque.fr
@@ -16997,6 +17006,7 @@
 0.0.0.0 fishroad-machineasous.fr
 0.0.0.0 fit4form.fr
 0.0.0.0 fitflopsoutlet.fr
+0.0.0.0 fiv-ants.fr
 0.0.0.0 fiverr-paymenttk.fr
 0.0.0.0 fixbet.fr
 0.0.0.0 fixbetcasino.fr
@@ -17352,6 +17362,7 @@
 0.0.0.0 fr-carrefour.fr
 0.0.0.0 fr-cartevitale-ameli.fr
 0.0.0.0 fr-casea.fr
+0.0.0.0 fr-casino-retrait-instantane.fr
 0.0.0.0 fr-casino770.fr
 0.0.0.0 fr-casinoclassic.fr
 0.0.0.0 fr-casinolab.fr
@@ -18599,6 +18610,7 @@
 0.0.0.0 go9gle.fr
 0.0.0.0 go9ogle.fr
 0.0.0.0 goalbet24.fr
+0.0.0.0 goalstorm-fr.fr
 0.0.0.0 goated-casino.fr
 0.0.0.0 gocgle.fr
 0.0.0.0 god-of-casinos.fr
@@ -20116,6 +20128,7 @@
 0.0.0.0 hotspotwifimcdo.fr
 0.0.0.0 hotvideos.fr
 0.0.0.0 hotwheels-france.fr
+0.0.0.0 hotwheelsfr.fr
 0.0.0.0 house-bets-casino.fr
 0.0.0.0 house-bets.fr
 0.0.0.0 housebets-casino.fr
@@ -23239,6 +23252,7 @@
 0.0.0.0 leboncoin-certif.fr
 0.0.0.0 leboncoin-client.fr
 0.0.0.0 leboncoin-coin.fr
+0.0.0.0 leboncoin-confirmation-du-rendez-vous.fr
 0.0.0.0 leboncoin-confirmation-rendez-vous-securise.fr
 0.0.0.0 leboncoin-emploi.fr
 0.0.0.0 leboncoin-fr-telephones-iphone-8762453.fr
@@ -26052,6 +26066,7 @@
 0.0.0.0 megawinscasino.fr
 0.0.0.0 megen.fr
 0.0.0.0 meilleuresactus.fr
+0.0.0.0 meilleurscasinofrancais.fr
 0.0.0.0 meindl-france.fr
 0.0.0.0 meindlsiteofficiel.fr
 0.0.0.0 mel-bet.fr
@@ -29693,6 +29708,7 @@
 0.0.0.0 offre-leboncoin-caravaning-1585375683.fr
 0.0.0.0 offre-leboncoin.fr
 0.0.0.0 offre-premium-prime.fr
+0.0.0.0 offre-snapchat-plus.fr
 0.0.0.0 offrekarcher.fr
 0.0.0.0 offrelg.fr
 0.0.0.0 offres-annonces-954741254896579.fr
@@ -30606,6 +30622,7 @@
 0.0.0.0 paiementsecuriseleboncoin.fr
 0.0.0.0 paiementsecuriseleboncoin547.fr
 0.0.0.0 paiementsecuriseleboncoin548.fr
+0.0.0.0 paiementsecuriseleboncreneau.fr
 0.0.0.0 paiementsecuriser.fr
 0.0.0.0 paiementsecurises.fr
 0.0.0.0 paiementsecurleboncoin.fr
@@ -31802,6 +31819,7 @@
 0.0.0.0 play-cashed.fr
 0.0.0.0 play-casinia.fr
 0.0.0.0 play-corgibet.fr
+0.0.0.0 play-doh.fr
 0.0.0.0 play-fina.fr
 0.0.0.0 play-flix.fr
 0.0.0.0 play-io-casino.fr
@@ -32279,6 +32297,7 @@
 0.0.0.0 portailopposition.fr
 0.0.0.0 portailorange.fr
 0.0.0.0 portailpompiersparis.fr
+0.0.0.0 portailpostale.fr
 0.0.0.0 portailprivelcl.fr
 0.0.0.0 portailpublicdefacturation.fr
 0.0.0.0 portailpublicfacturation.fr
@@ -37895,6 +37914,7 @@
 0.0.0.0 snai-casino.fr
 0.0.0.0 snap-chat.fr
 0.0.0.0 snap-client-login.fr
+0.0.0.0 snap-plus-offre.fr
 0.0.0.0 snap-securite.fr
 0.0.0.0 snap-web.fr
 0.0.0.0 snapchat--support.fr
@@ -41557,6 +41577,8 @@
 0.0.0.0 unik-outfit.fr
 0.0.0.0 unillians.fr
 0.0.0.0 unilqofrance.fr
+0.0.0.0 unimluck.fr
+0.0.0.0 unimluckofficielle.fr
 0.0.0.0 union-europeene.fr
 0.0.0.0 uniondespompier13.fr
 0.0.0.0 unioneuropeene.fr
@@ -42301,6 +42323,7 @@
 0.0.0.0 verifameli.fr
 0.0.0.0 verifbanque.fr
 0.0.0.0 verifboncoin.fr
+0.0.0.0 verifca3dgfip.fr
 0.0.0.0 verifcation-clients.fr
 0.0.0.0 verifcationclient.fr
 0.0.0.0 verifcationclients.fr
