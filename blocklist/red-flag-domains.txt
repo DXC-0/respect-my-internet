@@ -6027,6 +6027,7 @@
 0.0.0.0 betify-casino-club-france.fr
 0.0.0.0 betify-casino-connexion.fr
 0.0.0.0 betify-casino-en-ligne.fr
+0.0.0.0 betify-casino-fiable.fr
 0.0.0.0 betify-casino-fr.fr
 0.0.0.0 betify-casino-fra.fr
 0.0.0.0 betify-casino-france.fr
@@ -6060,6 +6061,7 @@
 0.0.0.0 betify-casinologin.fr
 0.0.0.0 betify-casinos.fr
 0.0.0.0 betify-casinos1.fr
+0.0.0.0 betify-connexion.fr
 0.0.0.0 betify-download-apk.fr
 0.0.0.0 betify-download.fr
 0.0.0.0 betify-en-ligne.fr
@@ -6085,12 +6087,14 @@
 0.0.0.0 betify-officiel3.fr
 0.0.0.0 betify-online.fr
 0.0.0.0 betify-paris.fr
+0.0.0.0 betify-ph.fr
 0.0.0.0 betify-play.fr
 0.0.0.0 betify-pro.fr
 0.0.0.0 betify-promo.fr
 0.0.0.0 betify-review.fr
 0.0.0.0 betify-sh.fr
 0.0.0.0 betify-sign-in.fr
+0.0.0.0 betify-site-officiel.fr
 0.0.0.0 betify-site.fr
 0.0.0.0 betify-slots.fr
 0.0.0.0 betify-sport.fr
@@ -6098,6 +6102,10 @@
 0.0.0.0 betify10.fr
 0.0.0.0 betify10sh.fr
 0.0.0.0 betify11.fr
+0.0.0.0 betify11sh.fr
+0.0.0.0 betify12.fr
+0.0.0.0 betify12sh.fr
+0.0.0.0 betify13sh.fr
 0.0.0.0 betify3.fr
 0.0.0.0 betify4.fr
 0.0.0.0 betify5sh.fr
@@ -6127,9 +6135,11 @@
 0.0.0.0 betifycasino-official.fr
 0.0.0.0 betifycasino-officiel.fr
 0.0.0.0 betifycasino-online.fr
+0.0.0.0 betifycasino10.fr
 0.0.0.0 betifycasino11.fr
 0.0.0.0 betifycasino3.fr
 0.0.0.0 betifycasino4.fr
+0.0.0.0 betifycasinoconnexion.fr
 0.0.0.0 betifycasinoenligne.fr
 0.0.0.0 betifycasinofr.fr
 0.0.0.0 betifycasinofrance.fr
@@ -6143,6 +6153,7 @@
 0.0.0.0 betifycasinos1.fr
 0.0.0.0 betifyconnexion11.fr
 0.0.0.0 betifyconnexion12.fr
+0.0.0.0 betifyenligne.fr
 0.0.0.0 betifyfiable.fr
 0.0.0.0 betifyfr.fr
 0.0.0.0 betifyfrancecasino.fr
@@ -6150,14 +6161,18 @@
 0.0.0.0 betifygame.fr
 0.0.0.0 betifyjeu.fr
 0.0.0.0 betifyjeux.fr
+0.0.0.0 betifylegal.fr
+0.0.0.0 betifylive.fr
 0.0.0.0 betifylogin.fr
 0.0.0.0 betifyofficial.fr
 0.0.0.0 betifyonline.fr
 0.0.0.0 betifyparis.fr
+0.0.0.0 betifyparissportif.fr
 0.0.0.0 betifyreview.fr
 0.0.0.0 betifys-casino.fr
 0.0.0.0 betifys-french.fr
 0.0.0.0 betifysh.fr
+0.0.0.0 betifysiteofficiel.fr
 0.0.0.0 betigma-casino.fr
 0.0.0.0 betigmacasino.fr
 0.0.0.0 betillion.fr
@@ -9115,6 +9130,7 @@
 0.0.0.0 casinolab-en-ligne.fr
 0.0.0.0 casinolab-enligne.fr
 0.0.0.0 casinolab-france.fr
+0.0.0.0 casinolab-frances.fr
 0.0.0.0 casinolab-officiel.fr
 0.0.0.0 casinolab1.fr
 0.0.0.0 casinolabavis.fr
@@ -9445,6 +9461,7 @@
 0.0.0.0 casinowildrobin.fr
 0.0.0.0 casinowildsino.fr
 0.0.0.0 casinowildsultan.fr
+0.0.0.0 casinowildsultanfrance.fr
 0.0.0.0 casinowildzy.fr
 0.0.0.0 casinowinamax.fr
 0.0.0.0 casinowinaura.fr
@@ -11694,6 +11711,7 @@
 0.0.0.0 coffre-ants.fr
 0.0.0.0 coffrefort-ants.fr
 0.0.0.0 coffrefortsecur.fr
+0.0.0.0 cofidis-conso.fr
 0.0.0.0 cofidis-finances.fr
 0.0.0.0 cofidis-sa.fr
 0.0.0.0 cofidix.fr
@@ -16950,6 +16968,7 @@
 0.0.0.0 filmze.fr
 0.0.0.0 filsonfrance.fr
 0.0.0.0 filteris.fr
+0.0.0.0 filumi-officiel.fr
 0.0.0.0 finacement-creditmutuel.fr
 0.0.0.0 final-prime.fr
 0.0.0.0 finance-alertefraude.fr
@@ -16980,6 +16999,7 @@
 0.0.0.0 finances-gouv-info.fr
 0.0.0.0 finances-public.fr
 0.0.0.0 finances-publique.fr
+0.0.0.0 finances-publiques-sie.fr
 0.0.0.0 finances-verbalisations.fr
 0.0.0.0 financesgouv.fr
 0.0.0.0 financesgouvunity.fr
@@ -21539,6 +21559,7 @@
 0.0.0.0 instantcassino.fr
 0.0.0.0 instante-casino.fr
 0.0.0.0 instantpaylibencaissement.fr
+0.0.0.0 instantpot-france.fr
 0.0.0.0 instants-casino.fr
 0.0.0.0 instantscasino.fr
 0.0.0.0 instantstreetview.fr
@@ -24119,6 +24140,7 @@
 0.0.0.0 lizaro-offical.fr
 0.0.0.0 lizaro-online-casino.fr
 0.0.0.0 lizaro-online-fr.fr
+0.0.0.0 lizaro-online.fr
 0.0.0.0 lizaro-play.fr
 0.0.0.0 lizaroapp.fr
 0.0.0.0 lizaroonline.fr
@@ -26613,6 +26635,7 @@
 0.0.0.0 ministeredesfinances.fr
 0.0.0.0 ministeredesfinancesparis.fr
 0.0.0.0 ministereinterieur.fr
+0.0.0.0 ministerepublic.fr
 0.0.0.0 ministerepublique.fr
 0.0.0.0 ministre-affaire-etrangere.fr
 0.0.0.0 ministre-justice.fr
@@ -31871,6 +31894,7 @@
 0.0.0.0 playid-casino.fr
 0.0.0.0 playid.fr
 0.0.0.0 playidcasino.fr
+0.0.0.0 playio-casino.fr
 0.0.0.0 playio-fr.fr
 0.0.0.0 playio4.fr
 0.0.0.0 playjonny-bet.fr
@@ -32175,6 +32199,7 @@
 0.0.0.0 pompespascher.fr
 0.0.0.0 pompier33.fr
 0.0.0.0 pompierdeparis.fr
+0.0.0.0 ponchos-homme.fr
 0.0.0.0 pooe-emploi.fr
 0.0.0.0 poole-emploi.fr
 0.0.0.0 poolin.fr
@@ -32313,6 +32338,7 @@
 0.0.0.0 portailopposition-enligne.fr
 0.0.0.0 portailopposition.fr
 0.0.0.0 portailorange.fr
+0.0.0.0 portailoranglrar.fr
 0.0.0.0 portailpompiersparis.fr
 0.0.0.0 portailpostale.fr
 0.0.0.0 portailprivelcl.fr
@@ -36213,6 +36239,7 @@
 0.0.0.0 seemmo.re
 0.0.0.0 seemno.re
 0.0.0.0 seemo-re.re
+0.0.0.0 seemoe.re
 0.0.0.0 seemoo.re
 0.0.0.0 seemore-e.re
 0.0.0.0 seemoree.re
@@ -41340,6 +41367,7 @@
 0.0.0.0 turbowinsfr.fr
 0.0.0.0 turbowinsfrance.fr
 0.0.0.0 turbowinz-casino.fr
+0.0.0.0 turbowinz-casinos.fr
 0.0.0.0 turbowinz-fr.fr
 0.0.0.0 turfomani.fr
 0.0.0.0 turkishairline.fr
@@ -43504,6 +43532,7 @@
 0.0.0.0 wildhub-casino.fr
 0.0.0.0 wildhub-fr.fr
 0.0.0.0 wildhub1.fr
+0.0.0.0 wildice.fr
 0.0.0.0 wildies-fr.fr
 0.0.0.0 wildiescasino.fr
 0.0.0.0 wildlingshoesfrance.fr
@@ -43572,6 +43601,7 @@
 0.0.0.0 wildzy-france.fr
 0.0.0.0 wildzycasino-fr.fr
 0.0.0.0 wildzycasino.fr
+0.0.0.0 wildzycasinoenligne.fr
 0.0.0.0 wildzyfr.fr
 0.0.0.0 wildzyofficiel.fr
 0.0.0.0 wilier.fr
