@@ -5715,6 +5715,9 @@
 0.0.0.0 becandbridgeparis.fr
 0.0.0.0 becasino.fr
 0.0.0.0 beckmancoulter-fr.fr
+0.0.0.0 becoquin-app.fr
+0.0.0.0 becoquin-connexion.fr
+0.0.0.0 becoquin-france.fr
 0.0.0.0 bedrocksandalsfrance.fr
 0.0.0.0 beef-casino.fr
 0.0.0.0 beefcasino-fr.fr
@@ -5998,6 +6001,7 @@
 0.0.0.0 bethallcasino.fr
 0.0.0.0 bethalls.fr
 0.0.0.0 bethehero.fr
+0.0.0.0 bethere-app.fr
 0.0.0.0 bethub.fr
 0.0.0.0 beti-fy.fr
 0.0.0.0 betibet-casino.fr
@@ -8028,6 +8032,10 @@
 0.0.0.0 calvinkleins.fr
 0.0.0.0 calzedoniafrance.fr
 0.0.0.0 calzedoniasoldes.fr
+0.0.0.0 cam4-francais.fr
+0.0.0.0 cam4-france.fr
+0.0.0.0 cam4-gratuit.fr
+0.0.0.0 cam4-live.fr
 0.0.0.0 cam4free.fr
 0.0.0.0 cam5.fr
 0.0.0.0 cama4.fr
@@ -10195,6 +10203,10 @@
 0.0.0.0 chatgptplus.fr
 0.0.0.0 chatroll.fr
 0.0.0.0 chatroulet.fr
+0.0.0.0 chaturbate-francais.fr
+0.0.0.0 chaturbate-france.fr
+0.0.0.0 chaturbate-gratuit.fr
+0.0.0.0 chaturbate-live.fr
 0.0.0.0 chaturbate.re
 0.0.0.0 chaussonshaflingerparis.fr
 0.0.0.0 chaussure--nike.fr
@@ -12852,6 +12864,7 @@
 0.0.0.0 convocationbpm.fr
 0.0.0.0 convoiturage.fr
 0.0.0.0 convoquation-nepasrepondreuniv-amu.fr
+0.0.0.0 coo-meet.fr
 0.0.0.0 cookeatshare.fr
 0.0.0.0 cookeo-france.fr
 0.0.0.0 cookeofrance.fr
@@ -12904,6 +12917,9 @@
 0.0.0.0 coolzinoplay-fr.fr
 0.0.0.0 coolzinos.fr
 0.0.0.0 coolzinoscasino.fr
+0.0.0.0 coomeet-france.fr
+0.0.0.0 coomeet-gratuit.fr
+0.0.0.0 coomeet-live.fr
 0.0.0.0 coonexion-compte.fr
 0.0.0.0 cooolzino.fr
 0.0.0.0 coop-breeizh.fr
@@ -17263,6 +17279,7 @@
 0.0.0.0 fortect.fr
 0.0.0.0 forticlient-download.fr
 0.0.0.0 forticlient-vpn.fr
+0.0.0.0 fortnite-france.fr
 0.0.0.0 fortuna-casino.fr
 0.0.0.0 fortuna-fr.fr
 0.0.0.0 fortunacasino.fr
@@ -18364,6 +18381,7 @@
 0.0.0.0 gebetszeiten.fr
 0.0.0.0 gebiedgakusei.fr
 0.0.0.0 gedimat-france.fr
+0.0.0.0 gedimats.fr
 0.0.0.0 geekuninstaller.fr
 0.0.0.0 gembet.fr
 0.0.0.0 gemo-services.fr
@@ -19981,6 +19999,7 @@
 0.0.0.0 hispin-sans-depot.fr
 0.0.0.0 hispin-securise.fr
 0.0.0.0 historique-prime.fr
+0.0.0.0 histovec-gov.fr
 0.0.0.0 histovec-lbc.fr
 0.0.0.0 hit-n-spin.fr
 0.0.0.0 hitbet-casino.fr
@@ -21483,6 +21502,7 @@
 0.0.0.0 insse.fr
 0.0.0.0 inssee.fr
 0.0.0.0 insta-cams.fr
+0.0.0.0 insta-coquine.fr
 0.0.0.0 insta-spin-casino.fr
 0.0.0.0 insta-spincasino.fr
 0.0.0.0 insta-win.fr
@@ -21490,6 +21510,9 @@
 0.0.0.0 instabook.fr
 0.0.0.0 instacams-5.fr
 0.0.0.0 instacams-fr.fr
+0.0.0.0 instacoquine-app.fr
+0.0.0.0 instacoquine-france.fr
+0.0.0.0 instacoquine.fr
 0.0.0.0 instagam.fr
 0.0.0.0 instagra.fr
 0.0.0.0 instagraam.fr
@@ -21809,6 +21832,7 @@
 0.0.0.0 iwarden.fr
 0.0.0.0 iwetransfer.fr
 0.0.0.0 iwildcasino.fr
+0.0.0.0 iwinfortune.fr
 0.0.0.0 iwnamax.fr
 0.0.0.0 ixbio.fr
 0.0.0.0 ixxx.re
@@ -24007,6 +24031,10 @@
 0.0.0.0 livebet-app.fr
 0.0.0.0 livecasino1.fr
 0.0.0.0 livehotmail.fr
+0.0.0.0 livejasmin-app.fr
+0.0.0.0 livejasmin-connexion.fr
+0.0.0.0 livejasmin-france.fr
+0.0.0.0 livejasmin-live.fr
 0.0.0.0 livelogin-online.fr
 0.0.0.0 livenations.fr
 0.0.0.0 livenationsas.fr
@@ -25981,6 +26009,7 @@
 0.0.0.0 mcartevitale-ameli.fr
 0.0.0.0 mcdo-fidelite.fr
 0.0.0.0 mcdo-roue.fr
+0.0.0.0 mcdo-sc.fr
 0.0.0.0 mcdonads.fr
 0.0.0.0 mcdonalds-donneescorporate.fr
 0.0.0.0 mcdonalds-livraison.fr
@@ -29108,6 +29137,7 @@
 0.0.0.0 nikeinc.fr
 0.0.0.0 nikejordan.fr
 0.0.0.0 nikel-service-rhone-alpes.fr
+0.0.0.0 nikelo.fr
 0.0.0.0 nikeofficial.fr
 0.0.0.0 nikeofficiel.fr
 0.0.0.0 nikeoutlet.fr
@@ -30016,12 +30046,14 @@
 0.0.0.0 onlyspins-casinos.fr
 0.0.0.0 onlyspins-en-ligne.fr
 0.0.0.0 onlyspins-enligne.fr
+0.0.0.0 onlyspins-fr.fr
 0.0.0.0 onlyspins-francais.fr
 0.0.0.0 onlyspins-france.fr
 0.0.0.0 onlyspins-officiel.fr
 0.0.0.0 onlyspins.fr
 0.0.0.0 onlyspins1.fr
 0.0.0.0 onlyspins2.fr
+0.0.0.0 onlyspins7.fr
 0.0.0.0 onlyspinscasino-fr.fr
 0.0.0.0 onlyspinscassino-fr.fr
 0.0.0.0 onlyspinsfr.fr
@@ -32199,6 +32231,7 @@
 0.0.0.0 pompespascher.fr
 0.0.0.0 pompier33.fr
 0.0.0.0 pompierdeparis.fr
+0.0.0.0 ponchos-bebe.fr
 0.0.0.0 ponchos-homme.fr
 0.0.0.0 pooe-emploi.fr
 0.0.0.0 poole-emploi.fr
@@ -39374,6 +39407,9 @@
 0.0.0.0 street-motopiece.fr
 0.0.0.0 street-outlet.fr
 0.0.0.0 stressles.fr
+0.0.0.0 stripchat-francais.fr
+0.0.0.0 stripchat-france.fr
+0.0.0.0 stripchat-live.fr
 0.0.0.0 stripchat.re
 0.0.0.0 stswen.fr
 0.0.0.0 stu-ssy.fr
@@ -44383,6 +44419,10 @@
 0.0.0.0 xinamax.fr
 0.0.0.0 xitf.fr
 0.0.0.0 xlientcpay.fr
+0.0.0.0 xlovecam-app.fr
+0.0.0.0 xlovecam-france.fr
+0.0.0.0 xlovecam-gratuit.fr
+0.0.0.0 xlovecam-live.fr
 0.0.0.0 xmanpower.fr
 0.0.0.0 xn--ac-versalles-zfb.fr
 0.0.0.0 xn--accompagnement-sant-tzb.fr
