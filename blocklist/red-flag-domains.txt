@@ -3953,6 +3953,7 @@
 0.0.0.0 applez.fr
 0.0.0.0 applezone.fr
 0.0.0.0 appli-sg.fr
+0.0.0.0 application-betify.fr
 0.0.0.0 application-esta.fr
 0.0.0.0 application-g7.fr
 0.0.0.0 application-prime.fr
@@ -3976,6 +3977,7 @@
 0.0.0.0 apps-client-vocal.fr
 0.0.0.0 apps-clients-pass-secu-sg-assurances.fr
 0.0.0.0 apps-clients-vocal.fr
+0.0.0.0 apps-localiser.fr
 0.0.0.0 apps-mailorangebank.fr
 0.0.0.0 apps-nickel.fr
 0.0.0.0 apps-prime.fr
@@ -6015,16 +6017,24 @@
 0.0.0.0 betiffy.fr
 0.0.0.0 betify--fr.fr
 0.0.0.0 betify-1.fr
+0.0.0.0 betify-10.fr
+0.0.0.0 betify-11.fr
+0.0.0.0 betify-8.fr
+0.0.0.0 betify-9.fr
 0.0.0.0 betify-android.fr
 0.0.0.0 betify-apk.fr
 0.0.0.0 betify-app.fr
+0.0.0.0 betify-application.fr
 0.0.0.0 betify-applicationbonus.fr
 0.0.0.0 betify-applicationconnexion.fr
 0.0.0.0 betify-apps.fr
+0.0.0.0 betify-avis-retrait.fr
 0.0.0.0 betify-bonus-code.fr
+0.0.0.0 betify-bonus-de-bienvenue.fr
 0.0.0.0 betify-bonus.fr
 0.0.0.0 betify-bonusconnexion.fr
 0.0.0.0 betify-casino-app.fr
+0.0.0.0 betify-casino-application.fr
 0.0.0.0 betify-casino-avis.fr
 0.0.0.0 betify-casino-bonus-fr.fr
 0.0.0.0 betify-casino-bonus-france.fr
@@ -6067,6 +6077,7 @@
 0.0.0.0 betify-casinologin.fr
 0.0.0.0 betify-casinos.fr
 0.0.0.0 betify-casinos1.fr
+0.0.0.0 betify-code-promo.fr
 0.0.0.0 betify-connexion.fr
 0.0.0.0 betify-download-apk.fr
 0.0.0.0 betify-download.fr
@@ -6082,22 +6093,28 @@
 0.0.0.0 betify-frcasino.fr
 0.0.0.0 betify-game.fr
 0.0.0.0 betify-games.fr
+0.0.0.0 betify-inscription.fr
 0.0.0.0 betify-ios.fr
 0.0.0.0 betify-jeu.fr
 0.0.0.0 betify-joue.fr
 0.0.0.0 betify-jouer.fr
+0.0.0.0 betify-live.fr
 0.0.0.0 betify-login.fr
 0.0.0.0 betify-mobile.fr
 0.0.0.0 betify-official-site.fr
 0.0.0.0 betify-officiel1.fr
 0.0.0.0 betify-officiel3.fr
+0.0.0.0 betify-offre-de-bienvenue.fr
 0.0.0.0 betify-online.fr
+0.0.0.0 betify-paris-sportif.fr
 0.0.0.0 betify-paris.fr
 0.0.0.0 betify-ph.fr
 0.0.0.0 betify-play.fr
 0.0.0.0 betify-pro.fr
 0.0.0.0 betify-promo.fr
+0.0.0.0 betify-retrait-avis.fr
 0.0.0.0 betify-review.fr
+0.0.0.0 betify-se-connecter.fr
 0.0.0.0 betify-sh.fr
 0.0.0.0 betify-sign-in.fr
 0.0.0.0 betify-site-officiel.fr
@@ -6145,6 +6162,7 @@
 0.0.0.0 betifycasino11.fr
 0.0.0.0 betifycasino3.fr
 0.0.0.0 betifycasino4.fr
+0.0.0.0 betifycasinobonus.fr
 0.0.0.0 betifycasinoconnexion.fr
 0.0.0.0 betifycasinoenligne.fr
 0.0.0.0 betifycasinofr.fr
@@ -6165,6 +6183,7 @@
 0.0.0.0 betifyfrancecasino.fr
 0.0.0.0 betifyfrcasino.fr
 0.0.0.0 betifygame.fr
+0.0.0.0 betifyinscription.fr
 0.0.0.0 betifyjeu.fr
 0.0.0.0 betifyjeux.fr
 0.0.0.0 betifylegal.fr
@@ -6178,6 +6197,7 @@
 0.0.0.0 betifys-casino.fr
 0.0.0.0 betifys-french.fr
 0.0.0.0 betifysh.fr
+0.0.0.0 betifysite.fr
 0.0.0.0 betifysiteofficiel.fr
 0.0.0.0 betigma-casino.fr
 0.0.0.0 betigmacasino.fr
@@ -7241,6 +7261,7 @@
 0.0.0.0 bottegavenetafrance.fr
 0.0.0.0 bottes-homme.fr
 0.0.0.0 bottes-noires.fr
+0.0.0.0 bottes-vernies.fr
 0.0.0.0 bottescrispi.fr
 0.0.0.0 bottesetsacs.fr
 0.0.0.0 botteshunter.fr
@@ -7248,6 +7269,7 @@
 0.0.0.0 bottesuggsoldes.fr
 0.0.0.0 bottines-fourrees.fr
 0.0.0.0 bottines-noires.fr
+0.0.0.0 bottines-talon-aiguille.fr
 0.0.0.0 bottinesetmanteaux.fr
 0.0.0.0 bottle-bottle.fr
 0.0.0.0 bottlebottle-france.fr
@@ -8163,6 +8185,7 @@
 0.0.0.0 carboncreditregistry.fr
 0.0.0.0 carbu-service-public.fr
 0.0.0.0 cardifbnpparibas.fr
+0.0.0.0 cardigans-homme.fr
 0.0.0.0 cardinal-casino.fr
 0.0.0.0 cardsf.fr
 0.0.0.0 care-four.fr
@@ -9577,6 +9600,7 @@
 0.0.0.0 caspero-france.fr
 0.0.0.0 caspero.fr
 0.0.0.0 caspero1.fr
+0.0.0.0 casquette-homme.fr
 0.0.0.0 casquetteoutlet.fr
 0.0.0.0 casquetteshop.fr
 0.0.0.0 cassert-financement.fr
@@ -11719,12 +11743,14 @@
 0.0.0.0 code-offre-boursorama.fr
 0.0.0.0 code-promo-amazon.fr
 0.0.0.0 code-promo-betify-casino.fr
+0.0.0.0 code-promo-betify.fr
 0.0.0.0 codeannulation-societegenerale.fr
 0.0.0.0 codecerti-postalepro.fr
 0.0.0.0 codegouv.fr
 0.0.0.0 codelaroute.fr
 0.0.0.0 codelogic.fr
 0.0.0.0 codepcs.fr
+0.0.0.0 codepromobetify.fr
 0.0.0.0 codevital.fr
 0.0.0.0 codifrance-distribution.fr
 0.0.0.0 coffre-ants.fr
@@ -12488,6 +12514,7 @@
 0.0.0.0 connexion-banquepostale.fr
 0.0.0.0 connexion-banx0.fr
 0.0.0.0 connexion-banxo.fr
+0.0.0.0 connexion-betify.fr
 0.0.0.0 connexion-bnp-paribas.fr
 0.0.0.0 connexion-bnpparibas-banque.fr
 0.0.0.0 connexion-bnpparibas.fr
@@ -15492,6 +15519,7 @@
 0.0.0.0 elitebet.fr
 0.0.0.0 elitecasino.fr
 0.0.0.0 elitecasinofr.fr
+0.0.0.0 elitefr.fr
 0.0.0.0 elitemailloshop.fr
 0.0.0.0 elitespin-casino.fr
 0.0.0.0 elitespin1.fr
@@ -20099,6 +20127,7 @@
 0.0.0.0 holyluckcasino.fr
 0.0.0.0 holyluckofficiel.fr
 0.0.0.0 holyluckvip.fr
+0.0.0.0 holzweilerfrance.fr
 0.0.0.0 homail640.fr
 0.0.0.0 homaire.fr
 0.0.0.0 homaryfra.fr
@@ -23937,6 +23966,7 @@
 0.0.0.0 lilibet-casino.fr
 0.0.0.0 lilibetcasino.fr
 0.0.0.0 lille-ac.fr
+0.0.0.0 lille-chu.fr
 0.0.0.0 lille-fourriere.fr
 0.0.0.0 lille-ieseg.fr
 0.0.0.0 lille1university.fr
@@ -27997,6 +28027,7 @@
 0.0.0.0 mrcash-casino.fr
 0.0.0.0 mrcashcasino.fr
 0.0.0.0 mrcatcasino.fr
+0.0.0.0 mrcolis-suivi.fr
 0.0.0.0 mrdeepfake.fr
 0.0.0.0 mrelay-client.fr
 0.0.0.0 mrelay-colis.fr
@@ -29482,6 +29513,7 @@
 0.0.0.0 notification-ameli.fr
 0.0.0.0 notification-assurance.fr
 0.0.0.0 notification-auto.fr
+0.0.0.0 notification-bpaca-banquepopulaire.fr
 0.0.0.0 notification-ca-aquitaine.fr
 0.0.0.0 notification-carefour.fr
 0.0.0.0 notification-chronopost.fr
@@ -35094,6 +35126,7 @@
 0.0.0.0 rothysfrance.fr
 0.0.0.0 rothysparis.fr
 0.0.0.0 rottentomatoes.fr
+0.0.0.0 rouen-chu.fr
 0.0.0.0 rougecasino.fr
 0.0.0.0 rougegorge-paris.fr
 0.0.0.0 rougie-ple.fr
@@ -37620,6 +37653,7 @@
 0.0.0.0 site-mafia-casino-france.fr
 0.0.0.0 site-nirvana-casino.fr
 0.0.0.0 site-nv-casino.fr
+0.0.0.0 site-officiel-betify.fr
 0.0.0.0 site-prime.fr
 0.0.0.0 siteameli.fr
 0.0.0.0 sitedeparisenligne.fr
@@ -38733,6 +38767,7 @@
 0.0.0.0 spinbicasino.fr
 0.0.0.0 spinbit-casino.fr
 0.0.0.0 spinbob-casino.fr
+0.0.0.0 spinbob.fr
 0.0.0.0 spinbos.fr
 0.0.0.0 spinboss-2026.fr
 0.0.0.0 spinboss-casino-fr.fr
@@ -38869,6 +38904,7 @@
 0.0.0.0 spinmama-online.fr
 0.0.0.0 spinmama2.fr
 0.0.0.0 spinmama3.fr
+0.0.0.0 spinmama5.fr
 0.0.0.0 spinmamaapp.fr
 0.0.0.0 spinmamabonus.fr
 0.0.0.0 spinmamabonuscasino.fr
@@ -40829,6 +40865,7 @@
 0.0.0.0 tickr.fr
 0.0.0.0 tickseats.fr
 0.0.0.0 tiendo.fr
+0.0.0.0 tiffany-france.fr
 0.0.0.0 tiffanyfrance.fr
 0.0.0.0 tiffanyparis.fr
 0.0.0.0 tiger-casino.fr
@@ -44567,6 +44604,7 @@
 0.0.0.0 xn--banxo-caisse-pargne-nzb.fr
 0.0.0.0 xn--beautpriv-f4ae.fr
 0.0.0.0 xn--beautstyle-f7a.fr
+0.0.0.0 xn--betify-application-tlcharger-urcb.fr
 0.0.0.0 xn--bldina-cva.fr
 0.0.0.0 xn--bornovoyage-ebb.fr
 0.0.0.0 xn--boutiquelarivire-6pb.fr
