@@ -6956,6 +6956,7 @@
 0.0.0.0 blounger.fr
 0.0.0.0 blousons-homme.fr
 0.0.0.0 blstore.fr
+0.0.0.0 blueairsfrance.fr
 0.0.0.0 bluepartner.fr
 0.0.0.0 bluewin.fr
 0.0.0.0 blundstone-outlet.fr
@@ -7260,6 +7261,7 @@
 0.0.0.0 bottegaveneta-france.fr
 0.0.0.0 bottegavenetafrance.fr
 0.0.0.0 bottes-homme.fr
+0.0.0.0 bottes-mi-mollet.fr
 0.0.0.0 bottes-noires.fr
 0.0.0.0 bottes-vernies.fr
 0.0.0.0 bottescrispi.fr
@@ -7267,6 +7269,7 @@
 0.0.0.0 botteshunter.fr
 0.0.0.0 bottesolde.fr
 0.0.0.0 bottesuggsoldes.fr
+0.0.0.0 bottines-compensees.fr
 0.0.0.0 bottines-fourrees.fr
 0.0.0.0 bottines-noires.fr
 0.0.0.0 bottines-talon-aiguille.fr
