@@ -333,6 +333,7 @@
 0.0.0.0 agafurretor.com #Unknown - Advertising
 0.0.0.0 agkn.com #Neustar - Tracker
 0.0.0.0 ahalogy.com #Ahalogy - Tracker
+0.0.0.0 ahrefs.com #Ahrefs AI Marketing Platform - Advertising
 0.0.0.0 aiactiv.io #Unknown - Advertising
 0.0.0.0 aidata.io #Aidata - Tracker
 0.0.0.0 aiir.net #Aiir - Advertising
@@ -1811,6 +1812,7 @@
 0.0.0.0 metrics.mzstatic.com #Apple - Tracker
 0.0.0.0 metrics.plex.tv #First Party - Tracker
 0.0.0.0 metrics.postoffice.co.uk #First Party - Tracker
+0.0.0.0 metrics.rapidedge.io #RapidEdge - Tracker
 0.0.0.0 metrics.raptr.com #First Party - Tracker
 0.0.0.0 metrics.roblox.com #First Party - Tracker
 0.0.0.0 metrics.ubuntu.com #First Party - Tracker

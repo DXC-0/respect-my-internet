@@ -19423,6 +19423,7 @@
 ||ahrcu.com^
 ||ahrcw.com^
 ||ahread.com^
+||ahrefs.com^#Ahrefs^AI^Marketing^Platform^-^Advertising^
 ||ahrenfink.com^
 ||ahrenji.com^
 ||ahrsksw.net^
@@ -184354,6 +184355,7 @@
 ||metrics.mzstatic.com^#Apple^-^Tracker^
 ||metrics.plex.tv^#First^Party^-^Tracker^
 ||metrics.postoffice.co.uk^#First^Party^-^Tracker^
+||metrics.rapidedge.io^#RapidEdge^-^Tracker^
 ||metrics.raptr.com^#First^Party^-^Tracker^
 ||metrics.roblox.com^#First^Party^-^Tracker^
 ||metrics.ubuntu.com^#First^Party^-^Tracker^

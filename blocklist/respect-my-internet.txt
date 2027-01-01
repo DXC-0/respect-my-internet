@@ -19425,6 +19425,7 @@
 0.0.0.0 ahrcu.com
 0.0.0.0 ahrcw.com
 0.0.0.0 ahread.com
+0.0.0.0 ahrefs.com #Ahrefs AI Marketing Platform - Advertising
 0.0.0.0 ahrenfink.com
 0.0.0.0 ahrenji.com
 0.0.0.0 ahrsksw.net
@@ -184356,6 +184357,7 @@
 0.0.0.0 metrics.mzstatic.com #Apple - Tracker
 0.0.0.0 metrics.plex.tv #First Party - Tracker
 0.0.0.0 metrics.postoffice.co.uk #First Party - Tracker
+0.0.0.0 metrics.rapidedge.io #RapidEdge - Tracker
 0.0.0.0 metrics.raptr.com #First Party - Tracker
 0.0.0.0 metrics.roblox.com #First Party - Tracker
 0.0.0.0 metrics.ubuntu.com #First Party - Tracker
